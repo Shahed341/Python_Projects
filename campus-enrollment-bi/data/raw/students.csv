@@ -1,0 +1,2425 @@
+student_id,full_name,email,program,student_type,start_term
+S00001,Mei Roy,mei.roy1@example.com,Computer Science,Domestic,Fall 2024
+S00002,Tariq Smith,tariq.smith2@example.com,Economics,Domestic,Fall 2024
+S00003,Omar Ali,omar.ali3@example.com,Computer Science,Domestic,Fall 2020
+S00004,Zoe Ali,zoe.ali4@example.com,Psychology,Domestic,Fall 2023
+S00005,Alex Chen,alex.chen5@example.com,Mathematics,Domestic,Fall 2023
+S00006,Liam Smith,liam.smith6@example.com,Computer Science,Domestic,Fall 2022
+S00007,Grace Singh,grace.singh7@example.com,ENGLISH,International,Fall 2020
+S00008,Noor Smith,noor.smith8@example.com,BIOLOGY,Domestic,Fall 2024
+S00009,Liam Martin,liam.martin9@example.com,Economics,Domestic,Fall 2025
+S00010,Mei Smith,mei.smith10@example.com,Economics,International,Fall 2020
+S00011,Eva Ito,eva.ito11@example.com,Statistics,International,Fall 2025
+S00012,Ivan Singh,ivan.singh12@example.com,STATISTICS,,Fall 2021
+S00013,Ivan Chen,ivan.chen13@example.com,Computer Science,Domestic,Fall 2024
+S00014,Mei Ito,mei.ito14@example.com,Biology,Domestic,Fall 2021
+S00015,Alex Roy,alex.roy15@example.com,Statistics,International,Fall 2021
+S00016,Sam Roy,sam.roy16@example.com,Statistics,International,Fall 2025
+S00017,Omar Ito,omar.ito17@example.com,Psychology,Domestic,Fall 2023
+S00018,Priya Singh,priya.singh18@example.com,Economics,Domestic,Fall 2025
+S00019,Zoe Martin,zoe.martin19@example.com,Biology,Domestic,Fall 2024
+S00020,Priya Ali,priya.ali20@example.com,Statistics,Domestic,Fall 2023
+S00021,Priya Ito,priya.ito21@example.com,English,Domestic,Fall 2024
+S00022,Noor Garcia,noor.garcia22@example.com,Economics,Domestic,Fall 2024
+S00023,Tariq Khan,tariq.khan23@example.com,Mathematics,Domestic,Fall 2023
+S00024,Mei Ito,mei.ito24@example.com,English,Domestic,Fall 2020
+S00025,Alex Wood,alex.wood25@example.com,Computer Science,International,Fall 2022
+S00026,Priya Ali,priya.ali26@example.com,BIOLOGY,,Fall 2021
+S00027,Ivan Ali,ivan.ali27@example.com,Mathematics,Domestic,Fall 2025
+S00028,Tariq Ali,tariq.ali28@example.com,Psychology,International,Fall 2021
+S00029,Sam Brown,sam.brown29@example.com,BIOLOGY,International,Winter 2024
+S00030,Alex Roy,alex.roy30@example.com,Statistics,,Fall 2025
+S00031,Eva Smith,eva.smith31@example.com,Comp Sci,International,Fall 2025
+S00032,Ivan Novak,ivan.novak32@example.com,Computer Science,International,Fall 2023
+S00033,Grace Garcia,grace.garcia33@example.com,Biology,International,Fall 2021
+S00034,Zoe Roy,zoe.roy34@example.com,Psychology,Domestic,Fall 2025
+S00035,Liam Novak,liam.novak35@example.com,Economics,International,Fall 2022
+S00036,Sam Brown,sam.brown36@example.com,Mathematics,Domestic,Fall 2023
+S00037,Alex Smith,alex.smith37@example.com,ECONOMICS,Domestic,Fall 2023
+S00038,Alex Brown,alex.brown38@example.com,Computer Science,Domestic,Fall 2020
+S00039,Omar Ali,omar.ali39@example.com,Economics,Domestic,Fall 2021
+S00040,Eva Roy,eva.roy40@example.com,Economics,International,Fall 2025
+S00041,Sam Ito,sam.ito41@example.com,Mathematics,Domestic,Fall 2025
+S00042,Zoe Khan,zoe.khan42@example.com,Biology,Domestic,Winter 2023
+S00043,Noor Wood,noor.wood43@example.com,COMPUTER SCIENCE,Domestic,Winter 2026
+S00044,Omar Ali,omar.ali44@example.com,Mathematics,Domestic,Fall 2025
+S00045,Omar Smith,omar.smith45@example.com,MATHEMATICS,Domestic,Winter 2023
+S00046,Alex Ito,alex.ito46@example.com,BIOLOGY,International,Fall 2025
+S00047,Omar Chen,omar.chen47@example.com,History,Domestic,Fall 2025
+S00048,Alex Chen,alex.chen48@example.com,English,Domestic,Fall 2023
+S00049,Eva Singh,eva.singh49@example.com,Mathematics,Domestic,Winter 2026
+S00050,Tariq Ito,tariq.ito50@example.com,History,Domestic,Fall 2025
+S00051,Alex Martin,alex.martin51@example.com,Mathematics,,Fall 2021
+S00052,Alex Martin,alex.martin52@example.com,STATISTICS,Domestic,Fall 2020
+S00053,Alex Ali,alex.ali53@example.com,Biology,Domestic,Fall 2025
+S00054,Ivan Roy,ivan.roy54@example.com,ECONOMICS,Domestic,Fall 2021
+S00055,Grace Martin,grace.martin55@example.com,Economics,Domestic,Fall 2025
+S00056,Grace Ali,grace.ali56@example.com,Economics,Domestic,Fall 2020
+S00057,Liam Roy,liam.roy57@example.com,Economics,Domestic,Fall 2021
+S00058,Eva Brown,eva.brown58@example.com,ECONOMICS,International,Fall 2021
+S00059,Grace Martin,grace.martin59@example.com,Comp Sci,International,Fall 2025
+S00060,Mei Chen,mei.chen60@example.com,Mathematics,International,Fall 2020
+S00061,Liam Singh,liam.singh61@example.com,English,Domestic,Fall 2025
+S00062,Grace Ito,grace.ito62@example.com,Psychology,Domestic,Fall 2025
+S00063,Ivan Smith,ivan.smith63@example.com,Biology,International,Fall 2024
+S00064,Sam Wood,sam.wood64@example.com,COMPUTER SCIENCE,Domestic,Fall 2021
+S00065,Zoe Brown,zoe.brown65@example.com,ECONOMICS,Domestic,Fall 2022
+S00066,Eva Singh,eva.singh66@example.com,Mathematics,International,Fall 2024
+S00067,Noor Singh,noor.singh67@example.com,Computer Science,Domestic,Fall 2025
+S00068,Mei Chen,mei.chen68@example.com,  Computer Science ,Domestic,Fall 2022
+S00069,Alex Smith,alex.smith69@example.com,Biology,Domestic,Fall 2023
+S00070,Tariq Khan,tariq.khan70@example.com,English,International,Fall 2025
+S00071,Priya Khan,priya.khan71@example.com,  Computer Science ,Domestic,Fall 2023
+S00072,Alex Brown,alex.brown72@example.com,Psychology,Domestic,Fall 2025
+S00073,Tariq Garcia,tariq.garcia73@example.com,Computer Science,International,Fall 2021
+S00074,Omar Chen,omar.chen74@example.com,English,International,Fall 2024
+S00075,Alex Chen,alex.chen75@example.com,English,Domestic,Fall 2025
+S00076,Ivan Wood,ivan.wood76@example.com,ENGLISH,International,Fall 2022
+S00077,Sam Garcia,sam.garcia77@example.com,Psychology,International,Fall 2021
+S00078,Eva Brown,eva.brown78@example.com,Mathematics,Domestic,Fall 2025
+S00079,Alex Ito,alex.ito79@example.com,Mathematics,Domestic,Winter 2025
+S00080,Mei Brown,mei.brown80@example.com,English,Domestic,Fall 2022
+S00081,Tariq Brown,tariq.brown81@example.com,History,International,Fall 2022
+S00082,Priya Martin,priya.martin82@example.com,History,International,Fall 2020
+S00083,Noor Brown,noor.brown83@example.com,Comp Sci,,Fall 2021
+S00084,Tariq Smith,tariq.smith84@example.com,Economics,Domestic,Fall 2022
+S00085,Zoe Garcia,zoe.garcia85@example.com,Mathematics,Domestic,Fall 2023
+S00086,Zoe Wood,zoe.wood86@example.com,BIOLOGY,Domestic,Fall 2025
+S00087,Ivan Brown,ivan.brown87@example.com,Biology,Domestic,Fall 2021
+S00088,Mei Ali,mei.ali88@example.com,Computer Science,Domestic,Fall 2024
+S00089,Mei Ali,mei.ali89@example.com,Statistics,Domestic,Fall 2022
+S00090,Ivan Wood,ivan.wood90@example.com,History,International,Winter 2023
+S00091,Tariq Khan,tariq.khan91@example.com,Mathematics,Domestic,Winter 2024
+S00092,Grace Ito,grace.ito92@example.com,Psychology,Domestic,Fall 2021
+S00093,Tariq Novak,tariq.novak93@example.com,Economics,International,Fall 2023
+S00094,Ivan Smith,ivan.smith94@example.com,Psychology,Domestic,Fall 2025
+S00095,Sam Roy,sam.roy95@example.com,  Economics ,Domestic,Fall 2024
+S00096,Alex Khan,alex.khan96@example.com,Mathematics,,Fall 2021
+S00097,Sam Novak,sam.novak97@example.com,English,Domestic,Fall 2023
+S00098,Zoe Garcia,zoe.garcia98@example.com,MATHEMATICS,Domestic,Fall 2024
+S00099,Alex Smith,alex.smith99@example.com,Economics,Domestic,Fall 2021
+S00100,Zoe Ali,zoe.ali100@example.com,Psychology,Domestic,Fall 2021
+S00101,Sam Novak,sam.novak101@example.com,English,Domestic,Fall 2023
+S00102,Tariq Martin,tariq.martin102@example.com,Biology,Domestic,Fall 2023
+S00103,Zoe Ali,zoe.ali103@example.com,Biology,Domestic,Fall 2024
+S00104,Priya Wood,priya.wood104@example.com,BIOLOGY,International,Fall 2025
+S00105,Ivan Singh,ivan.singh105@example.com,  Psychology ,Domestic,Fall 2023
+S00106,Mei Novak,mei.novak106@example.com,ECONOMICS,Domestic,Fall 2023
+S00107,Liam Ali,liam.ali107@example.com,Mathematics,Domestic,Fall 2022
+S00108,Priya Wood,priya.wood108@example.com,Statistics,Domestic,Fall 2021
+S00109,Eva Garcia,eva.garcia109@example.com,Statistics,Domestic,Winter 2023
+S00110,Grace Wood,grace.wood110@example.com,Statistics,Domestic,Fall 2025
+S00111,Eva Khan,eva.khan111@example.com,Economics,International,Fall 2025
+S00112,Noor Ali,noor.ali112@example.com,Statistics,Domestic,Fall 2022
+S00113,Omar Novak,omar.novak113@example.com,Economics,Domestic,Fall 2023
+S00114,Liam Ito,liam.ito114@example.com,Computer Science,Domestic,Winter 2023
+S00115,Eva Chen,eva.chen115@example.com,Computer Science,International,Fall 2022
+S00116,Grace Martin,grace.martin116@example.com,English,Domestic,Fall 2023
+S00117,Eva Chen,eva.chen117@example.com,Biology,Domestic,Fall 2020
+S00118,Liam Brown,liam.brown118@example.com,Mathematics,Domestic,Fall 2022
+S00119,Noor Singh,noor.singh119@example.com,  Psychology ,International,Fall 2022
+S00120,Alex Brown,alex.brown120@example.com,Psychology,Domestic,Fall 2023
+S00121,Alex Khan,alex.khan121@example.com,History,International,Fall 2020
+S00122,Priya Roy,priya.roy122@example.com,Computer Science,Domestic,Fall 2021
+S00123,Omar Novak,omar.novak123@example.com,Economics,Domestic,Fall 2024
+S00124,Grace Wood,grace.wood124@example.com,Computer Science,Domestic,Fall 2024
+S00125,Mei Smith,mei.smith125@example.com,Computer Science,Domestic,Fall 2024
+S00126,Noor Garcia,noor.garcia126@example.com,Economics,International,Fall 2025
+S00127,Ivan Roy,ivan.roy127@example.com,Economics,Domestic,Fall 2021
+S00128,Grace Smith,grace.smith128@example.com,English,,Fall 2024
+S00129,Tariq Garcia,tariq.garcia129@example.com,Computer Science,Domestic,Fall 2023
+S00130,Alex Garcia,alex.garcia130@example.com,ECONOMICS,International,Fall 2020
+S00131,Ivan Novak,ivan.novak131@example.com,  History ,Domestic,Fall 2020
+S00132,Ivan Singh,ivan.singh132@example.com,Psychology,Domestic,Winter 2023
+S00133,Eva Garcia,eva.garcia133@example.com,Psychology,International,Fall 2025
+S00134,Omar Smith,omar.smith134@example.com,Statistics,Domestic,Fall 2023
+S00135,Grace Martin,grace.martin135@example.com,PSYCHOLOGY,Domestic,Fall 2023
+S00136,Liam Chen,liam.chen136@example.com,Biology,Domestic,Fall 2022
+S00137,Mei Martin,mei.martin137@example.com,Mathematics,Domestic,Fall 2022
+S00138,Omar Smith,omar.smith138@example.com,  Computer Science ,Domestic,Fall 2022
+S00139,Omar Wood,omar.wood139@example.com,  BIOLOGY ,Domestic,Fall 2022
+S00140,Alex Smith,alex.smith140@example.com,Biology,Domestic,Fall 2024
+S00141,Ivan Martin,ivan.martin141@example.com,Mathematics,Domestic,Fall 2022
+S00142,Zoe Ali,zoe.ali142@example.com,Statistics,Domestic,Fall 2023
+S00143,Mei Roy,mei.roy143@example.com,Mathematics,Domestic,Fall 2024
+S00144,Tariq Wood,tariq.wood144@example.com,Computer Science,Domestic,Fall 2021
+S00145,Zoe Martin,zoe.martin145@example.com,Biology,,Fall 2021
+S00146,Sam Roy,sam.roy146@example.com,Mathematics,Domestic,Fall 2023
+S00147,Zoe Ali,zoe.ali147@example.com,Mathematics,Domestic,Fall 2022
+S00148,Mei Wood,mei.wood148@example.com,Computer Science,International,Fall 2020
+S00149,Sam Khan,sam.khan149@example.com,PSYCHOLOGY,Domestic,Fall 2024
+S00150,Priya Khan,priya.khan150@example.com,  Biology ,Domestic,Fall 2023
+S00151,Sam Garcia,sam.garcia151@example.com,Computer Science,Domestic,Fall 2025
+S00152,Priya Chen,priya.chen152@example.com,Psychology,International,Fall 2023
+S00153,Omar Smith,omar.smith153@example.com,Computer Science,Domestic,Fall 2025
+S00154,Grace Roy,grace.roy154@example.com,Economics,Domestic,Winter 2023
+S00155,Mei Martin,mei.martin155@example.com,English,International,Fall 2022
+S00156,Grace Wood,grace.wood156@example.com,Economics,Domestic,Fall 2022
+S00157,Mei Ito,mei.ito157@example.com,Economics,Domestic,Fall 2024
+S00158,Priya Khan,priya.khan158@example.com,Biology,Domestic,Fall 2021
+S00159,Alex Roy,alex.roy159@example.com,Biology,Domestic,Fall 2024
+S00160,Sam Ito,sam.ito160@example.com,English,Domestic,Fall 2022
+S00161,Grace Ito,grace.ito161@example.com,Psychology,International,Fall 2021
+S00162,Omar Ito,omar.ito162@example.com,Comp Sci,Domestic,Fall 2021
+S00163,Alex Chen,alex.chen163@example.com,Computer Science,International,Fall 2021
+S00164,Mei Novak,mei.novak164@example.com,PSYCHOLOGY,Domestic,Winter 2024
+S00165,Mei Ali,mei.ali165@example.com,Psychology,Domestic,Fall 2024
+S00166,Noor Wood,noor.wood166@example.com,Economics,Domestic,Winter 2023
+S00167,Ivan Martin,ivan.martin167@example.com,Computer Science,Domestic,Fall 2021
+S00168,Mei Martin,mei.martin168@example.com,Psychology,Domestic,Fall 2020
+S00169,Ivan Novak,ivan.novak169@example.com,Biology,International,Fall 2024
+S00170,Ivan Novak,ivan.novak170@example.com,Economics,International,Fall 2021
+S00171,Liam Ito,liam.ito171@example.com,Statistics,Domestic,Fall 2023
+S00172,Eva Singh,eva.singh172@example.com,Statistics,Domestic,Fall 2021
+S00173,Alex Novak,alex.novak173@example.com,Psychology,Domestic,Fall 2022
+S00174,Noor Ali,noor.ali174@example.com,Computer Science,,Fall 2021
+S00175,Eva Garcia,eva.garcia175@example.com,English,Domestic,Fall 2020
+S00176,Eva Ito,eva.ito176@example.com,Economics,Domestic,Fall 2023
+S00177,Priya Singh,priya.singh177@example.com,Mathematics,Domestic,Fall 2020
+S00178,Ivan Martin,ivan.martin178@example.com,Computer Science,International,Fall 2024
+S00179,Alex Ali,alex.ali179@example.com,Statistics,Domestic,Fall 2024
+S00180,Sam Novak,sam.novak180@example.com,English,International,Fall 2021
+S00181,Zoe Singh,zoe.singh181@example.com,Computer Science,Domestic,Fall 2024
+S00182,Eva Roy,eva.roy182@example.com,English,Domestic,Fall 2022
+S00183,Grace Ali,grace.ali183@example.com,MATHEMATICS,Domestic,Fall 2021
+S00184,Noor Brown,noor.brown184@example.com,Computer Science,International,Fall 2021
+S00185,Mei Wood,mei.wood185@example.com,Psychology,Domestic,Fall 2023
+S00186,Eva Chen,eva.chen186@example.com,History,Domestic,Fall 2023
+S00187,Tariq Garcia,tariq.garcia187@example.com,STATISTICS,Domestic,Fall 2023
+S00188,Zoe Roy,zoe.roy188@example.com,  Mathematics ,Domestic,Fall 2022
+S00189,Alex Brown,alex.brown189@example.com,PSYCHOLOGY,Domestic,Fall 2021
+S00190,Noor Ito,noor.ito190@example.com,Psychology,International,Fall 2024
+S00191,Alex Chen,alex.chen191@example.com,Computer Science,Domestic,Fall 2024
+S00192,Eva Smith,eva.smith192@example.com,English,Domestic,Fall 2023
+S00193,Noor Ito,noor.ito193@example.com,  Psychology ,International,Fall 2023
+S00194,Mei Brown,mei.brown194@example.com,Psychology,Domestic,Fall 2020
+S00195,Liam Ito,liam.ito195@example.com,Computer Science,International,Fall 2022
+S00196,Zoe Novak,zoe.novak196@example.com,Statistics,International,Fall 2022
+S00197,Ivan Ito,ivan.ito197@example.com,Computer Science,International,Fall 2020
+S00198,Noor Smith,noor.smith198@example.com,Psychology,Domestic,Winter 2026
+S00199,Priya Wood,priya.wood199@example.com,Computer Science,Domestic,Fall 2024
+S00200,Alex Singh,alex.singh200@example.com,Statistics,Domestic,Fall 2020
+S00201,Noor Martin,noor.martin201@example.com,Mathematics,Domestic,Winter 2023
+S00202,Grace Garcia,grace.garcia202@example.com,Mathematics,Domestic,Fall 2021
+S00203,Priya Roy,priya.roy203@example.com,English,Domestic,Fall 2021
+S00204,Alex Novak,alex.novak204@example.com,MATHEMATICS,International,Fall 2021
+S00205,Eva Brown,eva.brown205@example.com,Computer Science,International,Fall 2024
+S00206,Zoe Singh,zoe.singh206@example.com,History,Domestic,Fall 2022
+S00207,Eva Smith,eva.smith207@example.com,History,Domestic,Fall 2022
+S00208,Zoe Singh,zoe.singh208@example.com,Economics,Domestic,Fall 2023
+S00209,Alex Martin,alex.martin209@example.com,Statistics,International,Fall 2025
+S00210,Grace Wood,grace.wood210@example.com,History,Domestic,Fall 2024
+S00211,Omar Martin,omar.martin211@example.com,Mathematics,International,Fall 2025
+S00212,Mei Ito,mei.ito212@example.com,Mathematics,Domestic,Fall 2021
+S00213,Priya Ito,priya.ito213@example.com,Economics,Domestic,Fall 2024
+S00214,Eva Khan,eva.khan214@example.com,Computer Science,Domestic,Fall 2024
+S00215,Mei Brown,mei.brown215@example.com,Computer Science,Domestic,Fall 2024
+S00216,Tariq Brown,tariq.brown216@example.com,Computer Science,Domestic,Fall 2021
+S00217,Mei Novak,mei.novak217@example.com,PSYCHOLOGY,International,Fall 2025
+S00218,Sam Novak,sam.novak218@example.com,English,International,Fall 2022
+S00219,Ivan Wood,ivan.wood219@example.com,History,,Fall 2021
+S00220,Tariq Brown,tariq.brown220@example.com,English,Domestic,Fall 2022
+S00221,Sam Novak,sam.novak221@example.com,Mathematics,Domestic,Fall 2022
+S00222,Noor Ito,noor.ito222@example.com,MATHEMATICS,International,Fall 2024
+S00223,Alex Martin,alex.martin223@example.com,Mathematics,International,Fall 2020
+S00224,Omar Ito,omar.ito224@example.com,English,,Fall 2023
+S00225,Mei Ito,mei.ito225@example.com,English,Domestic,Fall 2025
+S00226,Mei Novak,mei.novak226@example.com,History,Domestic,Fall 2021
+S00227,Noor Novak,noor.novak227@example.com,Biology,Domestic,Fall 2021
+S00228,Tariq Garcia,tariq.garcia228@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S00229,Ivan Smith,ivan.smith229@example.com,English,International,Fall 2024
+S00230,Mei Khan,mei.khan230@example.com,History,Domestic,Winter 2024
+S00231,Omar Brown,omar.brown231@example.com,BIOLOGY,Domestic,Fall 2021
+S00232,Ivan Brown,ivan.brown232@example.com,  Biology ,Domestic,Fall 2024
+S00233,Eva Smith,eva.smith233@example.com,History,Domestic,Fall 2022
+S00234,Alex Khan,alex.khan234@example.com,Economics,,Fall 2024
+S00235,Grace Roy,grace.roy235@example.com,Computer Science,Domestic,Fall 2021
+S00236,Omar Roy,omar.roy236@example.com,Mathematics,Domestic,Fall 2024
+S00237,Alex Singh,alex.singh237@example.com,English,International,Fall 2021
+S00238,Mei Chen,mei.chen238@example.com,Computer Science,Domestic,Fall 2021
+S00239,Liam Roy,liam.roy239@example.com,Computer Science,Domestic,Fall 2025
+S00240,Priya Wood,priya.wood240@example.com,Mathematics,Domestic,Fall 2020
+S00241,Eva Brown,eva.brown241@example.com,Computer Science,Domestic,Fall 2020
+S00242,Grace Khan,grace.khan242@example.com,Biology,Domestic,Fall 2020
+S00243,Mei Novak,mei.novak243@example.com,Economics,Domestic,Fall 2025
+S00244,Noor Garcia,noor.garcia244@example.com,History,Domestic,Fall 2020
+S00245,Sam Smith,sam.smith245@example.com,ENGLISH,Domestic,Fall 2023
+S00246,Grace Ito,grace.ito246@example.com,Computer Science,Domestic,Fall 2021
+S00247,Grace Ali,grace.ali247@example.com,Statistics,Domestic,Fall 2024
+S00248,Zoe Smith,zoe.smith248@example.com,Biology,International,Fall 2023
+S00249,Zoe Roy,zoe.roy249@example.com,Psychology,Domestic,Fall 2024
+S00250,Eva Garcia,eva.garcia250@example.com,Statistics,,Fall 2025
+S00251,Ivan Singh,ivan.singh251@example.com,BIOLOGY,Domestic,Fall 2020
+S00252,Sam Smith,sam.smith252@example.com,English,International,Fall 2021
+S00253,Zoe Brown,zoe.brown253@example.com,Computer Science,International,Fall 2020
+S00254,Tariq Ali,tariq.ali254@example.com,Economics,Domestic,Fall 2023
+S00255,Ivan Garcia,ivan.garcia255@example.com,Statistics,International,Fall 2020
+S00256,Grace Singh,grace.singh256@example.com,History,Domestic,Fall 2024
+S00257,Ivan Novak,ivan.novak257@example.com,Mathematics,Domestic,Fall 2023
+S00258,Liam Smith,liam.smith258@example.com,English,Domestic,Fall 2020
+S00259,Tariq Martin,tariq.martin259@example.com,Psychology,Domestic,Fall 2023
+S00260,Ivan Wood,ivan.wood260@example.com,Comp Sci,Domestic,Fall 2024
+S00261,Mei Brown,mei.brown261@example.com,Psychology,Domestic,Fall 2021
+S00262,Ivan Garcia,ivan.garcia262@example.com,  Computer Science ,Domestic,Fall 2021
+S00263,Sam Wood,sam.wood263@example.com,History,Domestic,Fall 2024
+S00264,Priya Brown,priya.brown264@example.com,Biology,Domestic,Fall 2022
+S00265,Grace Smith,grace.smith265@example.com,History,International,Fall 2022
+S00266,Alex Ito,alex.ito266@example.com,Psychology,Domestic,Fall 2021
+S00267,Grace Novak,grace.novak267@example.com,BIOLOGY,Domestic,Fall 2023
+S00268,Liam Garcia,liam.garcia268@example.com,Biology,Domestic,Fall 2021
+S00269,Tariq Ito,tariq.ito269@example.com,Economics,Domestic,Fall 2024
+S00270,Alex Khan,alex.khan270@example.com,History,Domestic,Fall 2021
+S00271,Mei Singh,mei.singh271@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S00272,Priya Chen,priya.chen272@example.com,Psychology,Domestic,Fall 2020
+S00273,Ivan Brown,ivan.brown273@example.com,Biology,Domestic,Fall 2024
+S00274,Alex Novak,alex.novak274@example.com,Computer Science,International,Fall 2025
+S00275,Grace Garcia,grace.garcia275@example.com,Economics,Domestic,Fall 2025
+S00276,Alex Brown,alex.brown276@example.com,Computer Science,Domestic,Winter 2023
+S00277,Zoe Brown,zoe.brown277@example.com,Biology,,Fall 2025
+S00278,Grace Garcia,grace.garcia278@example.com,Mathematics,Domestic,Fall 2025
+S00279,Liam Roy,liam.roy279@example.com,Statistics,Domestic,Fall 2022
+S00280,Sam Ali,sam.ali280@example.com,Biology,Domestic,Fall 2021
+S00281,Zoe Ito,zoe.ito281@example.com,Statistics,International,Fall 2025
+S00282,Omar Chen,omar.chen282@example.com,Computer Science,Domestic,Fall 2021
+S00283,Priya Ito,priya.ito283@example.com,Economics,Domestic,Fall 2024
+S00284,Eva Ito,eva.ito284@example.com,Psychology,International,Fall 2024
+S00285,Grace Brown,grace.brown285@example.com,  Economics ,International,Fall 2023
+S00286,Sam Novak,sam.novak286@example.com,Comp Sci,Domestic,Fall 2024
+S00287,Alex Brown,alex.brown287@example.com,Mathematics,Domestic,Fall 2022
+S00288,Alex Brown,alex.brown288@example.com,Biology,International,Fall 2022
+S00289,Sam Martin,sam.martin289@example.com,English,Domestic,Fall 2020
+S00290,Zoe Khan,zoe.khan290@example.com,Economics,Domestic,Fall 2022
+S00291,Liam Martin,liam.martin291@example.com,Economics,Domestic,Fall 2025
+S00292,Sam Brown,sam.brown292@example.com,COMPUTER SCIENCE,International,Fall 2021
+S00293,Alex Roy,alex.roy293@example.com,Economics,Domestic,Fall 2020
+S00294,Grace Chen,grace.chen294@example.com,Biology,Domestic,Winter 2026
+S00295,Liam Ito,liam.ito295@example.com,Statistics,Domestic,Fall 2025
+S00296,Sam Brown,sam.brown296@example.com,Economics,Domestic,Winter 2025
+S00297,Zoe Ito,zoe.ito297@example.com,Mathematics,International,Fall 2024
+S00298,Sam Martin,sam.martin298@example.com,Computer Science,Domestic,Winter 2024
+S00299,Ivan Wood,ivan.wood299@example.com,Statistics,Domestic,Fall 2025
+S00300,Sam Singh,sam.singh300@example.com,Psychology,Domestic,Fall 2020
+S00301,Priya Ito,priya.ito301@example.com,Statistics,Domestic,Fall 2024
+S00302,Tariq Smith,tariq.smith302@example.com,  History ,Domestic,Fall 2025
+S00303,Liam Singh,liam.singh303@example.com,Statistics,Domestic,Winter 2023
+S00304,Eva Roy,eva.roy304@example.com,History,Domestic,Fall 2021
+S00305,Sam Ali,sam.ali305@example.com,COMPUTER SCIENCE,Domestic,Fall 2021
+S00306,Alex Ito,alex.ito306@example.com,English,Domestic,Fall 2025
+S00307,Noor Chen,noor.chen307@example.com,Computer Science,Domestic,Fall 2024
+S00308,Priya Wood,priya.wood308@example.com,Psychology,Domestic,Fall 2025
+S00309,Omar Novak,omar.novak309@example.com,Economics,Domestic,Fall 2022
+S00310,Omar Ali,omar.ali310@example.com,Psychology,Domestic,Fall 2024
+S00311,Omar Brown,omar.brown311@example.com,Psychology,,Fall 2025
+S00312,Mei Garcia,mei.garcia312@example.com,Biology,Domestic,Fall 2023
+S00313,Omar Martin,omar.martin313@example.com,Computer Science,Domestic,Winter 2023
+S00314,Liam Ali,liam.ali314@example.com,Economics,International,Fall 2021
+S00315,Sam Singh,sam.singh315@example.com,Biology,Domestic,Fall 2024
+S00316,Tariq Chen,tariq.chen316@example.com,Biology,International,Fall 2021
+S00317,Eva Brown,eva.brown317@example.com,English,International,Fall 2020
+S00318,Liam Roy,liam.roy318@example.com,Statistics,Domestic,Winter 2023
+S00319,Liam Smith,liam.smith319@example.com,Mathematics,International,Fall 2020
+S00320,Priya Khan,priya.khan320@example.com,Psychology,Domestic,Fall 2024
+S00321,Priya Wood,priya.wood321@example.com,Psychology,Domestic,Fall 2025
+S00322,Alex Singh,alex.singh322@example.com,English,Domestic,Winter 2024
+S00323,Grace Ali,grace.ali323@example.com,History,Domestic,Fall 2021
+S00324,Sam Khan,sam.khan324@example.com,Mathematics,Domestic,Fall 2024
+S00325,Sam Smith,sam.smith325@example.com,Economics,International,Fall 2024
+S00326,Ivan Ali,ivan.ali326@example.com,Biology,Domestic,Fall 2023
+S00327,Alex Martin,alex.martin327@example.com,Mathematics,Domestic,Fall 2024
+S00328,Ivan Smith,ivan.smith328@example.com,Mathematics,Domestic,Fall 2023
+S00329,Tariq Ali,tariq.ali329@example.com,History,International,Fall 2022
+S00330,Eva Khan,eva.khan330@example.com,COMPUTER SCIENCE,Domestic,Fall 2023
+S00331,Alex Brown,alex.brown331@example.com,Mathematics,International,Winter 2026
+S00332,Ivan Smith,ivan.smith332@example.com,Psychology,Domestic,Fall 2022
+S00333,Alex Brown,alex.brown333@example.com,Statistics,Domestic,Fall 2024
+S00334,Ivan Novak,ivan.novak334@example.com,Mathematics,International,Fall 2025
+S00335,Priya Smith,priya.smith335@example.com,Mathematics,Domestic,Fall 2023
+S00336,Omar Khan,omar.khan336@example.com,Comp Sci,International,Fall 2025
+S00337,Mei Ali,mei.ali337@example.com,Statistics,Domestic,Fall 2025
+S00338,Alex Ito,alex.ito338@example.com,Biology,Domestic,Fall 2025
+S00339,Ivan Brown,ivan.brown339@example.com,PSYCHOLOGY,Domestic,Fall 2022
+S00340,Noor Wood,noor.wood340@example.com,Biology,Domestic,Winter 2025
+S00341,Priya Novak,priya.novak341@example.com,Statistics,Domestic,Fall 2025
+S00342,Mei Smith,mei.smith342@example.com,Psychology,Domestic,Fall 2022
+S00343,Priya Ali,priya.ali343@example.com,Economics,Domestic,Fall 2020
+S00344,Mei Singh,mei.singh344@example.com,Statistics,Domestic,Fall 2020
+S00345,Eva Brown,eva.brown345@example.com,Computer Science,Domestic,Fall 2024
+S00346,Grace Garcia,grace.garcia346@example.com,English,Domestic,Fall 2024
+S00347,Sam Ito,sam.ito347@example.com,History,Domestic,Winter 2026
+S00348,Ivan Chen,ivan.chen348@example.com,Psychology,International,Fall 2022
+S00349,Eva Khan,eva.khan349@example.com,Economics,Domestic,Fall 2021
+S00350,Liam Garcia,liam.garcia350@example.com,Economics,International,Fall 2021
+S00351,Eva Brown,eva.brown351@example.com,Computer Science,Domestic,Fall 2020
+S00352,Tariq Brown,tariq.brown352@example.com,Economics,Domestic,Fall 2024
+S00353,Sam Khan,sam.khan353@example.com,Mathematics,Domestic,Fall 2024
+S00354,Tariq Smith,tariq.smith354@example.com,Statistics,Domestic,Fall 2023
+S00355,Grace Singh,grace.singh355@example.com,Biology,Domestic,Fall 2021
+S00356,Priya Smith,priya.smith356@example.com,Mathematics,Domestic,Winter 2026
+S00357,Sam Ito,sam.ito357@example.com,Biology,International,Fall 2025
+S00358,Zoe Smith,zoe.smith358@example.com,Economics,Domestic,Winter 2026
+S00359,Priya Wood,priya.wood359@example.com,Mathematics,Domestic,Fall 2022
+S00360,Liam Ali,liam.ali360@example.com,Mathematics,Domestic,Fall 2024
+S00361,Omar Novak,omar.novak361@example.com,Psychology,Domestic,Winter 2026
+S00362,Tariq Chen,tariq.chen362@example.com,Statistics,Domestic,Fall 2023
+S00363,Zoe Wood,zoe.wood363@example.com,Statistics,Domestic,Fall 2020
+S00364,Grace Smith,grace.smith364@example.com,Statistics,Domestic,Fall 2022
+S00365,Eva Ito,eva.ito365@example.com,Computer Science,Domestic,Fall 2022
+S00366,Tariq Ito,tariq.ito366@example.com,Psychology,Domestic,Fall 2020
+S00367,Tariq Khan,tariq.khan367@example.com,Computer Science,International,Fall 2024
+S00368,Priya Brown,priya.brown368@example.com,STATISTICS,International,Fall 2023
+S00369,Tariq Singh,tariq.singh369@example.com,History,International,Fall 2021
+S00370,Tariq Singh,tariq.singh370@example.com,Economics,Domestic,Fall 2021
+S00371,Tariq Ito,tariq.ito371@example.com,Biology,Domestic,Fall 2022
+S00372,Ivan Martin,ivan.martin372@example.com,Computer Science,Domestic,Fall 2025
+S00373,Grace Khan,grace.khan373@example.com,English,International,Winter 2024
+S00374,Ivan Martin,ivan.martin374@example.com,Computer Science,Domestic,Fall 2020
+S00375,Grace Ito,grace.ito375@example.com,Economics,Domestic,Fall 2021
+S00376,Ivan Singh,ivan.singh376@example.com,Biology,Domestic,Fall 2025
+S00377,Mei Novak,mei.novak377@example.com,Economics,Domestic,Winter 2025
+S00378,Eva Novak,eva.novak378@example.com,Biology,Domestic,Fall 2020
+S00379,Zoe Brown,zoe.brown379@example.com,Statistics,Domestic,Winter 2024
+S00380,Priya Brown,priya.brown380@example.com,History,Domestic,Fall 2025
+S00381,Sam Singh,sam.singh381@example.com,MATHEMATICS,Domestic,Fall 2020
+S00382,Noor Martin,noor.martin382@example.com,Computer Science,Domestic,Fall 2021
+S00383,Liam Martin,liam.martin383@example.com,English,Domestic,Fall 2025
+S00384,Tariq Novak,tariq.novak384@example.com,Computer Science,Domestic,Fall 2021
+S00385,Noor Ali,noor.ali385@example.com,  Computer Science ,Domestic,Fall 2022
+S00386,Alex Khan,alex.khan386@example.com,Economics,Domestic,Fall 2021
+S00387,Ivan Novak,ivan.novak387@example.com,English,Domestic,Winter 2024
+S00388,Priya Singh,priya.singh388@example.com,Computer Science,Domestic,Fall 2020
+S00389,Noor Khan,noor.khan389@example.com,Statistics,Domestic,Fall 2024
+S00390,Sam Garcia,sam.garcia390@example.com,Biology,Domestic,Fall 2021
+S00391,Grace Ito,grace.ito391@example.com,Mathematics,Domestic,Fall 2024
+S00392,Liam Brown,liam.brown392@example.com,Computer Science,Domestic,Fall 2020
+S00393,Grace Ali,grace.ali393@example.com,Computer Science,Domestic,Fall 2022
+S00394,Zoe Brown,zoe.brown394@example.com,Computer Science,International,Fall 2020
+S00395,Tariq Chen,tariq.chen395@example.com,Comp Sci,,Fall 2023
+S00396,Grace Wood,grace.wood396@example.com,Computer Science,International,Winter 2024
+S00397,Tariq Ali,tariq.ali397@example.com,Biology,Domestic,Winter 2024
+S00398,Alex Brown,alex.brown398@example.com,Biology,Domestic,Fall 2023
+S00399,Mei Wood,mei.wood399@example.com,Biology,International,Fall 2020
+S00400,Mei Ito,mei.ito400@example.com,Economics,International,Fall 2024
+S00401,Zoe Khan,zoe.khan401@example.com,Economics,Domestic,Fall 2024
+S00402,Grace Garcia,grace.garcia402@example.com,Economics,Domestic,Fall 2021
+S00403,Zoe Smith,zoe.smith403@example.com,Computer Science,Domestic,Fall 2024
+S00404,Noor Wood,noor.wood404@example.com,Biology,Domestic,Fall 2023
+S00405,Eva Wood,eva.wood405@example.com,Economics,,Fall 2023
+S00406,Tariq Brown,tariq.brown406@example.com,Biology,International,Fall 2024
+S00407,Priya Novak,priya.novak407@example.com,Statistics,International,Fall 2023
+S00408,Zoe Ito,zoe.ito408@example.com,STATISTICS,Domestic,Fall 2022
+S00409,Omar Roy,omar.roy409@example.com,Economics,Domestic,Fall 2024
+S00410,Mei Singh,mei.singh410@example.com,History,Domestic,Fall 2022
+S00411,Eva Brown,eva.brown411@example.com,Biology,Domestic,Fall 2024
+S00412,Mei Smith,mei.smith412@example.com,Psychology,Domestic,Fall 2025
+S00413,Noor Brown,noor.brown413@example.com,English,International,Fall 2023
+S00414,Mei Wood,mei.wood414@example.com,Mathematics,Domestic,Winter 2025
+S00415,Zoe Novak,zoe.novak415@example.com,Economics,Domestic,Fall 2025
+S00416,Tariq Wood,tariq.wood416@example.com,Mathematics,Domestic,Fall 2025
+S00417,Omar Roy,omar.roy417@example.com,Psychology,,Fall 2020
+S00418,Omar Khan,omar.khan418@example.com,Mathematics,Domestic,Fall 2025
+S00419,Ivan Chen,ivan.chen419@example.com,Biology,Domestic,Fall 2022
+S00420,Noor Ito,noor.ito420@example.com,English,International,Fall 2023
+S00421,Omar Singh,omar.singh421@example.com,Biology,Domestic,Fall 2025
+S00422,Sam Ito,sam.ito422@example.com,English,Domestic,Fall 2024
+S00423,Alex Chen,alex.chen423@example.com,  Psychology ,Domestic,Fall 2023
+S00424,Alex Garcia,alex.garcia424@example.com,History,International,Fall 2025
+S00425,Mei Khan,mei.khan425@example.com,PSYCHOLOGY,Domestic,Fall 2021
+S00426,Liam Singh,liam.singh426@example.com,COMPUTER SCIENCE,Domestic,Fall 2023
+S00427,Priya Ali,priya.ali427@example.com,Biology,Domestic,Fall 2024
+S00428,Priya Wood,priya.wood428@example.com,Computer Science,Domestic,Fall 2021
+S00429,Zoe Brown,zoe.brown429@example.com,Mathematics,International,Fall 2021
+S00430,Priya Martin,priya.martin430@example.com,Psychology,International,Fall 2023
+S00431,Tariq Brown,tariq.brown431@example.com,Psychology,Domestic,Fall 2025
+S00432,Priya Novak,priya.novak432@example.com,Mathematics,Domestic,Fall 2024
+S00433,Omar Novak,omar.novak433@example.com,Mathematics,Domestic,Fall 2021
+S00434,Zoe Martin,zoe.martin434@example.com,Mathematics,Domestic,Fall 2025
+S00435,Alex Ito,alex.ito435@example.com,Psychology,Domestic,Fall 2024
+S00436,Tariq Wood,tariq.wood436@example.com,Statistics,Domestic,Fall 2022
+S00437,Mei Brown,mei.brown437@example.com,Economics,Domestic,Fall 2024
+S00438,Priya Novak,priya.novak438@example.com,Computer Science,Domestic,Fall 2021
+S00439,Tariq Novak,tariq.novak439@example.com,Biology,Domestic,Winter 2024
+S00440,Omar Ito,omar.ito440@example.com,Psychology,Domestic,Winter 2025
+S00441,Eva Ali,eva.ali441@example.com,Comp Sci,Domestic,Fall 2025
+S00442,Alex Ali,alex.ali442@example.com,Economics,International,Fall 2020
+S00443,Priya Brown,priya.brown443@example.com,Biology,International,Fall 2021
+S00444,Zoe Martin,zoe.martin444@example.com,Economics,Domestic,Fall 2023
+S00445,Alex Novak,alex.novak445@example.com,Biology,Domestic,Fall 2025
+S00446,Tariq Novak,tariq.novak446@example.com,Economics,Domestic,Winter 2023
+S00447,Mei Khan,mei.khan447@example.com,Comp Sci,Domestic,Fall 2022
+S00448,Liam Wood,liam.wood448@example.com,Computer Science,Domestic,Fall 2023
+S00449,Sam Novak,sam.novak449@example.com,History,Domestic,Winter 2026
+S00450,Ivan Wood,ivan.wood450@example.com,Psychology,Domestic,Fall 2022
+S00451,Noor Novak,noor.novak451@example.com,History,International,Winter 2023
+S00452,Ivan Ito,ivan.ito452@example.com,Statistics,International,Fall 2025
+S00453,Sam Chen,sam.chen453@example.com,English,International,Fall 2021
+S00454,Omar Khan,omar.khan454@example.com,Computer Science,Domestic,Fall 2022
+S00455,Zoe Ali,zoe.ali455@example.com,Biology,Domestic,Winter 2026
+S00456,Eva Brown,eva.brown456@example.com,MATHEMATICS,Domestic,Fall 2022
+S00457,Sam Khan,sam.khan457@example.com,English,International,Fall 2021
+S00458,Alex Roy,alex.roy458@example.com,PSYCHOLOGY,Domestic,Winter 2023
+S00459,Grace Ito,grace.ito459@example.com,Computer Science,Domestic,Fall 2020
+S00460,Noor Novak,noor.novak460@example.com,Psychology,Domestic,Fall 2020
+S00461,Alex Chen,alex.chen461@example.com,English,Domestic,Fall 2021
+S00462,Zoe Martin,zoe.martin462@example.com,Psychology,Domestic,Fall 2022
+S00463,Liam Roy,liam.roy463@example.com,Economics,Domestic,Winter 2024
+S00464,Omar Garcia,omar.garcia464@example.com,Economics,Domestic,Fall 2021
+S00465,Zoe Chen,zoe.chen465@example.com,HISTORY,Domestic,Fall 2020
+S00466,Liam Ito,liam.ito466@example.com,BIOLOGY,,Winter 2023
+S00467,Noor Garcia,noor.garcia467@example.com,Statistics,Domestic,Winter 2025
+S00468,Eva Roy,eva.roy468@example.com,  Psychology ,International,Fall 2022
+S00469,Eva Khan,eva.khan469@example.com,Psychology,Domestic,Fall 2022
+S00470,Priya Garcia,priya.garcia470@example.com,Biology,Domestic,Fall 2025
+S00471,Eva Brown,eva.brown471@example.com,Economics,Domestic,Fall 2021
+S00472,Mei Garcia,mei.garcia472@example.com,Mathematics,,Fall 2024
+S00473,Omar Martin,omar.martin473@example.com,English,Domestic,Winter 2024
+S00474,Liam Singh,liam.singh474@example.com,Biology,International,Fall 2023
+S00475,Zoe Smith,zoe.smith475@example.com,History,Domestic,Fall 2020
+S00476,Zoe Martin,zoe.martin476@example.com,English,Domestic,Fall 2024
+S00477,Liam Singh,liam.singh477@example.com,Mathematics,Domestic,Fall 2022
+S00478,Mei Brown,mei.brown478@example.com,Statistics,Domestic,Fall 2023
+S00479,Zoe Novak,zoe.novak479@example.com,Computer Science,Domestic,Fall 2023
+S00480,Liam Garcia,liam.garcia480@example.com,Mathematics,Domestic,Fall 2022
+S00481,Alex Singh,alex.singh481@example.com,Psychology,Domestic,Fall 2025
+S00482,Mei Chen,mei.chen482@example.com,Psychology,Domestic,Fall 2023
+S00483,Omar Novak,omar.novak483@example.com,  Economics ,Domestic,Fall 2021
+S00484,Eva Wood,eva.wood484@example.com,Statistics,Domestic,Fall 2025
+S00485,Liam Chen,liam.chen485@example.com,Computer Science,Domestic,Fall 2023
+S00486,Tariq Ito,tariq.ito486@example.com,Mathematics,International,Fall 2023
+S00487,Sam Ito,sam.ito487@example.com,English,Domestic,Fall 2023
+S00488,Ivan Roy,ivan.roy488@example.com,Comp Sci,Domestic,Fall 2020
+S00489,Eva Brown,eva.brown489@example.com,Mathematics,Domestic,Fall 2021
+S00490,Eva Ito,eva.ito490@example.com,History,Domestic,Fall 2024
+S00491,Alex Khan,alex.khan491@example.com,Biology,Domestic,Fall 2020
+S00492,Alex Ali,alex.ali492@example.com,History,International,Fall 2022
+S00493,Priya Smith,priya.smith493@example.com,Psychology,International,Fall 2024
+S00494,Grace Ali,grace.ali494@example.com,Mathematics,,Fall 2023
+S00495,Sam Brown,sam.brown495@example.com,Psychology,International,Fall 2022
+S00496,Zoe Roy,zoe.roy496@example.com,Mathematics,Domestic,Fall 2023
+S00497,Ivan Khan,ivan.khan497@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S00498,Alex Ito,alex.ito498@example.com,Biology,Domestic,Fall 2022
+S00499,Noor Ito,noor.ito499@example.com,Biology,International,Fall 2021
+S00500,Sam Ali,sam.ali500@example.com,English,International,Fall 2023
+S00501,Zoe Martin,zoe.martin501@example.com,English,,Fall 2021
+S00502,Mei Ali,mei.ali502@example.com,Computer Science,Domestic,Fall 2020
+S00503,Liam Khan,liam.khan503@example.com,English,International,Fall 2020
+S00504,Zoe Garcia,zoe.garcia504@example.com,Psychology,International,Fall 2023
+S00505,Grace Garcia,grace.garcia505@example.com,ECONOMICS,Domestic,Fall 2022
+S00506,Zoe Chen,zoe.chen506@example.com,Statistics,International,Fall 2023
+S00507,Zoe Brown,zoe.brown507@example.com,Computer Science,Domestic,Fall 2024
+S00508,Liam Martin,liam.martin508@example.com,English,Domestic,Winter 2023
+S00509,Liam Khan,liam.khan509@example.com,Statistics,Domestic,Fall 2025
+S00510,Omar Brown,omar.brown510@example.com,Biology,Domestic,Winter 2025
+S00511,Grace Ito,grace.ito511@example.com,Mathematics,Domestic,Fall 2022
+S00512,Omar Wood,omar.wood512@example.com,Mathematics,Domestic,Fall 2024
+S00513,Ivan Chen,ivan.chen513@example.com,Statistics,Domestic,Fall 2021
+S00514,Alex Singh,alex.singh514@example.com,Computer Science,Domestic,Fall 2022
+S00515,Sam Chen,sam.chen515@example.com,Computer Science,Domestic,Fall 2024
+S00516,Sam Khan,sam.khan516@example.com,Biology,Domestic,Fall 2023
+S00517,Liam Garcia,liam.garcia517@example.com,Economics,Domestic,Fall 2023
+S00518,Zoe Ali,zoe.ali518@example.com,Psychology,International,Fall 2022
+S00519,Priya Ito,priya.ito519@example.com,Economics,Domestic,Winter 2026
+S00520,Eva Chen,eva.chen520@example.com,Mathematics,Domestic,Fall 2021
+S00521,Eva Smith,eva.smith521@example.com,Biology,Domestic,Winter 2023
+S00522,Eva Martin,eva.martin522@example.com,PSYCHOLOGY,,Fall 2025
+S00523,Alex Garcia,alex.garcia523@example.com,Computer Science,Domestic,Fall 2023
+S00524,Liam Novak,liam.novak524@example.com,Psychology,Domestic,Fall 2024
+S00525,Grace Chen,grace.chen525@example.com,English,Domestic,Fall 2025
+S00526,Eva Brown,eva.brown526@example.com,Psychology,Domestic,Winter 2024
+S00527,Zoe Wood,zoe.wood527@example.com,Statistics,Domestic,Fall 2022
+S00528,Liam Garcia,liam.garcia528@example.com,Psychology,Domestic,Fall 2025
+S00529,Grace Roy,grace.roy529@example.com,Statistics,Domestic,Winter 2025
+S00530,Tariq Khan,tariq.khan530@example.com,Economics,International,Fall 2023
+S00531,Eva Singh,eva.singh531@example.com,Psychology,International,Fall 2023
+S00532,Noor Ito,noor.ito532@example.com,English,Domestic,Fall 2020
+S00533,Ivan Chen,ivan.chen533@example.com,Mathematics,Domestic,Fall 2024
+S00534,Grace Novak,grace.novak534@example.com,Computer Science,Domestic,Winter 2025
+S00535,Zoe Garcia,zoe.garcia535@example.com,English,Domestic,Fall 2023
+S00536,Tariq Martin,tariq.martin536@example.com,  STATISTICS ,Domestic,Winter 2025
+S00537,Ivan Ito,ivan.ito537@example.com,Psychology,Domestic,Fall 2020
+S00538,Ivan Ito,ivan.ito538@example.com,COMPUTER SCIENCE,Domestic,Fall 2024
+S00539,Noor Smith,noor.smith539@example.com,Statistics,Domestic,Fall 2025
+S00540,Tariq Ali,tariq.ali540@example.com,Biology,Domestic,Fall 2021
+S00541,Noor Novak,noor.novak541@example.com,Biology,Domestic,Fall 2023
+S00542,Liam Khan,liam.khan542@example.com,Biology,Domestic,Fall 2023
+S00543,Sam Smith,sam.smith543@example.com,English,International,Fall 2022
+S00544,Liam Novak,liam.novak544@example.com,Statistics,International,Fall 2024
+S00545,Sam Novak,sam.novak545@example.com,Statistics,Domestic,Fall 2023
+S00546,Alex Wood,alex.wood546@example.com,Computer Science,Domestic,Fall 2023
+S00547,Ivan Chen,ivan.chen547@example.com,Economics,,Fall 2025
+S00548,Tariq Chen,tariq.chen548@example.com,Biology,Domestic,Fall 2024
+S00549,Noor Ito,noor.ito549@example.com,Biology,Domestic,Winter 2023
+S00550,Alex Wood,alex.wood550@example.com,  Biology ,Domestic,Fall 2024
+S00551,Noor Khan,noor.khan551@example.com,Economics,Domestic,Fall 2021
+S00552,Sam Martin,sam.martin552@example.com,PSYCHOLOGY,Domestic,Fall 2021
+S00553,Liam Roy,liam.roy553@example.com,Mathematics,Domestic,Fall 2025
+S00554,Tariq Ito,tariq.ito554@example.com,English,Domestic,Fall 2021
+S00555,Sam Brown,sam.brown555@example.com,Statistics,Domestic,Fall 2022
+S00556,Ivan Wood,ivan.wood556@example.com,Mathematics,International,Fall 2023
+S00557,Ivan Chen,ivan.chen557@example.com,Economics,Domestic,Fall 2025
+S00558,Liam Wood,liam.wood558@example.com,Computer Science,Domestic,Fall 2021
+S00559,Grace Garcia,grace.garcia559@example.com,Economics,Domestic,Fall 2022
+S00560,Ivan Chen,ivan.chen560@example.com,Biology,Domestic,Fall 2023
+S00561,Liam Novak,liam.novak561@example.com,Computer Science,Domestic,Fall 2023
+S00562,Eva Chen,eva.chen562@example.com,History,Domestic,Fall 2025
+S00563,Ivan Novak,ivan.novak563@example.com,Biology,Domestic,Fall 2022
+S00564,Eva Novak,eva.novak564@example.com,  Psychology ,Domestic,Fall 2023
+S00565,Omar Singh,omar.singh565@example.com,Psychology,Domestic,Fall 2023
+S00566,Eva Martin,eva.martin566@example.com,Mathematics,Domestic,Fall 2021
+S00567,Sam Martin,sam.martin567@example.com,  Biology ,Domestic,Fall 2024
+S00568,Liam Ali,liam.ali568@example.com,Psychology,International,Fall 2024
+S00569,Tariq Roy,tariq.roy569@example.com,Psychology,International,Fall 2020
+S00570,Omar Singh,omar.singh570@example.com,Psychology,International,Fall 2020
+S00571,Sam Novak,sam.novak571@example.com,Mathematics,International,Fall 2020
+S00572,Omar Wood,omar.wood572@example.com,Psychology,Domestic,Fall 2020
+S00573,Ivan Garcia,ivan.garcia573@example.com,Psychology,Domestic,Fall 2022
+S00574,Omar Khan,omar.khan574@example.com,Mathematics,Domestic,Fall 2021
+S00575,Priya Brown,priya.brown575@example.com,Economics,International,Fall 2023
+S00576,Tariq Ito,tariq.ito576@example.com,Economics,International,Fall 2022
+S00577,Noor Khan,noor.khan577@example.com,Psychology,International,Fall 2021
+S00578,Priya Roy,priya.roy578@example.com,Computer Science,Domestic,Fall 2025
+S00579,Ivan Garcia,ivan.garcia579@example.com,MATHEMATICS,Domestic,Fall 2022
+S00580,Noor Garcia,noor.garcia580@example.com,MATHEMATICS,Domestic,Fall 2023
+S00581,Sam Garcia,sam.garcia581@example.com,English,Domestic,Fall 2024
+S00582,Liam Novak,liam.novak582@example.com,History,International,Fall 2022
+S00583,Zoe Smith,zoe.smith583@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S00584,Liam Smith,liam.smith584@example.com,  Economics ,International,Fall 2023
+S00585,Omar Novak,omar.novak585@example.com,History,Domestic,Fall 2022
+S00586,Grace Chen,grace.chen586@example.com,STATISTICS,Domestic,Fall 2025
+S00587,Ivan Khan,ivan.khan587@example.com,Statistics,Domestic,Fall 2023
+S00588,Alex Smith,alex.smith588@example.com,English,International,Fall 2024
+S00589,Noor Roy,noor.roy589@example.com,Biology,International,Fall 2021
+S00590,Mei Chen,mei.chen590@example.com,English,International,Fall 2025
+S00591,Liam Singh,liam.singh591@example.com,Computer Science,Domestic,Fall 2025
+S00592,Alex Garcia,alex.garcia592@example.com,ECONOMICS,Domestic,Fall 2024
+S00593,Noor Ito,noor.ito593@example.com,  Psychology ,Domestic,Fall 2024
+S00594,Sam Chen,sam.chen594@example.com,Mathematics,Domestic,Fall 2020
+S00595,Alex Wood,alex.wood595@example.com,Biology,Domestic,Fall 2023
+S00596,Zoe Chen,zoe.chen596@example.com,English,Domestic,Fall 2020
+S00597,Sam Smith,sam.smith597@example.com,Comp Sci,Domestic,Fall 2021
+S00598,Priya Ito,priya.ito598@example.com,Computer Science,International,Fall 2025
+S00599,Alex Martin,alex.martin599@example.com,Biology,Domestic,Fall 2021
+S00600,Ivan Wood,ivan.wood600@example.com,Psychology,Domestic,Fall 2023
+S00601,Omar Smith,omar.smith601@example.com,Psychology,International,Fall 2022
+S00602,Zoe Garcia,zoe.garcia602@example.com,Computer Science,Domestic,Fall 2021
+S00603,Omar Singh,omar.singh603@example.com,Psychology,Domestic,Winter 2023
+S00604,Zoe Martin,zoe.martin604@example.com,Economics,Domestic,Fall 2021
+S00605,Ivan Singh,ivan.singh605@example.com,Computer Science,Domestic,Fall 2025
+S00606,Noor Singh,noor.singh606@example.com,  Mathematics ,Domestic,Winter 2024
+S00607,Omar Novak,omar.novak607@example.com,Psychology,Domestic,Winter 2025
+S00608,Sam Ali,sam.ali608@example.com,ECONOMICS,International,Fall 2021
+S00609,Liam Chen,liam.chen609@example.com,Statistics,Domestic,Fall 2020
+S00610,Tariq Ito,tariq.ito610@example.com,BIOLOGY,,Fall 2025
+S00611,Sam Khan,sam.khan611@example.com,History,Domestic,Fall 2023
+S00612,Alex Garcia,alex.garcia612@example.com,Mathematics,Domestic,Fall 2020
+S00613,Noor Garcia,noor.garcia613@example.com,Biology,Domestic,Fall 2024
+S00614,Grace Chen,grace.chen614@example.com,Biology,Domestic,Fall 2020
+S00615,Omar Chen,omar.chen615@example.com,  Biology ,Domestic,Fall 2022
+S00616,Ivan Ito,ivan.ito616@example.com,Economics,Domestic,Fall 2022
+S00617,Omar Khan,omar.khan617@example.com,Biology,Domestic,Fall 2022
+S00618,Grace Martin,grace.martin618@example.com,  Computer Science ,Domestic,Fall 2025
+S00619,Priya Smith,priya.smith619@example.com,Economics,Domestic,Fall 2024
+S00620,Eva Brown,eva.brown620@example.com,Computer Science,Domestic,Fall 2021
+S00621,Priya Brown,priya.brown621@example.com,  Psychology ,Domestic,Winter 2025
+S00622,Sam Khan,sam.khan622@example.com,Mathematics,Domestic,Winter 2025
+S00623,Mei Wood,mei.wood623@example.com,BIOLOGY,International,Winter 2023
+S00624,Tariq Brown,tariq.brown624@example.com,Biology,Domestic,Fall 2024
+S00625,Priya Singh,priya.singh625@example.com,Computer Science,Domestic,Fall 2025
+S00626,Sam Roy,sam.roy626@example.com,Economics,Domestic,Fall 2025
+S00627,Alex Roy,alex.roy627@example.com,English,Domestic,Fall 2020
+S00628,Priya Khan,priya.khan628@example.com,English,Domestic,Fall 2022
+S00629,Noor Roy,noor.roy629@example.com,Psychology,Domestic,Fall 2025
+S00630,Mei Smith,mei.smith630@example.com,Psychology,Domestic,Winter 2023
+S00631,Alex Chen,alex.chen631@example.com,Economics,Domestic,Fall 2020
+S00632,Noor Smith,noor.smith632@example.com,Computer Science,International,Fall 2023
+S00633,Mei Brown,mei.brown633@example.com,Psychology,Domestic,Fall 2025
+S00634,Mei Martin,mei.martin634@example.com,STATISTICS,International,Fall 2023
+S00635,Liam Martin,liam.martin635@example.com,Mathematics,International,Fall 2024
+S00636,Zoe Ali,zoe.ali636@example.com,Psychology,Domestic,Winter 2026
+S00637,Noor Khan,noor.khan637@example.com,Computer Science,Domestic,Fall 2021
+S00638,Alex Brown,alex.brown638@example.com,English,Domestic,Fall 2022
+S00639,Zoe Singh,zoe.singh639@example.com,ENGLISH,Domestic,Fall 2024
+S00640,Eva Khan,eva.khan640@example.com,Mathematics,International,Fall 2023
+S00641,Alex Roy,alex.roy641@example.com,Mathematics,International,Fall 2021
+S00642,Liam Novak,liam.novak642@example.com,Psychology,International,Fall 2023
+S00643,Priya Ito,priya.ito643@example.com,Computer Science,International,Fall 2020
+S00644,Noor Ito,noor.ito644@example.com,Economics,International,Fall 2020
+S00645,Liam Garcia,liam.garcia645@example.com,Mathematics,Domestic,Fall 2021
+S00646,Mei Roy,mei.roy646@example.com,Statistics,Domestic,Fall 2024
+S00647,Grace Smith,grace.smith647@example.com,Psychology,Domestic,Fall 2021
+S00648,Noor Smith,noor.smith648@example.com,Biology,Domestic,Fall 2021
+S00649,Mei Novak,mei.novak649@example.com,Mathematics,Domestic,Fall 2025
+S00650,Ivan Singh,ivan.singh650@example.com,Computer Science,International,Fall 2020
+S00651,Liam Chen,liam.chen651@example.com,Computer Science,Domestic,Fall 2024
+S00652,Tariq Khan,tariq.khan652@example.com,Statistics,Domestic,Fall 2021
+S00653,Alex Garcia,alex.garcia653@example.com,History,International,Fall 2021
+S00654,Sam Novak,sam.novak654@example.com,Biology,Domestic,Fall 2023
+S00655,Alex Roy,alex.roy655@example.com,Computer Science,Domestic,Winter 2025
+S00656,Ivan Ito,ivan.ito656@example.com,Statistics,Domestic,Fall 2025
+S00657,Sam Khan,sam.khan657@example.com,English,International,Fall 2023
+S00658,Priya Smith,priya.smith658@example.com,Economics,International,Fall 2021
+S00659,Alex Novak,alex.novak659@example.com,Statistics,Domestic,Fall 2025
+S00660,Zoe Garcia,zoe.garcia660@example.com,Biology,Domestic,Fall 2025
+S00661,Liam Roy,liam.roy661@example.com,Biology,International,Fall 2022
+S00662,Priya Khan,priya.khan662@example.com,Biology,Domestic,Fall 2022
+S00663,Eva Garcia,eva.garcia663@example.com,Economics,International,Winter 2024
+S00664,Noor Chen,noor.chen664@example.com,Computer Science,Domestic,Fall 2023
+S00665,Omar Ito,omar.ito665@example.com,Psychology,International,Fall 2024
+S00666,Noor Wood,noor.wood666@example.com,Comp Sci,Domestic,Fall 2023
+S00667,Grace Ali,grace.ali667@example.com,BIOLOGY,Domestic,Fall 2023
+S00668,Grace Roy,grace.roy668@example.com,Computer Science,Domestic,Fall 2022
+S00669,Eva Ali,eva.ali669@example.com,Mathematics,Domestic,Fall 2025
+S00670,Priya Smith,priya.smith670@example.com,MATHEMATICS,Domestic,Fall 2023
+S00671,Zoe Khan,zoe.khan671@example.com,  Biology ,Domestic,Fall 2021
+S00672,Noor Brown,noor.brown672@example.com,Economics,International,Fall 2025
+S00673,Omar Martin,omar.martin673@example.com,MATHEMATICS,Domestic,Winter 2026
+S00674,Grace Khan,grace.khan674@example.com,Statistics,Domestic,Fall 2024
+S00675,Priya Martin,priya.martin675@example.com,Economics,International,Fall 2022
+S00676,Eva Ali,eva.ali676@example.com,Psychology,Domestic,Fall 2025
+S00677,Omar Martin,omar.martin677@example.com,Computer Science,Domestic,Fall 2023
+S00678,Grace Roy,grace.roy678@example.com,Computer Science,,Fall 2023
+S00679,Liam Khan,liam.khan679@example.com,MATHEMATICS,Domestic,Fall 2022
+S00680,Sam Ali,sam.ali680@example.com,English,International,Fall 2023
+S00681,Ivan Garcia,ivan.garcia681@example.com,STATISTICS,Domestic,Fall 2025
+S00682,Priya Wood,priya.wood682@example.com,STATISTICS,International,Fall 2022
+S00683,Ivan Brown,ivan.brown683@example.com,History,Domestic,Winter 2025
+S00684,Grace Brown,grace.brown684@example.com,  PSYCHOLOGY ,Domestic,Fall 2025
+S00685,Mei Wood,mei.wood685@example.com,Mathematics,Domestic,Fall 2023
+S00686,Zoe Martin,zoe.martin686@example.com,Psychology,Domestic,Fall 2020
+S00687,Alex Chen,alex.chen687@example.com,History,Domestic,Winter 2026
+S00688,Omar Ito,omar.ito688@example.com,History,Domestic,Fall 2025
+S00689,Zoe Smith,zoe.smith689@example.com,Computer Science,Domestic,Fall 2025
+S00690,Sam Wood,sam.wood690@example.com,Computer Science,Domestic,Winter 2026
+S00691,Alex Singh,alex.singh691@example.com,Statistics,Domestic,Fall 2024
+S00692,Sam Wood,sam.wood692@example.com,Statistics,,Fall 2024
+S00693,Priya Garcia,priya.garcia693@example.com,Psychology,Domestic,Fall 2022
+S00694,Sam Novak,sam.novak694@example.com,  Biology ,International,Fall 2022
+S00695,Omar Chen,omar.chen695@example.com,Psychology,Domestic,Fall 2023
+S00696,Alex Brown,alex.brown696@example.com,  Computer Science ,Domestic,Winter 2025
+S00697,Noor Chen,noor.chen697@example.com,Statistics,Domestic,Fall 2020
+S00698,Sam Brown,sam.brown698@example.com,English,Domestic,Fall 2023
+S00699,Alex Garcia,alex.garcia699@example.com,Biology,International,Winter 2024
+S00700,Priya Khan,priya.khan700@example.com,English,Domestic,Fall 2021
+S00701,Zoe Ali,zoe.ali701@example.com,  Mathematics ,Domestic,Fall 2021
+S00702,Mei Singh,mei.singh702@example.com,MATHEMATICS,Domestic,Fall 2024
+S00703,Eva Chen,eva.chen703@example.com,Economics,Domestic,Fall 2020
+S00704,Ivan Ito,ivan.ito704@example.com,Computer Science,Domestic,Fall 2020
+S00705,Priya Ito,priya.ito705@example.com,Computer Science,Domestic,Fall 2021
+S00706,Mei Garcia,mei.garcia706@example.com,English,Domestic,Fall 2020
+S00707,Ivan Ali,ivan.ali707@example.com,Mathematics,Domestic,Fall 2025
+S00708,Priya Novak,priya.novak708@example.com,Statistics,Domestic,Fall 2022
+S00709,Mei Martin,mei.martin709@example.com,Mathematics,Domestic,Fall 2023
+S00710,Sam Ito,sam.ito710@example.com,Economics,Domestic,Fall 2024
+S00711,Grace Roy,grace.roy711@example.com,History,Domestic,Fall 2023
+S00712,Noor Ali,noor.ali712@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S00713,Omar Novak,omar.novak713@example.com,Economics,Domestic,Fall 2025
+S00714,Alex Ali,alex.ali714@example.com,English,Domestic,Fall 2022
+S00715,Grace Chen,grace.chen715@example.com,Economics,,Fall 2023
+S00716,Priya Roy,priya.roy716@example.com,Mathematics,International,Fall 2024
+S00717,Ivan Garcia,ivan.garcia717@example.com,Biology,Domestic,Fall 2020
+S00718,Grace Singh,grace.singh718@example.com,Computer Science,Domestic,Fall 2025
+S00719,Sam Garcia,sam.garcia719@example.com,Psychology,Domestic,Fall 2024
+S00720,Tariq Novak,tariq.novak720@example.com,English,International,Fall 2023
+S00721,Grace Ali,grace.ali721@example.com,Psychology,International,Fall 2020
+S00722,Grace Martin,grace.martin722@example.com,COMPUTER SCIENCE,Domestic,Fall 2020
+S00723,Sam Martin,sam.martin723@example.com,Computer Science,Domestic,Fall 2025
+S00724,Liam Garcia,liam.garcia724@example.com,English,Domestic,Winter 2025
+S00725,Eva Khan,eva.khan725@example.com,Economics,Domestic,Fall 2024
+S00726,Ivan Wood,ivan.wood726@example.com,  Economics ,Domestic,Fall 2022
+S00727,Zoe Roy,zoe.roy727@example.com,English,Domestic,Fall 2022
+S00728,Liam Khan,liam.khan728@example.com,Mathematics,Domestic,Fall 2023
+S00729,Eva Wood,eva.wood729@example.com,Statistics,Domestic,Winter 2025
+S00730,Mei Wood,mei.wood730@example.com,Mathematics,Domestic,Fall 2025
+S00731,Noor Martin,noor.martin731@example.com,Mathematics,Domestic,Fall 2025
+S00732,Noor Wood,noor.wood732@example.com,Mathematics,Domestic,Fall 2021
+S00733,Alex Ali,alex.ali733@example.com,Statistics,International,Fall 2023
+S00734,Noor Chen,noor.chen734@example.com,Psychology,International,Fall 2020
+S00735,Priya Roy,priya.roy735@example.com,Economics,International,Fall 2023
+S00736,Alex Novak,alex.novak736@example.com,Computer Science,Domestic,Fall 2021
+S00737,Liam Novak,liam.novak737@example.com,Mathematics,Domestic,Fall 2022
+S00738,Alex Roy,alex.roy738@example.com,Comp Sci,Domestic,Fall 2024
+S00739,Eva Martin,eva.martin739@example.com,Mathematics,Domestic,Winter 2024
+S00740,Mei Wood,mei.wood740@example.com,ENGLISH,International,Fall 2022
+S00741,Alex Chen,alex.chen741@example.com,Computer Science,International,Fall 2020
+S00742,Omar Ito,omar.ito742@example.com,Mathematics,Domestic,Fall 2024
+S00743,Tariq Khan,tariq.khan743@example.com,Economics,International,Fall 2021
+S00744,Eva Chen,eva.chen744@example.com,Economics,Domestic,Fall 2025
+S00745,Mei Martin,mei.martin745@example.com,Computer Science,International,Winter 2024
+S00746,Ivan Singh,ivan.singh746@example.com,History,Domestic,Fall 2022
+S00747,Mei Roy,mei.roy747@example.com,Statistics,Domestic,Fall 2022
+S00748,Noor Martin,noor.martin748@example.com,Psychology,Domestic,Fall 2024
+S00749,Liam Ali,liam.ali749@example.com,Economics,Domestic,Fall 2023
+S00750,Sam Novak,sam.novak750@example.com,  Mathematics ,Domestic,Winter 2024
+S00751,Mei Singh,mei.singh751@example.com,Economics,Domestic,Winter 2026
+S00752,Omar Chen,omar.chen752@example.com,Economics,Domestic,Fall 2025
+S00753,Grace Garcia,grace.garcia753@example.com,Computer Science,Domestic,Fall 2021
+S00754,Ivan Novak,ivan.novak754@example.com,Psychology,International,Fall 2024
+S00755,Noor Wood,noor.wood755@example.com,Biology,Domestic,Fall 2021
+S00756,Omar Brown,omar.brown756@example.com,Economics,Domestic,Fall 2024
+S00757,Eva Ito,eva.ito757@example.com,Biology,Domestic,Fall 2021
+S00758,Ivan Ali,ivan.ali758@example.com,Mathematics,Domestic,Fall 2022
+S00759,Mei Wood,mei.wood759@example.com,Computer Science,International,Fall 2020
+S00760,Ivan Brown,ivan.brown760@example.com,Mathematics,Domestic,Fall 2024
+S00761,Mei Garcia,mei.garcia761@example.com,Mathematics,International,Fall 2021
+S00762,Mei Novak,mei.novak762@example.com,MATHEMATICS,International,Fall 2022
+S00763,Grace Martin,grace.martin763@example.com,English,International,Fall 2023
+S00764,Tariq Smith,tariq.smith764@example.com,English,International,Fall 2020
+S00765,Alex Chen,alex.chen765@example.com,Mathematics,Domestic,Fall 2022
+S00766,Grace Novak,grace.novak766@example.com,STATISTICS,,Fall 2021
+S00767,Sam Novak,sam.novak767@example.com,Mathematics,Domestic,Fall 2025
+S00768,Alex Khan,alex.khan768@example.com,Statistics,Domestic,Winter 2026
+S00769,Grace Chen,grace.chen769@example.com,Psychology,Domestic,Fall 2021
+S00770,Grace Garcia,grace.garcia770@example.com,Computer Science,Domestic,Fall 2024
+S00771,Noor Khan,noor.khan771@example.com,History,Domestic,Fall 2022
+S00772,Alex Brown,alex.brown772@example.com,Statistics,Domestic,Fall 2021
+S00773,Alex Ito,alex.ito773@example.com,Computer Science,Domestic,Fall 2023
+S00774,Mei Chen,mei.chen774@example.com,English,Domestic,Fall 2021
+S00775,Sam Khan,sam.khan775@example.com,Statistics,Domestic,Fall 2023
+S00776,Grace Ali,grace.ali776@example.com,Psychology,Domestic,Fall 2022
+S00777,Liam Novak,liam.novak777@example.com,HISTORY,Domestic,Fall 2025
+S00778,Noor Khan,noor.khan778@example.com,History,Domestic,Fall 2021
+S00779,Zoe Khan,zoe.khan779@example.com,Computer Science,Domestic,Fall 2024
+S00780,Ivan Khan,ivan.khan780@example.com,Statistics,Domestic,Fall 2021
+S00781,Grace Khan,grace.khan781@example.com,Psychology,Domestic,Fall 2024
+S00782,Alex Khan,alex.khan782@example.com,Computer Science,Domestic,Fall 2020
+S00783,Tariq Singh,tariq.singh783@example.com,Statistics,Domestic,Winter 2023
+S00784,Ivan Khan,ivan.khan784@example.com,Psychology,Domestic,Fall 2021
+S00785,Mei Martin,mei.martin785@example.com,Economics,Domestic,Fall 2024
+S00786,Sam Ali,sam.ali786@example.com,Psychology,Domestic,Fall 2021
+S00787,Sam Novak,sam.novak787@example.com,Comp Sci,Domestic,Fall 2020
+S00788,Tariq Roy,tariq.roy788@example.com,Mathematics,Domestic,Fall 2021
+S00789,Tariq Novak,tariq.novak789@example.com,Computer Science,International,Fall 2022
+S00790,Omar Khan,omar.khan790@example.com,Biology,Domestic,Fall 2024
+S00791,Grace Ito,grace.ito791@example.com,Computer Science,Domestic,Fall 2020
+S00792,Sam Wood,sam.wood792@example.com,Psychology,Domestic,Fall 2025
+S00793,Eva Singh,eva.singh793@example.com,Economics,Domestic,Fall 2025
+S00794,Alex Singh,alex.singh794@example.com,Psychology,Domestic,Fall 2020
+S00795,Sam Smith,sam.smith795@example.com,Biology,International,Fall 2024
+S00796,Priya Ito,priya.ito796@example.com,Computer Science,Domestic,Fall 2025
+S00797,Grace Singh,grace.singh797@example.com,English,International,Fall 2022
+S00798,Priya Smith,priya.smith798@example.com,Psychology,Domestic,Fall 2020
+S00799,Noor Wood,noor.wood799@example.com,Mathematics,International,Fall 2025
+S00800,Priya Smith,priya.smith800@example.com,Economics,Domestic,Winter 2025
+S00801,Priya Smith,priya.smith801@example.com,History,Domestic,Fall 2024
+S00802,Ivan Novak,ivan.novak802@example.com,Psychology,Domestic,Fall 2023
+S00803,Alex Ito,alex.ito803@example.com,Statistics,,Fall 2022
+S00804,Eva Novak,eva.novak804@example.com,English,Domestic,Fall 2024
+S00805,Mei Ito,mei.ito805@example.com,Computer Science,Domestic,Fall 2022
+S00806,Zoe Martin,zoe.martin806@example.com,Economics,Domestic,Fall 2024
+S00807,Liam Ali,liam.ali807@example.com,History,Domestic,Fall 2021
+S00808,Ivan Wood,ivan.wood808@example.com,Computer Science,Domestic,Fall 2024
+S00809,Noor Chen,noor.chen809@example.com,Economics,International,Fall 2022
+S00810,Alex Khan,alex.khan810@example.com,  History ,Domestic,Fall 2023
+S00811,Eva Chen,eva.chen811@example.com,English,Domestic,Fall 2021
+S00812,Mei Khan,mei.khan812@example.com,MATHEMATICS,Domestic,Fall 2023
+S00813,Omar Smith,omar.smith813@example.com,Statistics,Domestic,Fall 2023
+S00814,Eva Novak,eva.novak814@example.com,Biology,Domestic,Winter 2025
+S00815,Alex Smith,alex.smith815@example.com,Psychology,Domestic,Winter 2026
+S00816,Sam Martin,sam.martin816@example.com,Biology,International,Fall 2020
+S00817,Tariq Roy,tariq.roy817@example.com,English,Domestic,Fall 2024
+S00818,Alex Roy,alex.roy818@example.com,Statistics,International,Fall 2023
+S00819,Grace Novak,grace.novak819@example.com,Psychology,Domestic,Fall 2022
+S00820,Sam Ito,sam.ito820@example.com,Biology,Domestic,Fall 2022
+S00821,Mei Ali,mei.ali821@example.com,Psychology,Domestic,Fall 2022
+S00822,Priya Novak,priya.novak822@example.com,COMPUTER SCIENCE,Domestic,Fall 2024
+S00823,Sam Singh,sam.singh823@example.com,  Psychology ,Domestic,Fall 2024
+S00824,Noor Roy,noor.roy824@example.com,English,Domestic,Fall 2021
+S00825,Sam Garcia,sam.garcia825@example.com,Psychology,Domestic,Winter 2025
+S00826,Sam Novak,sam.novak826@example.com,Economics,Domestic,Fall 2024
+S00827,Eva Khan,eva.khan827@example.com,Biology,Domestic,Fall 2023
+S00828,Grace Novak,grace.novak828@example.com,History,International,Fall 2020
+S00829,Zoe Martin,zoe.martin829@example.com,English,Domestic,Winter 2025
+S00830,Ivan Martin,ivan.martin830@example.com,Computer Science,Domestic,Fall 2025
+S00831,Noor Martin,noor.martin831@example.com,ENGLISH,International,Fall 2022
+S00832,Liam Singh,liam.singh832@example.com,Mathematics,Domestic,Fall 2024
+S00833,Zoe Wood,zoe.wood833@example.com,Statistics,Domestic,Fall 2021
+S00834,Liam Wood,liam.wood834@example.com,Biology,Domestic,Fall 2025
+S00835,Omar Martin,omar.martin835@example.com,Mathematics,Domestic,Fall 2023
+S00836,Priya Wood,priya.wood836@example.com,English,Domestic,Fall 2024
+S00837,Zoe Ito,zoe.ito837@example.com,Biology,Domestic,Fall 2025
+S00838,Eva Martin,eva.martin838@example.com,Statistics,Domestic,Fall 2020
+S00839,Zoe Ali,zoe.ali839@example.com,Biology,Domestic,Fall 2024
+S00840,Tariq Smith,tariq.smith840@example.com,Psychology,,Fall 2025
+S00841,Omar Singh,omar.singh841@example.com,Economics,Domestic,Fall 2021
+S00842,Mei Chen,mei.chen842@example.com,Mathematics,International,Fall 2021
+S00843,Tariq Khan,tariq.khan843@example.com,Mathematics,Domestic,Fall 2024
+S00844,Ivan Wood,ivan.wood844@example.com,Economics,Domestic,Fall 2023
+S00845,Noor Roy,noor.roy845@example.com,Economics,Domestic,Fall 2021
+S00846,Zoe Ito,zoe.ito846@example.com,Psychology,Domestic,Winter 2025
+S00847,Ivan Brown,ivan.brown847@example.com,Biology,International,Fall 2022
+S00848,Omar Martin,omar.martin848@example.com,PSYCHOLOGY,International,Fall 2020
+S00849,Omar Ito,omar.ito849@example.com,Biology,Domestic,Fall 2025
+S00850,Tariq Wood,tariq.wood850@example.com,Psychology,Domestic,Fall 2024
+S00851,Mei Novak,mei.novak851@example.com,History,Domestic,Fall 2024
+S00852,Priya Wood,priya.wood852@example.com,Mathematics,Domestic,Fall 2024
+S00853,Tariq Singh,tariq.singh853@example.com,Biology,Domestic,Fall 2022
+S00854,Liam Novak,liam.novak854@example.com,Mathematics,Domestic,Fall 2023
+S00855,Liam Martin,liam.martin855@example.com,Computer Science,Domestic,Fall 2021
+S00856,Ivan Singh,ivan.singh856@example.com,ECONOMICS,Domestic,Fall 2025
+S00857,Zoe Brown,zoe.brown857@example.com,Statistics,,Fall 2023
+S00858,Tariq Chen,tariq.chen858@example.com,Biology,Domestic,Fall 2025
+S00859,Omar Roy,omar.roy859@example.com,Computer Science,Domestic,Fall 2023
+S00860,Grace Ali,grace.ali860@example.com,MATHEMATICS,Domestic,Fall 2022
+S00861,Ivan Khan,ivan.khan861@example.com,Psychology,Domestic,Fall 2023
+S00862,Ivan Martin,ivan.martin862@example.com,Mathematics,International,Fall 2022
+S00863,Liam Garcia,liam.garcia863@example.com,Computer Science,International,Fall 2021
+S00864,Tariq Wood,tariq.wood864@example.com,Statistics,Domestic,Fall 2025
+S00865,Liam Ali,liam.ali865@example.com,Psychology,International,Fall 2025
+S00866,Ivan Roy,ivan.roy866@example.com,Computer Science,Domestic,Fall 2023
+S00867,Tariq Ali,tariq.ali867@example.com,Computer Science,Domestic,Fall 2020
+S00868,Omar Ito,omar.ito868@example.com,Economics,Domestic,Fall 2020
+S00869,Zoe Wood,zoe.wood869@example.com,Biology,Domestic,Fall 2020
+S00870,Zoe Ito,zoe.ito870@example.com,History,Domestic,Fall 2024
+S00871,Sam Smith,sam.smith871@example.com,Statistics,Domestic,Fall 2023
+S00872,Grace Roy,grace.roy872@example.com,Biology,International,Winter 2025
+S00873,Noor Garcia,noor.garcia873@example.com,Biology,,Fall 2022
+S00874,Alex Ito,alex.ito874@example.com,Computer Science,Domestic,Fall 2022
+S00875,Alex Wood,alex.wood875@example.com,Psychology,International,Fall 2020
+S00876,Mei Ito,mei.ito876@example.com,Biology,Domestic,Fall 2022
+S00877,Eva Garcia,eva.garcia877@example.com,Psychology,Domestic,Fall 2020
+S00878,Tariq Roy,tariq.roy878@example.com,Biology,,Fall 2024
+S00879,Tariq Singh,tariq.singh879@example.com,Psychology,International,Fall 2022
+S00880,Zoe Ito,zoe.ito880@example.com,ECONOMICS,Domestic,Fall 2021
+S00881,Tariq Chen,tariq.chen881@example.com,Biology,,Fall 2025
+S00882,Tariq Ali,tariq.ali882@example.com,ECONOMICS,International,Fall 2020
+S00883,Zoe Brown,zoe.brown883@example.com,Psychology,Domestic,Fall 2022
+S00884,Priya Chen,priya.chen884@example.com,English,Domestic,Fall 2025
+S00885,Sam Chen,sam.chen885@example.com,MATHEMATICS,Domestic,Winter 2024
+S00886,Tariq Novak,tariq.novak886@example.com,Comp Sci,,Fall 2023
+S00887,Mei Smith,mei.smith887@example.com,Economics,Domestic,Fall 2020
+S00888,Liam Chen,liam.chen888@example.com,History,Domestic,Fall 2023
+S00889,Sam Roy,sam.roy889@example.com,Mathematics,Domestic,Fall 2021
+S00890,Mei Wood,mei.wood890@example.com,Economics,Domestic,Fall 2023
+S00891,Liam Garcia,liam.garcia891@example.com,  Statistics ,Domestic,Fall 2023
+S00892,Zoe Wood,zoe.wood892@example.com,PSYCHOLOGY,Domestic,Fall 2022
+S00893,Ivan Wood,ivan.wood893@example.com,Statistics,Domestic,Fall 2022
+S00894,Mei Novak,mei.novak894@example.com,Biology,Domestic,Fall 2023
+S00895,Mei Chen,mei.chen895@example.com,ECONOMICS,International,Fall 2021
+S00896,Ivan Smith,ivan.smith896@example.com,Psychology,Domestic,Fall 2021
+S00897,Ivan Khan,ivan.khan897@example.com,  English ,International,Fall 2025
+S00898,Omar Khan,omar.khan898@example.com,Psychology,Domestic,Fall 2023
+S00899,Eva Ito,eva.ito899@example.com,History,Domestic,Fall 2023
+S00900,Grace Wood,grace.wood900@example.com,Mathematics,International,Fall 2022
+S00901,Sam Garcia,sam.garcia901@example.com,Biology,Domestic,Fall 2021
+S00902,Grace Ito,grace.ito902@example.com,Mathematics,,Fall 2020
+S00903,Priya Martin,priya.martin903@example.com,Biology,International,Fall 2023
+S00904,Zoe Wood,zoe.wood904@example.com,HISTORY,Domestic,Fall 2024
+S00905,Eva Roy,eva.roy905@example.com,Mathematics,Domestic,Fall 2022
+S00906,Omar Ali,omar.ali906@example.com,COMPUTER SCIENCE,International,Fall 2022
+S00907,Eva Khan,eva.khan907@example.com,Biology,Domestic,Fall 2022
+S00908,Tariq Ito,tariq.ito908@example.com,Computer Science,International,Fall 2024
+S00909,Tariq Martin,tariq.martin909@example.com,Mathematics,Domestic,Fall 2025
+S00910,Ivan Smith,ivan.smith910@example.com,Statistics,Domestic,Fall 2024
+S00911,Tariq Garcia,tariq.garcia911@example.com,English,Domestic,Fall 2022
+S00912,Eva Martin,eva.martin912@example.com,  Biology ,Domestic,Fall 2025
+S00913,Omar Smith,omar.smith913@example.com,Biology,Domestic,Fall 2025
+S00914,Priya Brown,priya.brown914@example.com,Computer Science,Domestic,Fall 2022
+S00915,Noor Brown,noor.brown915@example.com,Economics,Domestic,Fall 2025
+S00916,Omar Martin,omar.martin916@example.com,Biology,Domestic,Fall 2023
+S00917,Alex Chen,alex.chen917@example.com,Computer Science,Domestic,Fall 2025
+S00918,Alex Martin,alex.martin918@example.com,Economics,Domestic,Fall 2021
+S00919,Tariq Garcia,tariq.garcia919@example.com,English,Domestic,Fall 2021
+S00920,Zoe Wood,zoe.wood920@example.com,Comp Sci,Domestic,Fall 2023
+S00921,Eva Martin,eva.martin921@example.com,Computer Science,International,Fall 2022
+S00922,Noor Martin,noor.martin922@example.com,Mathematics,Domestic,Fall 2025
+S00923,Grace Ito,grace.ito923@example.com,PSYCHOLOGY,Domestic,Fall 2023
+S00924,Eva Martin,eva.martin924@example.com,Psychology,Domestic,Fall 2021
+S00925,Sam Khan,sam.khan925@example.com,Statistics,Domestic,Fall 2021
+S00926,Noor Chen,noor.chen926@example.com,Biology,Domestic,Fall 2025
+S00927,Grace Khan,grace.khan927@example.com,  English ,International,Fall 2021
+S00928,Sam Novak,sam.novak928@example.com,Psychology,Domestic,Fall 2023
+S00929,Alex Ito,alex.ito929@example.com,Biology,Domestic,Fall 2025
+S00930,Alex Wood,alex.wood930@example.com,Statistics,Domestic,Fall 2023
+S00931,Noor Brown,noor.brown931@example.com,Psychology,Domestic,Fall 2021
+S00932,Zoe Martin,zoe.martin932@example.com,Psychology,,Fall 2024
+S00933,Omar Smith,omar.smith933@example.com,BIOLOGY,Domestic,Fall 2021
+S00934,Omar Khan,omar.khan934@example.com,Statistics,Domestic,Fall 2025
+S00935,Sam Ali,sam.ali935@example.com,Economics,Domestic,Winter 2025
+S00936,Liam Garcia,liam.garcia936@example.com,Psychology,Domestic,Fall 2024
+S00937,Mei Singh,mei.singh937@example.com,Economics,International,Fall 2021
+S00938,Mei Ito,mei.ito938@example.com,Statistics,Domestic,Winter 2023
+S00939,Tariq Novak,tariq.novak939@example.com,Biology,Domestic,Fall 2021
+S00940,Mei Martin,mei.martin940@example.com,Biology,Domestic,Fall 2023
+S00941,Ivan Smith,ivan.smith941@example.com,Psychology,Domestic,Fall 2024
+S00942,Priya Smith,priya.smith942@example.com,Psychology,Domestic,Fall 2023
+S00943,Tariq Martin,tariq.martin943@example.com,Statistics,Domestic,Fall 2022
+S00944,Ivan Khan,ivan.khan944@example.com,Computer Science,International,Fall 2024
+S00945,Grace Garcia,grace.garcia945@example.com,Biology,Domestic,Fall 2025
+S00946,Grace Khan,grace.khan946@example.com,Statistics,,Fall 2021
+S00947,Ivan Ali,ivan.ali947@example.com,Statistics,Domestic,Fall 2025
+S00948,Priya Ito,priya.ito948@example.com,Computer Science,Domestic,Fall 2025
+S00949,Tariq Singh,tariq.singh949@example.com,English,Domestic,Fall 2020
+S00950,Zoe Roy,zoe.roy950@example.com,Biology,Domestic,Winter 2025
+S00951,Ivan Khan,ivan.khan951@example.com,Statistics,International,Fall 2024
+S00952,Noor Brown,noor.brown952@example.com,Mathematics,Domestic,Fall 2020
+S00953,Alex Wood,alex.wood953@example.com,Mathematics,Domestic,Fall 2022
+S00954,Zoe Ali,zoe.ali954@example.com,Biology,International,Fall 2025
+S00955,Mei Roy,mei.roy955@example.com,History,Domestic,Fall 2022
+S00956,Grace Khan,grace.khan956@example.com,English,,Fall 2021
+S00957,Sam Ali,sam.ali957@example.com,Computer Science,Domestic,Fall 2022
+S00958,Mei Ali,mei.ali958@example.com,Psychology,International,Fall 2025
+S00959,Noor Martin,noor.martin959@example.com,Psychology,Domestic,Fall 2023
+S00960,Eva Ito,eva.ito960@example.com,Statistics,Domestic,Fall 2021
+S00961,Sam Singh,sam.singh961@example.com,Computer Science,Domestic,Fall 2023
+S00962,Ivan Wood,ivan.wood962@example.com,History,Domestic,Fall 2024
+S00963,Tariq Ali,tariq.ali963@example.com,History,Domestic,Fall 2022
+S00964,Sam Garcia,sam.garcia964@example.com,Mathematics,Domestic,Fall 2025
+S00965,Priya Novak,priya.novak965@example.com,Computer Science,Domestic,Fall 2025
+S00966,Priya Wood,priya.wood966@example.com,Economics,Domestic,Fall 2021
+S00967,Omar Roy,omar.roy967@example.com,Biology,,Fall 2025
+S00968,Omar Roy,omar.roy968@example.com,Mathematics,International,Fall 2025
+S00969,Sam Smith,sam.smith969@example.com,  Psychology ,,Fall 2022
+S00970,Tariq Khan,tariq.khan970@example.com,Economics,International,Fall 2024
+S00971,Grace Singh,grace.singh971@example.com,Statistics,Domestic,Fall 2022
+S00972,Mei Garcia,mei.garcia972@example.com,English,Domestic,Winter 2026
+S00973,Noor Novak,noor.novak973@example.com,Comp Sci,International,Fall 2023
+S00974,Ivan Chen,ivan.chen974@example.com,Statistics,,Fall 2020
+S00975,Liam Wood,liam.wood975@example.com,Biology,Domestic,Fall 2020
+S00976,Sam Brown,sam.brown976@example.com,Statistics,Domestic,Fall 2024
+S00977,Mei Roy,mei.roy977@example.com,  Mathematics ,Domestic,Fall 2025
+S00978,Priya Novak,priya.novak978@example.com,Statistics,Domestic,Fall 2025
+S00979,Liam Garcia,liam.garcia979@example.com,PSYCHOLOGY,Domestic,Winter 2023
+S00980,Grace Ito,grace.ito980@example.com,Computer Science,Domestic,Fall 2021
+S00981,Omar Ali,omar.ali981@example.com,Mathematics,Domestic,Fall 2020
+S00982,Zoe Chen,zoe.chen982@example.com,Computer Science,Domestic,Fall 2022
+S00983,Priya Ito,priya.ito983@example.com,Biology,Domestic,Fall 2020
+S00984,Mei Singh,mei.singh984@example.com,Psychology,Domestic,Fall 2024
+S00985,Zoe Chen,zoe.chen985@example.com,Statistics,Domestic,Fall 2023
+S00986,Ivan Smith,ivan.smith986@example.com,BIOLOGY,Domestic,Fall 2025
+S00987,Tariq Ali,tariq.ali987@example.com,Statistics,International,Fall 2022
+S00988,Sam Brown,sam.brown988@example.com,Computer Science,International,Fall 2021
+S00989,Grace Ito,grace.ito989@example.com,MATHEMATICS,Domestic,Fall 2025
+S00990,Liam Brown,liam.brown990@example.com,Psychology,,Fall 2021
+S00991,Sam Garcia,sam.garcia991@example.com,Psychology,Domestic,Fall 2023
+S00992,Priya Ito,priya.ito992@example.com,History,International,Fall 2023
+S00993,Grace Garcia,grace.garcia993@example.com,Economics,International,Fall 2022
+S00994,Omar Brown,omar.brown994@example.com,  Computer Science ,Domestic,Fall 2020
+S00995,Ivan Garcia,ivan.garcia995@example.com,Mathematics,Domestic,Fall 2022
+S00996,Liam Wood,liam.wood996@example.com,ENGLISH,,Fall 2023
+S00997,Priya Khan,priya.khan997@example.com,Statistics,Domestic,Fall 2025
+S00998,Zoe Wood,zoe.wood998@example.com,Mathematics,Domestic,Fall 2021
+S00999,Sam Smith,sam.smith999@example.com,Statistics,International,Fall 2021
+S01000,Noor Ali,noor.ali1000@example.com,Computer Science,Domestic,Fall 2023
+S01001,Priya Smith,priya.smith1001@example.com,Mathematics,Domestic,Fall 2020
+S01002,Omar Wood,omar.wood1002@example.com,Statistics,Domestic,Fall 2025
+S01003,Priya Khan,priya.khan1003@example.com,Computer Science,Domestic,Fall 2024
+S01004,Eva Novak,eva.novak1004@example.com,ENGLISH,,Fall 2022
+S01005,Eva Chen,eva.chen1005@example.com,Mathematics,International,Fall 2023
+S01006,Grace Novak,grace.novak1006@example.com,Mathematics,Domestic,Fall 2024
+S01007,Tariq Ito,tariq.ito1007@example.com,Economics,Domestic,Fall 2024
+S01008,Tariq Roy,tariq.roy1008@example.com,Statistics,International,Fall 2022
+S01009,Mei Chen,mei.chen1009@example.com,Statistics,Domestic,Fall 2023
+S01010,Priya Brown,priya.brown1010@example.com,Psychology,Domestic,Fall 2020
+S01011,Eva Novak,eva.novak1011@example.com,Psychology,Domestic,Fall 2023
+S01012,Grace Roy,grace.roy1012@example.com,Psychology,International,Fall 2024
+S01013,Tariq Garcia,tariq.garcia1013@example.com,Mathematics,Domestic,Fall 2023
+S01014,Noor Garcia,noor.garcia1014@example.com,Psychology,Domestic,Fall 2021
+S01015,Tariq Martin,tariq.martin1015@example.com,Economics,International,Fall 2020
+S01016,Zoe Ali,zoe.ali1016@example.com,Mathematics,International,Fall 2024
+S01017,Priya Chen,priya.chen1017@example.com,English,Domestic,Fall 2022
+S01018,Mei Wood,mei.wood1018@example.com,Economics,Domestic,Fall 2024
+S01019,Alex Ali,alex.ali1019@example.com,Computer Science,Domestic,Fall 2021
+S01020,Priya Wood,priya.wood1020@example.com,Mathematics,Domestic,Fall 2025
+S01021,Alex Novak,alex.novak1021@example.com,Computer Science,Domestic,Fall 2020
+S01022,Eva Brown,eva.brown1022@example.com,Psychology,Domestic,Winter 2023
+S01023,Priya Khan,priya.khan1023@example.com,Statistics,Domestic,Winter 2025
+S01024,Priya Roy,priya.roy1024@example.com,Biology,International,Fall 2022
+S01025,Alex Smith,alex.smith1025@example.com,Statistics,International,Fall 2021
+S01026,Eva Roy,eva.roy1026@example.com,Statistics,Domestic,Fall 2024
+S01027,Sam Ali,sam.ali1027@example.com,BIOLOGY,Domestic,Fall 2020
+S01028,Mei Brown,mei.brown1028@example.com,Statistics,Domestic,Fall 2021
+S01029,Tariq Ali,tariq.ali1029@example.com,Psychology,Domestic,Fall 2024
+S01030,Liam Khan,liam.khan1030@example.com,Mathematics,International,Fall 2023
+S01031,Ivan Garcia,ivan.garcia1031@example.com,Computer Science,Domestic,Fall 2021
+S01032,Sam Garcia,sam.garcia1032@example.com,Mathematics,International,Fall 2021
+S01033,Zoe Novak,zoe.novak1033@example.com,Comp Sci,Domestic,Fall 2020
+S01034,Omar Chen,omar.chen1034@example.com,Psychology,Domestic,Fall 2021
+S01035,Ivan Khan,ivan.khan1035@example.com,STATISTICS,Domestic,Fall 2024
+S01036,Sam Chen,sam.chen1036@example.com,Psychology,Domestic,Fall 2024
+S01037,Ivan Brown,ivan.brown1037@example.com,Biology,,Fall 2022
+S01038,Zoe Garcia,zoe.garcia1038@example.com,MATHEMATICS,Domestic,Winter 2023
+S01039,Eva Wood,eva.wood1039@example.com,English,,Fall 2021
+S01040,Omar Martin,omar.martin1040@example.com,  Psychology ,Domestic,Fall 2022
+S01041,Mei Martin,mei.martin1041@example.com,Psychology,International,Fall 2022
+S01042,Priya Novak,priya.novak1042@example.com,  Computer Science ,Domestic,Fall 2023
+S01043,Alex Ito,alex.ito1043@example.com,Statistics,Domestic,Fall 2021
+S01044,Grace Brown,grace.brown1044@example.com,English,,Fall 2024
+S01045,Ivan Ali,ivan.ali1045@example.com,  Psychology ,International,Fall 2021
+S01046,Tariq Chen,tariq.chen1046@example.com,Economics,Domestic,Fall 2021
+S01047,Sam Smith,sam.smith1047@example.com,Economics,Domestic,Fall 2022
+S01048,Priya Chen,priya.chen1048@example.com,English,International,Fall 2020
+S01049,Sam Khan,sam.khan1049@example.com,BIOLOGY,Domestic,Fall 2021
+S01050,Tariq Martin,tariq.martin1050@example.com,Economics,,Fall 2025
+S01051,Grace Wood,grace.wood1051@example.com,Statistics,Domestic,Fall 2021
+S01052,Eva Smith,eva.smith1052@example.com,Mathematics,Domestic,Fall 2025
+S01053,Zoe Garcia,zoe.garcia1053@example.com,Statistics,International,Fall 2024
+S01054,Grace Singh,grace.singh1054@example.com,Computer Science,Domestic,Winter 2025
+S01055,Sam Roy,sam.roy1055@example.com,ENGLISH,International,Fall 2024
+S01056,Tariq Garcia,tariq.garcia1056@example.com,Psychology,Domestic,Fall 2020
+S01057,Ivan Chen,ivan.chen1057@example.com,Mathematics,Domestic,Fall 2023
+S01058,Ivan Martin,ivan.martin1058@example.com,Psychology,Domestic,Fall 2023
+S01059,Sam Chen,sam.chen1059@example.com,Economics,International,Fall 2023
+S01060,Ivan Chen,ivan.chen1060@example.com,Biology,Domestic,Fall 2023
+S01061,Liam Ali,liam.ali1061@example.com,History,International,Winter 2024
+S01062,Ivan Garcia,ivan.garcia1062@example.com,Statistics,International,Fall 2022
+S01063,Tariq Roy,tariq.roy1063@example.com,Mathematics,Domestic,Fall 2022
+S01064,Liam Novak,liam.novak1064@example.com,Psychology,Domestic,Fall 2023
+S01065,Mei Martin,mei.martin1065@example.com,Psychology,Domestic,Fall 2022
+S01066,Alex Singh,alex.singh1066@example.com,English,,Fall 2021
+S01067,Zoe Singh,zoe.singh1067@example.com,Statistics,International,Fall 2021
+S01068,Grace Chen,grace.chen1068@example.com,Economics,Domestic,Fall 2023
+S01069,Mei Brown,mei.brown1069@example.com,Computer Science,International,Fall 2023
+S01070,Mei Smith,mei.smith1070@example.com,Mathematics,Domestic,Fall 2021
+S01071,Sam Wood,sam.wood1071@example.com,MATHEMATICS,Domestic,Fall 2023
+S01072,Zoe Wood,zoe.wood1072@example.com,Biology,Domestic,Fall 2023
+S01073,Mei Khan,mei.khan1073@example.com,Economics,,Fall 2025
+S01074,Alex Brown,alex.brown1074@example.com,Computer Science,Domestic,Fall 2023
+S01075,Sam Roy,sam.roy1075@example.com,Biology,Domestic,Fall 2025
+S01076,Ivan Ito,ivan.ito1076@example.com,English,Domestic,Fall 2025
+S01077,Tariq Martin,tariq.martin1077@example.com,Computer Science,Domestic,Fall 2022
+S01078,Alex Ito,alex.ito1078@example.com,Mathematics,Domestic,Fall 2023
+S01079,Grace Martin,grace.martin1079@example.com,Biology,,Fall 2022
+S01080,Noor Chen,noor.chen1080@example.com,Mathematics,Domestic,Fall 2021
+S01081,Alex Ali,alex.ali1081@example.com,ECONOMICS,Domestic,Fall 2020
+S01082,Zoe Chen,zoe.chen1082@example.com,Biology,,Fall 2020
+S01083,Noor Ito,noor.ito1083@example.com,Mathematics,Domestic,Fall 2023
+S01084,Tariq Roy,tariq.roy1084@example.com,History,Domestic,Fall 2023
+S01085,Ivan Martin,ivan.martin1085@example.com,  Biology ,Domestic,Fall 2021
+S01086,Liam Roy,liam.roy1086@example.com,Biology,Domestic,Fall 2024
+S01087,Mei Chen,mei.chen1087@example.com,Computer Science,International,Winter 2024
+S01088,Eva Martin,eva.martin1088@example.com,History,Domestic,Winter 2024
+S01089,Omar Ito,omar.ito1089@example.com,Psychology,Domestic,Fall 2020
+S01090,Sam Wood,sam.wood1090@example.com,  English ,Domestic,Fall 2024
+S01091,Mei Khan,mei.khan1091@example.com,English,Domestic,Fall 2025
+S01092,Eva Khan,eva.khan1092@example.com,Statistics,Domestic,Winter 2025
+S01093,Tariq Ali,tariq.ali1093@example.com,Mathematics,Domestic,Fall 2024
+S01094,Priya Wood,priya.wood1094@example.com,ECONOMICS,Domestic,Fall 2023
+S01095,Ivan Ali,ivan.ali1095@example.com,Economics,Domestic,Fall 2020
+S01096,Zoe Martin,zoe.martin1096@example.com,MATHEMATICS,Domestic,Fall 2021
+S01097,Sam Garcia,sam.garcia1097@example.com,History,Domestic,Fall 2023
+S01098,Liam Smith,liam.smith1098@example.com,English,Domestic,Fall 2024
+S01099,Omar Garcia,omar.garcia1099@example.com,Economics,Domestic,Fall 2025
+S01100,Eva Martin,eva.martin1100@example.com,English,Domestic,Fall 2024
+S01101,Eva Ali,eva.ali1101@example.com,Biology,International,Fall 2021
+S01102,Tariq Singh,tariq.singh1102@example.com,MATHEMATICS,Domestic,Fall 2020
+S01103,Liam Ito,liam.ito1103@example.com,Computer Science,Domestic,Fall 2022
+S01104,Tariq Singh,tariq.singh1104@example.com,Mathematics,International,Fall 2024
+S01105,Alex Ali,alex.ali1105@example.com,English,International,Fall 2024
+S01106,Noor Ito,noor.ito1106@example.com,Statistics,Domestic,Fall 2021
+S01107,Ivan Martin,ivan.martin1107@example.com,Biology,International,Fall 2024
+S01108,Grace Chen,grace.chen1108@example.com,Biology,Domestic,Fall 2024
+S01109,Eva Ali,eva.ali1109@example.com,Economics,Domestic,Fall 2022
+S01110,Ivan Roy,ivan.roy1110@example.com,Economics,International,Fall 2024
+S01111,Tariq Chen,tariq.chen1111@example.com,PSYCHOLOGY,Domestic,Fall 2022
+S01112,Ivan Martin,ivan.martin1112@example.com,Psychology,International,Fall 2025
+S01113,Zoe Smith,zoe.smith1113@example.com,Biology,Domestic,Fall 2022
+S01114,Alex Brown,alex.brown1114@example.com,Comp Sci,International,Fall 2025
+S01115,Eva Wood,eva.wood1115@example.com,Statistics,International,Fall 2022
+S01116,Mei Chen,mei.chen1116@example.com,History,Domestic,Fall 2025
+S01117,Grace Martin,grace.martin1117@example.com,Mathematics,Domestic,Fall 2020
+S01118,Omar Roy,omar.roy1118@example.com,Mathematics,Domestic,Fall 2023
+S01119,Eva Chen,eva.chen1119@example.com,Psychology,,Fall 2022
+S01120,Liam Chen,liam.chen1120@example.com,PSYCHOLOGY,International,Winter 2024
+S01121,Omar Roy,omar.roy1121@example.com,Computer Science,Domestic,Fall 2023
+S01122,Mei Garcia,mei.garcia1122@example.com,Computer Science,Domestic,Fall 2024
+S01123,Omar Smith,omar.smith1123@example.com,Mathematics,Domestic,Fall 2024
+S01124,Grace Novak,grace.novak1124@example.com,Biology,Domestic,Fall 2025
+S01125,Noor Garcia,noor.garcia1125@example.com,English,Domestic,Fall 2025
+S01126,Zoe Brown,zoe.brown1126@example.com,Psychology,Domestic,Winter 2024
+S01127,Tariq Ali,tariq.ali1127@example.com,  Economics ,Domestic,Fall 2025
+S01128,Sam Novak,sam.novak1128@example.com,Computer Science,Domestic,Fall 2024
+S01129,Omar Ali,omar.ali1129@example.com,ENGLISH,Domestic,Fall 2025
+S01130,Noor Ali,noor.ali1130@example.com,Computer Science,Domestic,Winter 2026
+S01131,Eva Garcia,eva.garcia1131@example.com,Mathematics,International,Fall 2025
+S01132,Priya Garcia,priya.garcia1132@example.com,Mathematics,Domestic,Fall 2024
+S01133,Priya Novak,priya.novak1133@example.com,Psychology,International,Fall 2025
+S01134,Sam Chen,sam.chen1134@example.com,Psychology,Domestic,Fall 2023
+S01135,Priya Garcia,priya.garcia1135@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S01136,Grace Wood,grace.wood1136@example.com,Mathematics,International,Fall 2023
+S01137,Liam Wood,liam.wood1137@example.com,Computer Science,Domestic,Fall 2025
+S01138,Zoe Smith,zoe.smith1138@example.com,Computer Science,Domestic,Fall 2024
+S01139,Sam Ali,sam.ali1139@example.com,Economics,,Fall 2024
+S01140,Grace Chen,grace.chen1140@example.com,  History ,Domestic,Fall 2024
+S01141,Liam Martin,liam.martin1141@example.com,Psychology,International,Fall 2022
+S01142,Priya Chen,priya.chen1142@example.com,Computer Science,Domestic,Fall 2025
+S01143,Zoe Novak,zoe.novak1143@example.com,Statistics,Domestic,Fall 2020
+S01144,Omar Khan,omar.khan1144@example.com,English,Domestic,Fall 2021
+S01145,Eva Ali,eva.ali1145@example.com,Biology,International,Fall 2021
+S01146,Omar Martin,omar.martin1146@example.com,Biology,Domestic,Winter 2024
+S01147,Grace Martin,grace.martin1147@example.com,Biology,Domestic,Fall 2023
+S01148,Ivan Ali,ivan.ali1148@example.com,Mathematics,International,Fall 2025
+S01149,Alex Ito,alex.ito1149@example.com,Mathematics,Domestic,Fall 2021
+S01150,Grace Martin,grace.martin1150@example.com,Computer Science,Domestic,Fall 2021
+S01151,Noor Chen,noor.chen1151@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S01152,Zoe Martin,zoe.martin1152@example.com,Economics,Domestic,Fall 2022
+S01153,Zoe Martin,zoe.martin1153@example.com,History,Domestic,Fall 2023
+S01154,Liam Brown,liam.brown1154@example.com,Psychology,International,Fall 2020
+S01155,Tariq Smith,tariq.smith1155@example.com,Psychology,Domestic,Fall 2025
+S01156,Mei Brown,mei.brown1156@example.com,Psychology,Domestic,Fall 2021
+S01157,Grace Khan,grace.khan1157@example.com,Psychology,Domestic,Fall 2023
+S01158,Sam Novak,sam.novak1158@example.com,Economics,Domestic,Fall 2024
+S01159,Zoe Singh,zoe.singh1159@example.com,Psychology,Domestic,Winter 2024
+S01160,Grace Martin,grace.martin1160@example.com,Mathematics,Domestic,Fall 2025
+S01161,Tariq Wood,tariq.wood1161@example.com,Economics,Domestic,Fall 2020
+S01162,Grace Roy,grace.roy1162@example.com,  Mathematics ,Domestic,Fall 2023
+S01163,Alex Novak,alex.novak1163@example.com,Computer Science,Domestic,Winter 2026
+S01164,Grace Garcia,grace.garcia1164@example.com,English,Domestic,Fall 2020
+S01165,Ivan Roy,ivan.roy1165@example.com,Biology,Domestic,Fall 2022
+S01166,Sam Singh,sam.singh1166@example.com,MATHEMATICS,,Fall 2021
+S01167,Sam Ito,sam.ito1167@example.com,  Psychology ,Domestic,Fall 2023
+S01168,Alex Chen,alex.chen1168@example.com,Economics,Domestic,Fall 2022
+S01169,Eva Novak,eva.novak1169@example.com,English,International,Fall 2025
+S01170,Ivan Novak,ivan.novak1170@example.com,Biology,International,Fall 2024
+S01171,Noor Wood,noor.wood1171@example.com,  Statistics ,Domestic,Fall 2023
+S01172,Ivan Brown,ivan.brown1172@example.com,Economics,Domestic,Fall 2023
+S01173,Liam Brown,liam.brown1173@example.com,Economics,Domestic,Fall 2020
+S01174,Liam Garcia,liam.garcia1174@example.com,English,,Fall 2021
+S01175,Noor Chen,noor.chen1175@example.com,Economics,Domestic,Fall 2025
+S01176,Zoe Brown,zoe.brown1176@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S01177,Omar Brown,omar.brown1177@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S01178,Mei Chen,mei.chen1178@example.com,Mathematics,Domestic,Fall 2025
+S01179,Sam Novak,sam.novak1179@example.com,Psychology,Domestic,Winter 2025
+S01180,Priya Roy,priya.roy1180@example.com,English,Domestic,Winter 2025
+S01181,Mei Brown,mei.brown1181@example.com,English,Domestic,Fall 2023
+S01182,Tariq Ito,tariq.ito1182@example.com,Psychology,International,Fall 2025
+S01183,Noor Wood,noor.wood1183@example.com,Computer Science,International,Fall 2021
+S01184,Alex Ito,alex.ito1184@example.com,Statistics,International,Fall 2020
+S01185,Alex Smith,alex.smith1185@example.com,Statistics,Domestic,Fall 2025
+S01186,Grace Singh,grace.singh1186@example.com,Statistics,Domestic,Fall 2024
+S01187,Mei Singh,mei.singh1187@example.com,Mathematics,Domestic,Fall 2021
+S01188,Mei Chen,mei.chen1188@example.com,Economics,,Fall 2024
+S01189,Tariq Ali,tariq.ali1189@example.com,History,Domestic,Fall 2020
+S01190,Mei Chen,mei.chen1190@example.com,Biology,International,Fall 2023
+S01191,Priya Smith,priya.smith1191@example.com,Economics,Domestic,Winter 2025
+S01192,Alex Chen,alex.chen1192@example.com,Biology,Domestic,Fall 2025
+S01193,Noor Khan,noor.khan1193@example.com,Computer Science,Domestic,Fall 2025
+S01194,Grace Ito,grace.ito1194@example.com,Psychology,,Fall 2022
+S01195,Mei Brown,mei.brown1195@example.com,Economics,International,Fall 2024
+S01196,Tariq Smith,tariq.smith1196@example.com,Economics,International,Fall 2024
+S01197,Priya Smith,priya.smith1197@example.com,Biology,International,Fall 2024
+S01198,Eva Singh,eva.singh1198@example.com,Biology,Domestic,Fall 2025
+S01199,Omar Roy,omar.roy1199@example.com,Biology,Domestic,Fall 2024
+S01200,Liam Garcia,liam.garcia1200@example.com,Mathematics,,Fall 2025
+S01201,Liam Novak,liam.novak1201@example.com,  Statistics ,Domestic,Fall 2025
+S01202,Eva Novak,eva.novak1202@example.com,Computer Science,International,Fall 2020
+S01203,Grace Chen,grace.chen1203@example.com,Statistics,Domestic,Fall 2022
+S01204,Sam Brown,sam.brown1204@example.com,Psychology,Domestic,Fall 2022
+S01205,Eva Garcia,eva.garcia1205@example.com,MATHEMATICS,Domestic,Fall 2020
+S01206,Priya Novak,priya.novak1206@example.com,Mathematics,Domestic,Fall 2021
+S01207,Grace Garcia,grace.garcia1207@example.com,Psychology,International,Fall 2022
+S01208,Tariq Wood,tariq.wood1208@example.com,Psychology,Domestic,Winter 2023
+S01209,Zoe Martin,zoe.martin1209@example.com,Computer Science,International,Fall 2024
+S01210,Liam Ali,liam.ali1210@example.com,Economics,Domestic,Fall 2020
+S01211,Noor Smith,noor.smith1211@example.com,Statistics,Domestic,Fall 2023
+S01212,Noor Brown,noor.brown1212@example.com,Economics,Domestic,Fall 2024
+S01213,Priya Martin,priya.martin1213@example.com,Computer Science,International,Fall 2024
+S01214,Priya Ito,priya.ito1214@example.com,Computer Science,Domestic,Fall 2024
+S01215,Grace Novak,grace.novak1215@example.com,Statistics,Domestic,Fall 2023
+S01216,Grace Ito,grace.ito1216@example.com,Statistics,Domestic,Fall 2024
+S01217,Liam Smith,liam.smith1217@example.com,Biology,Domestic,Fall 2025
+S01218,Priya Singh,priya.singh1218@example.com,Biology,Domestic,Winter 2024
+S01219,Alex Wood,alex.wood1219@example.com,History,Domestic,Fall 2025
+S01220,Mei Khan,mei.khan1220@example.com,Computer Science,Domestic,Winter 2026
+S01221,Liam Wood,liam.wood1221@example.com,Statistics,Domestic,Fall 2024
+S01222,Ivan Chen,ivan.chen1222@example.com,BIOLOGY,Domestic,Fall 2022
+S01223,Liam Garcia,liam.garcia1223@example.com,Statistics,Domestic,Fall 2021
+S01224,Priya Khan,priya.khan1224@example.com,Economics,Domestic,Winter 2026
+S01225,Eva Ito,eva.ito1225@example.com,Psychology,Domestic,Fall 2020
+S01226,Ivan Garcia,ivan.garcia1226@example.com,Computer Science,International,Winter 2026
+S01227,Noor Martin,noor.martin1227@example.com,Psychology,Domestic,Fall 2025
+S01228,Eva Garcia,eva.garcia1228@example.com,Biology,Domestic,Fall 2023
+S01229,Grace Novak,grace.novak1229@example.com,Economics,International,Fall 2021
+S01230,Noor Ali,noor.ali1230@example.com,Biology,Domestic,Fall 2021
+S01231,Eva Wood,eva.wood1231@example.com,Comp Sci,Domestic,Fall 2020
+S01232,Sam Chen,sam.chen1232@example.com,History,Domestic,Fall 2023
+S01233,Mei Novak,mei.novak1233@example.com,English,Domestic,Fall 2023
+S01234,Omar Novak,omar.novak1234@example.com,Economics,Domestic,Fall 2023
+S01235,Ivan Ito,ivan.ito1235@example.com,Economics,Domestic,Fall 2024
+S01236,Liam Ali,liam.ali1236@example.com,Economics,Domestic,Fall 2023
+S01237,Eva Martin,eva.martin1237@example.com,Biology,Domestic,Fall 2023
+S01238,Mei Singh,mei.singh1238@example.com,History,Domestic,Winter 2023
+S01239,Mei Wood,mei.wood1239@example.com,Economics,International,Fall 2024
+S01240,Grace Chen,grace.chen1240@example.com,Economics,Domestic,Fall 2021
+S01241,Zoe Martin,zoe.martin1241@example.com,Mathematics,Domestic,Fall 2024
+S01242,Sam Singh,sam.singh1242@example.com,Computer Science,Domestic,Fall 2023
+S01243,Mei Khan,mei.khan1243@example.com,Mathematics,Domestic,Winter 2024
+S01244,Zoe Chen,zoe.chen1244@example.com,English,Domestic,Winter 2024
+S01245,Zoe Roy,zoe.roy1245@example.com,Mathematics,Domestic,Fall 2022
+S01246,Liam Smith,liam.smith1246@example.com,English,International,Winter 2025
+S01247,Eva Garcia,eva.garcia1247@example.com,Psychology,Domestic,Winter 2024
+S01248,Ivan Chen,ivan.chen1248@example.com,BIOLOGY,Domestic,Fall 2021
+S01249,Ivan Singh,ivan.singh1249@example.com,Statistics,Domestic,Fall 2024
+S01250,Noor Novak,noor.novak1250@example.com,Computer Science,Domestic,Fall 2020
+S01251,Tariq Roy,tariq.roy1251@example.com,Psychology,Domestic,Fall 2024
+S01252,Priya Ali,priya.ali1252@example.com,Biology,International,Fall 2024
+S01253,Eva Garcia,eva.garcia1253@example.com,English,Domestic,Fall 2020
+S01254,Alex Smith,alex.smith1254@example.com,Economics,,Fall 2025
+S01255,Noor Martin,noor.martin1255@example.com,History,International,Fall 2024
+S01256,Mei Smith,mei.smith1256@example.com,Statistics,Domestic,Fall 2025
+S01257,Ivan Wood,ivan.wood1257@example.com,Biology,Domestic,Fall 2023
+S01258,Tariq Brown,tariq.brown1258@example.com,Psychology,Domestic,Fall 2024
+S01259,Alex Ito,alex.ito1259@example.com,Statistics,Domestic,Winter 2026
+S01260,Tariq Smith,tariq.smith1260@example.com,Statistics,Domestic,Fall 2020
+S01261,Mei Roy,mei.roy1261@example.com,Psychology,Domestic,Fall 2022
+S01262,Grace Ito,grace.ito1262@example.com,Computer Science,International,Fall 2024
+S01263,Sam Wood,sam.wood1263@example.com,Economics,International,Fall 2021
+S01264,Noor Ito,noor.ito1264@example.com,ECONOMICS,Domestic,Fall 2020
+S01265,Priya Smith,priya.smith1265@example.com,Psychology,Domestic,Fall 2024
+S01266,Sam Ito,sam.ito1266@example.com,Biology,Domestic,Fall 2021
+S01267,Zoe Ito,zoe.ito1267@example.com,Psychology,Domestic,Winter 2026
+S01268,Sam Singh,sam.singh1268@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S01269,Alex Singh,alex.singh1269@example.com,Statistics,International,Fall 2022
+S01270,Eva Roy,eva.roy1270@example.com,Biology,Domestic,Fall 2021
+S01271,Priya Ali,priya.ali1271@example.com,BIOLOGY,Domestic,Fall 2021
+S01272,Eva Wood,eva.wood1272@example.com,Economics,Domestic,Fall 2021
+S01273,Zoe Singh,zoe.singh1273@example.com,COMPUTER SCIENCE,Domestic,Fall 2020
+S01274,Ivan Ito,ivan.ito1274@example.com,Biology,Domestic,Fall 2020
+S01275,Priya Wood,priya.wood1275@example.com,Statistics,Domestic,Fall 2020
+S01276,Zoe Novak,zoe.novak1276@example.com,Computer Science,Domestic,Fall 2022
+S01277,Sam Ali,sam.ali1277@example.com,Psychology,Domestic,Fall 2022
+S01278,Eva Smith,eva.smith1278@example.com,Psychology,Domestic,Fall 2022
+S01279,Ivan Singh,ivan.singh1279@example.com,Statistics,Domestic,Fall 2025
+S01280,Sam Brown,sam.brown1280@example.com,History,Domestic,Fall 2024
+S01281,Eva Singh,eva.singh1281@example.com,  COMPUTER SCIENCE ,Domestic,Fall 2025
+S01282,Noor Ito,noor.ito1282@example.com,  Computer Science ,Domestic,Fall 2021
+S01283,Ivan Wood,ivan.wood1283@example.com,English,Domestic,Fall 2024
+S01284,Zoe Roy,zoe.roy1284@example.com,Economics,Domestic,Fall 2020
+S01285,Grace Roy,grace.roy1285@example.com,Psychology,,Fall 2021
+S01286,Mei Novak,mei.novak1286@example.com,Biology,Domestic,Fall 2020
+S01287,Alex Khan,alex.khan1287@example.com,Biology,Domestic,Fall 2025
+S01288,Noor Smith,noor.smith1288@example.com,Psychology,Domestic,Fall 2022
+S01289,Ivan Ali,ivan.ali1289@example.com,Biology,Domestic,Fall 2024
+S01290,Alex Wood,alex.wood1290@example.com,ENGLISH,Domestic,Fall 2023
+S01291,Grace Khan,grace.khan1291@example.com,Biology,Domestic,Fall 2024
+S01292,Ivan Khan,ivan.khan1292@example.com,Computer Science,International,Fall 2024
+S01293,Grace Chen,grace.chen1293@example.com,Computer Science,International,Fall 2025
+S01294,Sam Novak,sam.novak1294@example.com,Psychology,Domestic,Fall 2020
+S01295,Omar Garcia,omar.garcia1295@example.com,Computer Science,Domestic,Winter 2024
+S01296,Noor Brown,noor.brown1296@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S01297,Liam Roy,liam.roy1297@example.com,Biology,Domestic,Fall 2024
+S01298,Sam Singh,sam.singh1298@example.com,Statistics,Domestic,Fall 2023
+S01299,Tariq Chen,tariq.chen1299@example.com,Psychology,Domestic,Winter 2023
+S01300,Sam Ito,sam.ito1300@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S01301,Eva Smith,eva.smith1301@example.com,Computer Science,Domestic,Fall 2024
+S01302,Ivan Martin,ivan.martin1302@example.com,Computer Science,International,Fall 2021
+S01303,Eva Wood,eva.wood1303@example.com,Psychology,Domestic,Winter 2023
+S01304,Eva Garcia,eva.garcia1304@example.com,Mathematics,Domestic,Fall 2021
+S01305,Grace Chen,grace.chen1305@example.com,Psychology,Domestic,Fall 2021
+S01306,Mei Brown,mei.brown1306@example.com,COMPUTER SCIENCE,Domestic,Winter 2024
+S01307,Tariq Smith,tariq.smith1307@example.com,Mathematics,Domestic,Fall 2023
+S01308,Tariq Roy,tariq.roy1308@example.com,HISTORY,Domestic,Fall 2025
+S01309,Alex Roy,alex.roy1309@example.com,Mathematics,Domestic,Fall 2024
+S01310,Eva Novak,eva.novak1310@example.com,English,Domestic,Fall 2021
+S01311,Ivan Brown,ivan.brown1311@example.com,Computer Science,Domestic,Fall 2024
+S01312,Eva Khan,eva.khan1312@example.com,  Statistics ,Domestic,Winter 2023
+S01313,Priya Khan,priya.khan1313@example.com,BIOLOGY,Domestic,Fall 2020
+S01314,Zoe Novak,zoe.novak1314@example.com,English,Domestic,Fall 2020
+S01315,Ivan Brown,ivan.brown1315@example.com,Mathematics,Domestic,Fall 2022
+S01316,Omar Wood,omar.wood1316@example.com,Mathematics,Domestic,Fall 2020
+S01317,Sam Novak,sam.novak1317@example.com,English,Domestic,Fall 2021
+S01318,Omar Martin,omar.martin1318@example.com,Biology,Domestic,Fall 2020
+S01319,Zoe Roy,zoe.roy1319@example.com,Computer Science,Domestic,Fall 2022
+S01320,Priya Khan,priya.khan1320@example.com,Mathematics,Domestic,Fall 2025
+S01321,Eva Novak,eva.novak1321@example.com,Comp Sci,Domestic,Fall 2020
+S01322,Mei Martin,mei.martin1322@example.com,Mathematics,Domestic,Fall 2024
+S01323,Priya Martin,priya.martin1323@example.com,History,International,Winter 2025
+S01324,Tariq Novak,tariq.novak1324@example.com,Computer Science,International,Fall 2025
+S01325,Eva Singh,eva.singh1325@example.com,Biology,Domestic,Fall 2021
+S01326,Omar Brown,omar.brown1326@example.com,English,Domestic,Winter 2023
+S01327,Priya Martin,priya.martin1327@example.com,English,International,Fall 2021
+S01328,Eva Wood,eva.wood1328@example.com,Computer Science,Domestic,Winter 2023
+S01329,Eva Wood,eva.wood1329@example.com,Biology,International,Fall 2020
+S01330,Tariq Khan,tariq.khan1330@example.com,Mathematics,Domestic,Fall 2023
+S01331,Liam Singh,liam.singh1331@example.com,Mathematics,Domestic,Fall 2022
+S01332,Ivan Singh,ivan.singh1332@example.com,Computer Science,Domestic,Winter 2026
+S01333,Grace Khan,grace.khan1333@example.com,Economics,International,Fall 2023
+S01334,Zoe Garcia,zoe.garcia1334@example.com,Computer Science,Domestic,Fall 2023
+S01335,Zoe Ito,zoe.ito1335@example.com,Economics,Domestic,Fall 2025
+S01336,Zoe Brown,zoe.brown1336@example.com,STATISTICS,Domestic,Fall 2024
+S01337,Zoe Martin,zoe.martin1337@example.com,Psychology,Domestic,Fall 2022
+S01338,Sam Martin,sam.martin1338@example.com,Psychology,International,Winter 2025
+S01339,Ivan Brown,ivan.brown1339@example.com,Computer Science,International,Fall 2024
+S01340,Grace Khan,grace.khan1340@example.com,STATISTICS,Domestic,Fall 2020
+S01341,Sam Ali,sam.ali1341@example.com,BIOLOGY,Domestic,Fall 2021
+S01342,Omar Ali,omar.ali1342@example.com,History,Domestic,Fall 2021
+S01343,Grace Wood,grace.wood1343@example.com,History,Domestic,Fall 2023
+S01344,Liam Singh,liam.singh1344@example.com,Mathematics,Domestic,Fall 2024
+S01345,Liam Brown,liam.brown1345@example.com,  COMPUTER SCIENCE ,Domestic,Winter 2023
+S01346,Eva Wood,eva.wood1346@example.com,Psychology,Domestic,Fall 2023
+S01347,Eva Martin,eva.martin1347@example.com,English,Domestic,Fall 2025
+S01348,Sam Roy,sam.roy1348@example.com,Psychology,International,Fall 2024
+S01349,Priya Singh,priya.singh1349@example.com,Computer Science,International,Fall 2023
+S01350,Sam Wood,sam.wood1350@example.com,Computer Science,Domestic,Fall 2020
+S01351,Ivan Khan,ivan.khan1351@example.com,Mathematics,Domestic,Fall 2021
+S01352,Priya Novak,priya.novak1352@example.com,Biology,Domestic,Fall 2025
+S01353,Mei Roy,mei.roy1353@example.com,Economics,Domestic,Fall 2023
+S01354,Tariq Ito,tariq.ito1354@example.com,MATHEMATICS,Domestic,Fall 2025
+S01355,Liam Novak,liam.novak1355@example.com,Economics,Domestic,Fall 2023
+S01356,Eva Novak,eva.novak1356@example.com,English,Domestic,Fall 2024
+S01357,Priya Singh,priya.singh1357@example.com,Psychology,Domestic,Fall 2021
+S01358,Alex Chen,alex.chen1358@example.com,Mathematics,Domestic,Fall 2022
+S01359,Priya Wood,priya.wood1359@example.com,Computer Science,Domestic,Fall 2023
+S01360,Zoe Wood,zoe.wood1360@example.com,Mathematics,International,Fall 2021
+S01361,Sam Khan,sam.khan1361@example.com,Computer Science,International,Winter 2025
+S01362,Liam Chen,liam.chen1362@example.com,Biology,Domestic,Fall 2023
+S01363,Liam Chen,liam.chen1363@example.com,Economics,Domestic,Fall 2024
+S01364,Mei Smith,mei.smith1364@example.com,Computer Science,International,Fall 2023
+S01365,Priya Novak,priya.novak1365@example.com,Biology,International,Fall 2022
+S01366,Tariq Ali,tariq.ali1366@example.com,History,Domestic,Fall 2021
+S01367,Mei Martin,mei.martin1367@example.com,  Biology ,Domestic,Fall 2024
+S01368,Eva Brown,eva.brown1368@example.com,Psychology,Domestic,Winter 2025
+S01369,Priya Ito,priya.ito1369@example.com,English,Domestic,Fall 2024
+S01370,Omar Novak,omar.novak1370@example.com,Statistics,Domestic,Fall 2022
+S01371,Omar Martin,omar.martin1371@example.com,Economics,Domestic,Fall 2022
+S01372,Omar Khan,omar.khan1372@example.com,Psychology,Domestic,Winter 2025
+S01373,Sam Ali,sam.ali1373@example.com,Economics,Domestic,Fall 2025
+S01374,Tariq Khan,tariq.khan1374@example.com,Economics,,Fall 2023
+S01375,Noor Brown,noor.brown1375@example.com,Computer Science,Domestic,Fall 2022
+S01376,Mei Novak,mei.novak1376@example.com,Statistics,International,Fall 2020
+S01377,Eva Wood,eva.wood1377@example.com,PSYCHOLOGY,International,Fall 2020
+S01378,Zoe Garcia,zoe.garcia1378@example.com,Mathematics,Domestic,Winter 2025
+S01379,Grace Smith,grace.smith1379@example.com,English,Domestic,Fall 2022
+S01380,Tariq Brown,tariq.brown1380@example.com,History,Domestic,Fall 2022
+S01381,Sam Khan,sam.khan1381@example.com,Psychology,Domestic,Fall 2025
+S01382,Tariq Novak,tariq.novak1382@example.com,Statistics,Domestic,Fall 2025
+S01383,Priya Garcia,priya.garcia1383@example.com,Computer Science,Domestic,Fall 2024
+S01384,Mei Martin,mei.martin1384@example.com,Psychology,Domestic,Fall 2023
+S01385,Alex Khan,alex.khan1385@example.com,Biology,Domestic,Fall 2023
+S01386,Ivan Novak,ivan.novak1386@example.com,Economics,Domestic,Fall 2022
+S01387,Priya Novak,priya.novak1387@example.com,Mathematics,International,Fall 2024
+S01388,Mei Novak,mei.novak1388@example.com,Computer Science,International,Fall 2024
+S01389,Grace Novak,grace.novak1389@example.com,Psychology,Domestic,Fall 2020
+S01390,Eva Wood,eva.wood1390@example.com,Economics,International,Fall 2025
+S01391,Alex Singh,alex.singh1391@example.com,Psychology,Domestic,Fall 2022
+S01392,Zoe Chen,zoe.chen1392@example.com,Statistics,Domestic,Fall 2020
+S01393,Ivan Brown,ivan.brown1393@example.com,Statistics,Domestic,Fall 2020
+S01394,Sam Ali,sam.ali1394@example.com,Economics,Domestic,Fall 2022
+S01395,Grace Chen,grace.chen1395@example.com,Psychology,Domestic,Fall 2024
+S01396,Ivan Singh,ivan.singh1396@example.com,Psychology,Domestic,Fall 2025
+S01397,Tariq Martin,tariq.martin1397@example.com,Statistics,Domestic,Fall 2024
+S01398,Mei Brown,mei.brown1398@example.com,Computer Science,Domestic,Fall 2021
+S01399,Priya Smith,priya.smith1399@example.com,English,Domestic,Fall 2022
+S01400,Tariq Martin,tariq.martin1400@example.com,English,Domestic,Fall 2023
+S01401,Zoe Ali,zoe.ali1401@example.com,English,Domestic,Fall 2025
+S01402,Sam Smith,sam.smith1402@example.com,Biology,International,Winter 2025
+S01403,Mei Wood,mei.wood1403@example.com,Biology,Domestic,Fall 2025
+S01404,Grace Ali,grace.ali1404@example.com,English,Domestic,Fall 2025
+S01405,Alex Wood,alex.wood1405@example.com,PSYCHOLOGY,International,Fall 2022
+S01406,Priya Wood,priya.wood1406@example.com,English,Domestic,Fall 2021
+S01407,Sam Garcia,sam.garcia1407@example.com,Computer Science,Domestic,Fall 2020
+S01408,Eva Garcia,eva.garcia1408@example.com,Comp Sci,Domestic,Winter 2025
+S01409,Tariq Martin,tariq.martin1409@example.com,Psychology,Domestic,Fall 2020
+S01410,Sam Singh,sam.singh1410@example.com,Mathematics,Domestic,Fall 2020
+S01411,Grace Roy,grace.roy1411@example.com,Psychology,Domestic,Fall 2024
+S01412,Alex Smith,alex.smith1412@example.com,ECONOMICS,,Fall 2021
+S01413,Grace Brown,grace.brown1413@example.com,Mathematics,Domestic,Fall 2024
+S01414,Grace Roy,grace.roy1414@example.com,  Psychology ,Domestic,Fall 2025
+S01415,Alex Ali,alex.ali1415@example.com,Psychology,Domestic,Fall 2020
+S01416,Tariq Khan,tariq.khan1416@example.com,MATHEMATICS,International,Fall 2021
+S01417,Tariq Wood,tariq.wood1417@example.com,Mathematics,Domestic,Fall 2020
+S01418,Ivan Smith,ivan.smith1418@example.com,Mathematics,,Fall 2024
+S01419,Omar Ali,omar.ali1419@example.com,Statistics,Domestic,Fall 2022
+S01420,Sam Novak,sam.novak1420@example.com,History,Domestic,Fall 2020
+S01421,Zoe Singh,zoe.singh1421@example.com,Psychology,Domestic,Fall 2021
+S01422,Sam Garcia,sam.garcia1422@example.com,STATISTICS,Domestic,Fall 2020
+S01423,Eva Roy,eva.roy1423@example.com,STATISTICS,Domestic,Winter 2024
+S01424,Omar Smith,omar.smith1424@example.com,English,International,Fall 2022
+S01425,Liam Chen,liam.chen1425@example.com,HISTORY,,Winter 2025
+S01426,Noor Novak,noor.novak1426@example.com,ECONOMICS,Domestic,Fall 2024
+S01427,Noor Garcia,noor.garcia1427@example.com,Computer Science,Domestic,Fall 2024
+S01428,Priya Smith,priya.smith1428@example.com,PSYCHOLOGY,Domestic,Winter 2026
+S01429,Noor Smith,noor.smith1429@example.com,Mathematics,Domestic,Fall 2021
+S01430,Zoe Martin,zoe.martin1430@example.com,Biology,Domestic,Winter 2023
+S01431,Noor Brown,noor.brown1431@example.com,Psychology,Domestic,Fall 2024
+S01432,Eva Ali,eva.ali1432@example.com,Statistics,Domestic,Winter 2024
+S01433,Mei Novak,mei.novak1433@example.com,Computer Science,Domestic,Fall 2024
+S01434,Sam Wood,sam.wood1434@example.com,COMPUTER SCIENCE,Domestic,Fall 2024
+S01435,Priya Garcia,priya.garcia1435@example.com,Economics,Domestic,Fall 2020
+S01436,Grace Smith,grace.smith1436@example.com,MATHEMATICS,Domestic,Fall 2022
+S01437,Eva Novak,eva.novak1437@example.com,Biology,Domestic,Fall 2024
+S01438,Mei Ali,mei.ali1438@example.com,Biology,Domestic,Fall 2024
+S01439,Alex Garcia,alex.garcia1439@example.com,Biology,International,Fall 2025
+S01440,Noor Novak,noor.novak1440@example.com,Biology,Domestic,Fall 2020
+S01441,Mei Wood,mei.wood1441@example.com,Biology,,Fall 2020
+S01442,Noor Novak,noor.novak1442@example.com,Statistics,Domestic,Winter 2023
+S01443,Tariq Ito,tariq.ito1443@example.com,Biology,,Fall 2023
+S01444,Priya Ali,priya.ali1444@example.com,Economics,Domestic,Fall 2023
+S01445,Noor Martin,noor.martin1445@example.com,Economics,Domestic,Fall 2021
+S01446,Alex Khan,alex.khan1446@example.com,Mathematics,Domestic,Fall 2024
+S01447,Zoe Martin,zoe.martin1447@example.com,Statistics,Domestic,Fall 2020
+S01448,Sam Garcia,sam.garcia1448@example.com,Statistics,Domestic,Fall 2025
+S01449,Ivan Roy,ivan.roy1449@example.com,Statistics,Domestic,Fall 2022
+S01450,Zoe Smith,zoe.smith1450@example.com,Economics,,Fall 2024
+S01451,Tariq Brown,tariq.brown1451@example.com,Mathematics,Domestic,Fall 2020
+S01452,Tariq Garcia,tariq.garcia1452@example.com,Biology,Domestic,Fall 2024
+S01453,Liam Garcia,liam.garcia1453@example.com,Economics,Domestic,Fall 2024
+S01454,Eva Smith,eva.smith1454@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S01455,Ivan Brown,ivan.brown1455@example.com,Biology,Domestic,Fall 2021
+S01456,Omar Novak,omar.novak1456@example.com,History,Domestic,Fall 2022
+S01457,Tariq Roy,tariq.roy1457@example.com,Computer Science,Domestic,Fall 2025
+S01458,Noor Roy,noor.roy1458@example.com,History,,Fall 2020
+S01459,Grace Smith,grace.smith1459@example.com,Psychology,Domestic,Fall 2025
+S01460,Tariq Novak,tariq.novak1460@example.com,Economics,Domestic,Fall 2022
+S01461,Mei Ali,mei.ali1461@example.com,Computer Science,International,Fall 2022
+S01462,Omar Garcia,omar.garcia1462@example.com,Biology,Domestic,Winter 2023
+S01463,Tariq Chen,tariq.chen1463@example.com,Biology,International,Fall 2024
+S01464,Priya Martin,priya.martin1464@example.com,Biology,Domestic,Fall 2024
+S01465,Eva Singh,eva.singh1465@example.com,Psychology,International,Fall 2024
+S01466,Noor Martin,noor.martin1466@example.com,Economics,Domestic,Fall 2023
+S01467,Eva Chen,eva.chen1467@example.com,Mathematics,Domestic,Fall 2020
+S01468,Noor Garcia,noor.garcia1468@example.com,Psychology,Domestic,Fall 2024
+S01469,Omar Garcia,omar.garcia1469@example.com,Computer Science,Domestic,Fall 2025
+S01470,Ivan Martin,ivan.martin1470@example.com,Computer Science,Domestic,Fall 2022
+S01471,Alex Roy,alex.roy1471@example.com,Computer Science,International,Fall 2021
+S01472,Noor Garcia,noor.garcia1472@example.com,Biology,Domestic,Fall 2022
+S01473,Priya Khan,priya.khan1473@example.com,Computer Science,Domestic,Fall 2020
+S01474,Priya Ito,priya.ito1474@example.com,Economics,International,Winter 2025
+S01475,Alex Khan,alex.khan1475@example.com,Biology,International,Fall 2025
+S01476,Sam Garcia,sam.garcia1476@example.com,ECONOMICS,International,Fall 2020
+S01477,Noor Wood,noor.wood1477@example.com,English,International,Fall 2024
+S01478,Tariq Smith,tariq.smith1478@example.com,Economics,Domestic,Fall 2021
+S01479,Tariq Singh,tariq.singh1479@example.com,History,Domestic,Fall 2025
+S01480,Liam Brown,liam.brown1480@example.com,Economics,International,Fall 2020
+S01481,Zoe Roy,zoe.roy1481@example.com,Psychology,International,Fall 2024
+S01482,Omar Singh,omar.singh1482@example.com,Computer Science,Domestic,Fall 2021
+S01483,Eva Ali,eva.ali1483@example.com,  Economics ,Domestic,Fall 2021
+S01484,Noor Novak,noor.novak1484@example.com,Statistics,Domestic,Fall 2025
+S01485,Priya Brown,priya.brown1485@example.com,English,Domestic,Fall 2025
+S01486,Ivan Martin,ivan.martin1486@example.com,Statistics,,Fall 2022
+S01487,Alex Wood,alex.wood1487@example.com,PSYCHOLOGY,International,Fall 2024
+S01488,Noor Singh,noor.singh1488@example.com,Mathematics,Domestic,Fall 2024
+S01489,Ivan Smith,ivan.smith1489@example.com,English,Domestic,Fall 2024
+S01490,Alex Garcia,alex.garcia1490@example.com,Biology,,Fall 2021
+S01491,Omar Singh,omar.singh1491@example.com,MATHEMATICS,Domestic,Fall 2025
+S01492,Ivan Brown,ivan.brown1492@example.com,English,International,Fall 2025
+S01493,Alex Singh,alex.singh1493@example.com,Statistics,International,Fall 2024
+S01494,Eva Wood,eva.wood1494@example.com,HISTORY,Domestic,Fall 2025
+S01495,Sam Chen,sam.chen1495@example.com,Psychology,Domestic,Fall 2025
+S01496,Grace Wood,grace.wood1496@example.com,Statistics,International,Fall 2023
+S01497,Alex Khan,alex.khan1497@example.com,Biology,Domestic,Fall 2024
+S01498,Ivan Chen,ivan.chen1498@example.com,Biology,Domestic,Fall 2021
+S01499,Grace Smith,grace.smith1499@example.com,Statistics,Domestic,Fall 2021
+S01500,Ivan Chen,ivan.chen1500@example.com,Psychology,International,Fall 2021
+S01501,Liam Novak,liam.novak1501@example.com,Psychology,Domestic,Fall 2024
+S01502,Ivan Martin,ivan.martin1502@example.com,Mathematics,International,Fall 2024
+S01503,Noor Brown,noor.brown1503@example.com,Mathematics,Domestic,Winter 2025
+S01504,Grace Roy,grace.roy1504@example.com,History,Domestic,Fall 2025
+S01505,Grace Ito,grace.ito1505@example.com,Biology,Domestic,Fall 2020
+S01506,Mei Wood,mei.wood1506@example.com,Biology,International,Fall 2020
+S01507,Grace Singh,grace.singh1507@example.com,Economics,Domestic,Fall 2020
+S01508,Grace Smith,grace.smith1508@example.com,Mathematics,Domestic,Fall 2025
+S01509,Eva Ito,eva.ito1509@example.com,Psychology,Domestic,Fall 2023
+S01510,Mei Singh,mei.singh1510@example.com,Mathematics,Domestic,Fall 2021
+S01511,Omar Martin,omar.martin1511@example.com,Biology,Domestic,Fall 2022
+S01512,Omar Garcia,omar.garcia1512@example.com,Psychology,Domestic,Fall 2025
+S01513,Mei Roy,mei.roy1513@example.com,Computer Science,Domestic,Winter 2025
+S01514,Ivan Ito,ivan.ito1514@example.com,Statistics,Domestic,Fall 2025
+S01515,Liam Wood,liam.wood1515@example.com,Computer Science,Domestic,Fall 2020
+S01516,Noor Wood,noor.wood1516@example.com,Statistics,Domestic,Fall 2021
+S01517,Alex Brown,alex.brown1517@example.com,Biology,International,Fall 2020
+S01518,Grace Ito,grace.ito1518@example.com,Statistics,International,Fall 2023
+S01519,Alex Khan,alex.khan1519@example.com,Psychology,Domestic,Winter 2024
+S01520,Noor Ito,noor.ito1520@example.com,Mathematics,Domestic,Fall 2024
+S01521,Grace Chen,grace.chen1521@example.com,Biology,,Fall 2025
+S01522,Eva Chen,eva.chen1522@example.com,English,Domestic,Fall 2023
+S01523,Mei Smith,mei.smith1523@example.com,Biology,Domestic,Fall 2024
+S01524,Mei Wood,mei.wood1524@example.com,Biology,Domestic,Winter 2026
+S01525,Mei Martin,mei.martin1525@example.com,English,International,Winter 2023
+S01526,Noor Chen,noor.chen1526@example.com,Biology,Domestic,Fall 2025
+S01527,Priya Ali,priya.ali1527@example.com,Psychology,International,Winter 2026
+S01528,Alex Roy,alex.roy1528@example.com,Psychology,Domestic,Fall 2024
+S01529,Mei Chen,mei.chen1529@example.com,Comp Sci,Domestic,Fall 2021
+S01530,Eva Khan,eva.khan1530@example.com,History,Domestic,Winter 2023
+S01531,Eva Novak,eva.novak1531@example.com,Biology,Domestic,Winter 2026
+S01532,Liam Smith,liam.smith1532@example.com,Computer Science,Domestic,Fall 2024
+S01533,Zoe Ali,zoe.ali1533@example.com,  English ,International,Fall 2022
+S01534,Omar Martin,omar.martin1534@example.com,Economics,International,Fall 2023
+S01535,Priya Garcia,priya.garcia1535@example.com,Psychology,International,Fall 2020
+S01536,Sam Brown,sam.brown1536@example.com,Biology,Domestic,Fall 2021
+S01537,Noor Brown,noor.brown1537@example.com,Economics,Domestic,Fall 2024
+S01538,Priya Khan,priya.khan1538@example.com,English,Domestic,Fall 2025
+S01539,Eva Ito,eva.ito1539@example.com,Economics,International,Fall 2025
+S01540,Alex Ito,alex.ito1540@example.com,Computer Science,Domestic,Winter 2024
+S01541,Zoe Martin,zoe.martin1541@example.com,History,Domestic,Fall 2023
+S01542,Mei Brown,mei.brown1542@example.com,Psychology,International,Fall 2025
+S01543,Grace Garcia,grace.garcia1543@example.com,Biology,Domestic,Fall 2024
+S01544,Noor Smith,noor.smith1544@example.com,Mathematics,Domestic,Fall 2021
+S01545,Noor Singh,noor.singh1545@example.com,Statistics,Domestic,Fall 2021
+S01546,Mei Novak,mei.novak1546@example.com,Computer Science,International,Fall 2025
+S01547,Ivan Martin,ivan.martin1547@example.com,English,Domestic,Fall 2024
+S01548,Tariq Roy,tariq.roy1548@example.com,ENGLISH,Domestic,Fall 2024
+S01549,Grace Martin,grace.martin1549@example.com,Biology,Domestic,Fall 2025
+S01550,Grace Chen,grace.chen1550@example.com,Psychology,Domestic,Fall 2024
+S01551,Liam Novak,liam.novak1551@example.com,COMPUTER SCIENCE,Domestic,Winter 2023
+S01552,Eva Ali,eva.ali1552@example.com,Psychology,Domestic,Fall 2024
+S01553,Noor Smith,noor.smith1553@example.com,MATHEMATICS,International,Fall 2023
+S01554,Priya Ito,priya.ito1554@example.com,Computer Science,International,Fall 2023
+S01555,Mei Martin,mei.martin1555@example.com,BIOLOGY,Domestic,Fall 2025
+S01556,Sam Ali,sam.ali1556@example.com,Computer Science,Domestic,Fall 2020
+S01557,Grace Singh,grace.singh1557@example.com,Economics,Domestic,Fall 2020
+S01558,Alex Smith,alex.smith1558@example.com,  Psychology ,Domestic,Fall 2023
+S01559,Noor Khan,noor.khan1559@example.com,Psychology,Domestic,Fall 2023
+S01560,Grace Wood,grace.wood1560@example.com,Mathematics,Domestic,Fall 2025
+S01561,Mei Brown,mei.brown1561@example.com,Economics,International,Fall 2024
+S01562,Priya Smith,priya.smith1562@example.com,Mathematics,Domestic,Fall 2025
+S01563,Sam Garcia,sam.garcia1563@example.com,English,Domestic,Winter 2024
+S01564,Priya Ito,priya.ito1564@example.com,Computer Science,Domestic,Fall 2020
+S01565,Zoe Martin,zoe.martin1565@example.com,English,Domestic,Fall 2024
+S01566,Grace Brown,grace.brown1566@example.com,Psychology,Domestic,Fall 2022
+S01567,Mei Smith,mei.smith1567@example.com,Economics,Domestic,Fall 2025
+S01568,Alex Wood,alex.wood1568@example.com,Comp Sci,International,Fall 2020
+S01569,Ivan Chen,ivan.chen1569@example.com,Mathematics,Domestic,Fall 2025
+S01570,Tariq Roy,tariq.roy1570@example.com,Economics,Domestic,Winter 2023
+S01571,Noor Khan,noor.khan1571@example.com,Computer Science,Domestic,Fall 2024
+S01572,Eva Novak,eva.novak1572@example.com,Psychology,Domestic,Fall 2025
+S01573,Omar Singh,omar.singh1573@example.com,Economics,Domestic,Fall 2025
+S01574,Alex Smith,alex.smith1574@example.com,  Computer Science ,Domestic,Fall 2025
+S01575,Eva Wood,eva.wood1575@example.com,History,Domestic,Fall 2024
+S01576,Alex Novak,alex.novak1576@example.com,History,Domestic,Fall 2024
+S01577,Ivan Novak,ivan.novak1577@example.com,Psychology,Domestic,Fall 2023
+S01578,Grace Brown,grace.brown1578@example.com,Computer Science,Domestic,Fall 2020
+S01579,Eva Smith,eva.smith1579@example.com,Economics,,Fall 2021
+S01580,Zoe Garcia,zoe.garcia1580@example.com,Statistics,Domestic,Fall 2025
+S01581,Liam Novak,liam.novak1581@example.com,Mathematics,Domestic,Fall 2022
+S01582,Liam Martin,liam.martin1582@example.com,English,International,Fall 2021
+S01583,Mei Wood,mei.wood1583@example.com,Biology,Domestic,Fall 2024
+S01584,Ivan Ito,ivan.ito1584@example.com,English,Domestic,Fall 2025
+S01585,Priya Martin,priya.martin1585@example.com,PSYCHOLOGY,Domestic,Winter 2025
+S01586,Eva Chen,eva.chen1586@example.com,Computer Science,Domestic,Fall 2024
+S01587,Noor Novak,noor.novak1587@example.com,BIOLOGY,Domestic,Fall 2021
+S01588,Alex Brown,alex.brown1588@example.com,Computer Science,International,Fall 2021
+S01589,Tariq Khan,tariq.khan1589@example.com,Computer Science,International,Fall 2022
+S01590,Omar Smith,omar.smith1590@example.com,Computer Science,Domestic,Fall 2022
+S01591,Liam Khan,liam.khan1591@example.com,History,Domestic,Fall 2023
+S01592,Zoe Ali,zoe.ali1592@example.com,English,,Fall 2023
+S01593,Eva Novak,eva.novak1593@example.com,Computer Science,International,Fall 2020
+S01594,Grace Martin,grace.martin1594@example.com,History,International,Fall 2024
+S01595,Alex Ali,alex.ali1595@example.com,Psychology,Domestic,Fall 2025
+S01596,Liam Chen,liam.chen1596@example.com,English,Domestic,Fall 2024
+S01597,Eva Wood,eva.wood1597@example.com,  Psychology ,International,Fall 2024
+S01598,Priya Smith,priya.smith1598@example.com,Statistics,International,Fall 2021
+S01599,Alex Roy,alex.roy1599@example.com,Biology,International,Fall 2023
+S01600,Priya Smith,priya.smith1600@example.com,  Mathematics ,Domestic,Fall 2023
+S01601,Ivan Ito,ivan.ito1601@example.com,Statistics,Domestic,Fall 2024
+S01602,Omar Chen,omar.chen1602@example.com,Biology,International,Fall 2024
+S01603,Eva Ali,eva.ali1603@example.com,STATISTICS,International,Fall 2022
+S01604,Priya Khan,priya.khan1604@example.com,Computer Science,Domestic,Fall 2022
+S01605,Liam Brown,liam.brown1605@example.com,Computer Science,Domestic,Fall 2023
+S01606,Noor Khan,noor.khan1606@example.com,Biology,Domestic,Fall 2024
+S01607,Alex Ito,alex.ito1607@example.com,English,International,Fall 2024
+S01608,Mei Garcia,mei.garcia1608@example.com,English,Domestic,Winter 2025
+S01609,Mei Wood,mei.wood1609@example.com,Biology,,Fall 2024
+S01610,Mei Ali,mei.ali1610@example.com,Computer Science,,Fall 2025
+S01611,Ivan Roy,ivan.roy1611@example.com,Statistics,International,Fall 2021
+S01612,Eva Wood,eva.wood1612@example.com,Economics,Domestic,Fall 2024
+S01613,Omar Singh,omar.singh1613@example.com,ECONOMICS,Domestic,Fall 2025
+S01614,Zoe Wood,zoe.wood1614@example.com,Statistics,International,Fall 2023
+S01615,Omar Smith,omar.smith1615@example.com,Biology,Domestic,Fall 2023
+S01616,Ivan Chen,ivan.chen1616@example.com,Statistics,,Fall 2022
+S01617,Mei Roy,mei.roy1617@example.com,Biology,International,Fall 2025
+S01618,Tariq Smith,tariq.smith1618@example.com,Biology,Domestic,Fall 2022
+S01619,Tariq Brown,tariq.brown1619@example.com,Mathematics,Domestic,Fall 2025
+S01620,Eva Singh,eva.singh1620@example.com,History,Domestic,Fall 2024
+S01621,Omar Wood,omar.wood1621@example.com,Statistics,International,Fall 2020
+S01622,Ivan Ito,ivan.ito1622@example.com,English,Domestic,Fall 2023
+S01623,Mei Ito,mei.ito1623@example.com,  Statistics ,International,Winter 2024
+S01624,Zoe Garcia,zoe.garcia1624@example.com,ECONOMICS,Domestic,Fall 2024
+S01625,Grace Roy,grace.roy1625@example.com,Statistics,International,Fall 2021
+S01626,Zoe Garcia,zoe.garcia1626@example.com,Computer Science,International,Fall 2022
+S01627,Priya Novak,priya.novak1627@example.com,Comp Sci,Domestic,Fall 2020
+S01628,Noor Martin,noor.martin1628@example.com,ECONOMICS,Domestic,Fall 2020
+S01629,Grace Novak,grace.novak1629@example.com,English,Domestic,Fall 2024
+S01630,Eva Wood,eva.wood1630@example.com,Psychology,International,Winter 2026
+S01631,Priya Novak,priya.novak1631@example.com,Computer Science,Domestic,Fall 2025
+S01632,Tariq Smith,tariq.smith1632@example.com,Psychology,Domestic,Fall 2020
+S01633,Priya Ali,priya.ali1633@example.com,Computer Science,,Fall 2023
+S01634,Noor Smith,noor.smith1634@example.com,Economics,Domestic,Fall 2025
+S01635,Priya Smith,priya.smith1635@example.com,Computer Science,Domestic,Fall 2023
+S01636,Eva Khan,eva.khan1636@example.com,Mathematics,International,Winter 2026
+S01637,Alex Singh,alex.singh1637@example.com,Economics,International,Fall 2021
+S01638,Eva Khan,eva.khan1638@example.com,Psychology,Domestic,Fall 2021
+S01639,Noor Novak,noor.novak1639@example.com,English,Domestic,Fall 2022
+S01640,Noor Novak,noor.novak1640@example.com,ENGLISH,International,Fall 2023
+S01641,Priya Ali,priya.ali1641@example.com,Computer Science,Domestic,Fall 2025
+S01642,Priya Wood,priya.wood1642@example.com,Economics,Domestic,Fall 2024
+S01643,Noor Garcia,noor.garcia1643@example.com,Economics,Domestic,Winter 2025
+S01644,Ivan Novak,ivan.novak1644@example.com,Biology,Domestic,Fall 2022
+S01645,Zoe Khan,zoe.khan1645@example.com,English,Domestic,Fall 2024
+S01646,Tariq Ito,tariq.ito1646@example.com,Psychology,Domestic,Winter 2025
+S01647,Grace Ali,grace.ali1647@example.com,  Mathematics ,Domestic,Fall 2023
+S01648,Omar Novak,omar.novak1648@example.com,ECONOMICS,Domestic,Fall 2020
+S01649,Tariq Chen,tariq.chen1649@example.com,Economics,International,Fall 2020
+S01650,Zoe Martin,zoe.martin1650@example.com,Mathematics,Domestic,Fall 2022
+S01651,Noor Martin,noor.martin1651@example.com,Economics,Domestic,Fall 2025
+S01652,Noor Chen,noor.chen1652@example.com,  Computer Science ,Domestic,Fall 2025
+S01653,Mei Smith,mei.smith1653@example.com,Statistics,Domestic,Fall 2025
+S01654,Priya Chen,priya.chen1654@example.com,Computer Science,Domestic,Fall 2020
+S01655,Noor Ito,noor.ito1655@example.com,Statistics,Domestic,Fall 2020
+S01656,Alex Wood,alex.wood1656@example.com,Statistics,Domestic,Winter 2024
+S01657,Noor Brown,noor.brown1657@example.com,STATISTICS,Domestic,Fall 2022
+S01658,Alex Roy,alex.roy1658@example.com,  English ,Domestic,Fall 2025
+S01659,Tariq Ali,tariq.ali1659@example.com,Mathematics,Domestic,Winter 2024
+S01660,Eva Ali,eva.ali1660@example.com,Computer Science,Domestic,Fall 2020
+S01661,Omar Khan,omar.khan1661@example.com,STATISTICS,Domestic,Fall 2023
+S01662,Omar Ali,omar.ali1662@example.com,Economics,Domestic,Fall 2025
+S01663,Eva Smith,eva.smith1663@example.com,Economics,International,Fall 2020
+S01664,Priya Brown,priya.brown1664@example.com,Psychology,Domestic,Fall 2023
+S01665,Noor Ali,noor.ali1665@example.com,MATHEMATICS,Domestic,Fall 2021
+S01666,Grace Singh,grace.singh1666@example.com,Biology,,Fall 2020
+S01667,Eva Singh,eva.singh1667@example.com,  Computer Science ,,Fall 2021
+S01668,Liam Ito,liam.ito1668@example.com,Statistics,Domestic,Fall 2025
+S01669,Priya Wood,priya.wood1669@example.com,Mathematics,Domestic,Fall 2025
+S01670,Zoe Smith,zoe.smith1670@example.com,Computer Science,International,Fall 2020
+S01671,Noor Roy,noor.roy1671@example.com,History,Domestic,Fall 2024
+S01672,Ivan Brown,ivan.brown1672@example.com,Statistics,Domestic,Fall 2025
+S01673,Mei Roy,mei.roy1673@example.com,Psychology,Domestic,Winter 2026
+S01674,Grace Brown,grace.brown1674@example.com,Mathematics,Domestic,Fall 2022
+S01675,Alex Martin,alex.martin1675@example.com,Economics,Domestic,Fall 2024
+S01676,Noor Ali,noor.ali1676@example.com,Economics,International,Fall 2025
+S01677,Tariq Smith,tariq.smith1677@example.com,  Psychology ,International,Fall 2024
+S01678,Alex Ito,alex.ito1678@example.com,Computer Science,Domestic,Fall 2024
+S01679,Noor Martin,noor.martin1679@example.com,HISTORY,,Fall 2020
+S01680,Zoe Khan,zoe.khan1680@example.com,Psychology,Domestic,Fall 2021
+S01681,Alex Roy,alex.roy1681@example.com,  Mathematics ,Domestic,Fall 2022
+S01682,Zoe Brown,zoe.brown1682@example.com,Economics,,Fall 2024
+S01683,Zoe Roy,zoe.roy1683@example.com,ECONOMICS,Domestic,Fall 2025
+S01684,Mei Novak,mei.novak1684@example.com,Statistics,International,Fall 2023
+S01685,Omar Ito,omar.ito1685@example.com,Mathematics,Domestic,Fall 2024
+S01686,Eva Chen,eva.chen1686@example.com,ECONOMICS,Domestic,Fall 2025
+S01687,Ivan Martin,ivan.martin1687@example.com,  Economics ,Domestic,Fall 2024
+S01688,Sam Chen,sam.chen1688@example.com,Comp Sci,Domestic,Fall 2020
+S01689,Tariq Wood,tariq.wood1689@example.com,Mathematics,International,Fall 2023
+S01690,Zoe Ito,zoe.ito1690@example.com,  ECONOMICS ,Domestic,Fall 2021
+S01691,Eva Khan,eva.khan1691@example.com,Biology,International,Fall 2021
+S01692,Alex Brown,alex.brown1692@example.com,History,,Fall 2024
+S01693,Ivan Ali,ivan.ali1693@example.com,Mathematics,Domestic,Winter 2026
+S01694,Zoe Roy,zoe.roy1694@example.com,Psychology,Domestic,Fall 2022
+S01695,Liam Khan,liam.khan1695@example.com,Biology,Domestic,Fall 2025
+S01696,Alex Wood,alex.wood1696@example.com,English,Domestic,Fall 2022
+S01697,Omar Roy,omar.roy1697@example.com,History,Domestic,Fall 2024
+S01698,Sam Khan,sam.khan1698@example.com,Economics,Domestic,Fall 2022
+S01699,Ivan Brown,ivan.brown1699@example.com,Economics,International,Fall 2025
+S01700,Liam Khan,liam.khan1700@example.com,Biology,International,Fall 2021
+S01701,Sam Martin,sam.martin1701@example.com,Mathematics,Domestic,Fall 2023
+S01702,Grace Smith,grace.smith1702@example.com,Economics,Domestic,Fall 2024
+S01703,Liam Wood,liam.wood1703@example.com,Computer Science,Domestic,Fall 2020
+S01704,Eva Khan,eva.khan1704@example.com,English,Domestic,Fall 2020
+S01705,Ivan Khan,ivan.khan1705@example.com,Computer Science,Domestic,Fall 2024
+S01706,Sam Martin,sam.martin1706@example.com,Statistics,Domestic,Fall 2022
+S01707,Ivan Martin,ivan.martin1707@example.com,Economics,Domestic,Fall 2021
+S01708,Grace Martin,grace.martin1708@example.com,Psychology,Domestic,Fall 2022
+S01709,Alex Novak,alex.novak1709@example.com,Economics,Domestic,Fall 2024
+S01710,Alex Martin,alex.martin1710@example.com,Computer Science,Domestic,Fall 2023
+S01711,Grace Chen,grace.chen1711@example.com,English,Domestic,Fall 2023
+S01712,Zoe Martin,zoe.martin1712@example.com,Biology,Domestic,Fall 2021
+S01713,Alex Chen,alex.chen1713@example.com,Psychology,Domestic,Fall 2021
+S01714,Liam Singh,liam.singh1714@example.com,History,Domestic,Winter 2023
+S01715,Eva Singh,eva.singh1715@example.com,Computer Science,Domestic,Fall 2023
+S01716,Tariq Martin,tariq.martin1716@example.com,History,Domestic,Fall 2022
+S01717,Tariq Khan,tariq.khan1717@example.com,Mathematics,,Fall 2021
+S01718,Omar Smith,omar.smith1718@example.com,  Mathematics ,Domestic,Fall 2021
+S01719,Eva Martin,eva.martin1719@example.com,Psychology,Domestic,Fall 2024
+S01720,Liam Martin,liam.martin1720@example.com,  Economics ,Domestic,Fall 2025
+S01721,Alex Novak,alex.novak1721@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S01722,Omar Novak,omar.novak1722@example.com,Mathematics,Domestic,Fall 2020
+S01723,Liam Wood,liam.wood1723@example.com,Psychology,Domestic,Fall 2021
+S01724,Alex Brown,alex.brown1724@example.com,Psychology,Domestic,Fall 2022
+S01725,Priya Singh,priya.singh1725@example.com,Biology,,Fall 2022
+S01726,Liam Khan,liam.khan1726@example.com,English,International,Fall 2024
+S01727,Omar Singh,omar.singh1727@example.com,  Mathematics ,Domestic,Fall 2021
+S01728,Priya Roy,priya.roy1728@example.com,BIOLOGY,Domestic,Fall 2022
+S01729,Alex Ito,alex.ito1729@example.com,English,Domestic,Fall 2025
+S01730,Liam Roy,liam.roy1730@example.com,English,Domestic,Fall 2024
+S01731,Ivan Chen,ivan.chen1731@example.com,Psychology,International,Fall 2021
+S01732,Noor Wood,noor.wood1732@example.com,History,Domestic,Winter 2026
+S01733,Omar Roy,omar.roy1733@example.com,English,Domestic,Fall 2021
+S01734,Noor Ito,noor.ito1734@example.com,Statistics,Domestic,Fall 2024
+S01735,Omar Ali,omar.ali1735@example.com,Economics,Domestic,Fall 2020
+S01736,Ivan Singh,ivan.singh1736@example.com,Mathematics,International,Fall 2021
+S01737,Eva Roy,eva.roy1737@example.com,History,Domestic,Fall 2025
+S01738,Grace Smith,grace.smith1738@example.com,Psychology,Domestic,Winter 2025
+S01739,Tariq Brown,tariq.brown1739@example.com,English,,Fall 2022
+S01740,Liam Ali,liam.ali1740@example.com,Statistics,Domestic,Fall 2023
+S01741,Mei Martin,mei.martin1741@example.com,Biology,Domestic,Fall 2024
+S01742,Alex Roy,alex.roy1742@example.com,Economics,,Fall 2025
+S01743,Noor Roy,noor.roy1743@example.com,English,Domestic,Fall 2021
+S01744,Liam Singh,liam.singh1744@example.com,Economics,Domestic,Fall 2025
+S01745,Eva Ali,eva.ali1745@example.com,Computer Science,Domestic,Fall 2021
+S01746,Grace Brown,grace.brown1746@example.com,Biology,Domestic,Fall 2023
+S01747,Eva Brown,eva.brown1747@example.com,Statistics,Domestic,Fall 2023
+S01748,Mei Ito,mei.ito1748@example.com,Biology,Domestic,Fall 2020
+S01749,Tariq Ali,tariq.ali1749@example.com,Mathematics,Domestic,Fall 2025
+S01750,Omar Smith,omar.smith1750@example.com,Mathematics,Domestic,Fall 2020
+S01751,Liam Roy,liam.roy1751@example.com,Biology,Domestic,Fall 2022
+S01752,Ivan Singh,ivan.singh1752@example.com,  Psychology ,Domestic,Fall 2021
+S01753,Zoe Wood,zoe.wood1753@example.com,Computer Science,Domestic,Winter 2024
+S01754,Mei Brown,mei.brown1754@example.com,Psychology,International,Fall 2021
+S01755,Grace Ito,grace.ito1755@example.com,  Statistics ,Domestic,Fall 2022
+S01756,Priya Garcia,priya.garcia1756@example.com,History,Domestic,Fall 2024
+S01757,Omar Ali,omar.ali1757@example.com,Mathematics,Domestic,Fall 2024
+S01758,Eva Brown,eva.brown1758@example.com,Biology,International,Fall 2023
+S01759,Zoe Garcia,zoe.garcia1759@example.com,Mathematics,Domestic,Fall 2022
+S01760,Liam Chen,liam.chen1760@example.com,Biology,Domestic,Fall 2023
+S01761,Alex Novak,alex.novak1761@example.com,History,International,Fall 2020
+S01762,Noor Garcia,noor.garcia1762@example.com,Statistics,Domestic,Fall 2025
+S01763,Tariq Singh,tariq.singh1763@example.com,  Psychology ,Domestic,Fall 2022
+S01764,Priya Chen,priya.chen1764@example.com,Psychology,International,Fall 2020
+S01765,Grace Martin,grace.martin1765@example.com,Economics,Domestic,Winter 2026
+S01766,Noor Smith,noor.smith1766@example.com,Statistics,Domestic,Fall 2022
+S01767,Grace Novak,grace.novak1767@example.com,Computer Science,,Fall 2021
+S01768,Ivan Ali,ivan.ali1768@example.com,Mathematics,Domestic,Fall 2022
+S01769,Alex Chen,alex.chen1769@example.com,Economics,Domestic,Fall 2025
+S01770,Omar Roy,omar.roy1770@example.com,Statistics,Domestic,Fall 2025
+S01771,Liam Ali,liam.ali1771@example.com,BIOLOGY,Domestic,Fall 2023
+S01772,Noor Chen,noor.chen1772@example.com,English,International,Fall 2022
+S01773,Zoe Smith,zoe.smith1773@example.com,  Biology ,Domestic,Fall 2020
+S01774,Omar Singh,omar.singh1774@example.com,Mathematics,Domestic,Fall 2025
+S01775,Grace Martin,grace.martin1775@example.com,Biology,,Fall 2024
+S01776,Ivan Novak,ivan.novak1776@example.com,Biology,Domestic,Fall 2023
+S01777,Sam Garcia,sam.garcia1777@example.com,Computer Science,,Fall 2020
+S01778,Grace Novak,grace.novak1778@example.com,Statistics,Domestic,Fall 2021
+S01779,Mei Ito,mei.ito1779@example.com,Psychology,International,Fall 2023
+S01780,Zoe Singh,zoe.singh1780@example.com,Psychology,Domestic,Fall 2023
+S01781,Noor Roy,noor.roy1781@example.com,English,Domestic,Fall 2025
+S01782,Noor Ito,noor.ito1782@example.com,Biology,Domestic,Winter 2024
+S01783,Alex Roy,alex.roy1783@example.com,  Statistics ,International,Fall 2023
+S01784,Tariq Singh,tariq.singh1784@example.com,English,Domestic,Fall 2021
+S01785,Omar Novak,omar.novak1785@example.com,Psychology,Domestic,Fall 2020
+S01786,Liam Smith,liam.smith1786@example.com,Computer Science,,Fall 2024
+S01787,Noor Novak,noor.novak1787@example.com,Psychology,Domestic,Fall 2023
+S01788,Alex Smith,alex.smith1788@example.com,Computer Science,Domestic,Fall 2021
+S01789,Liam Wood,liam.wood1789@example.com,Biology,Domestic,Fall 2024
+S01790,Mei Smith,mei.smith1790@example.com,Computer Science,Domestic,Fall 2021
+S01791,Eva Novak,eva.novak1791@example.com,ECONOMICS,Domestic,Fall 2021
+S01792,Zoe Novak,zoe.novak1792@example.com,ECONOMICS,Domestic,Fall 2020
+S01793,Priya Khan,priya.khan1793@example.com,English,Domestic,Fall 2025
+S01794,Zoe Garcia,zoe.garcia1794@example.com,Comp Sci,Domestic,Fall 2021
+S01795,Mei Chen,mei.chen1795@example.com,Computer Science,Domestic,Fall 2024
+S01796,Ivan Ali,ivan.ali1796@example.com,Psychology,Domestic,Fall 2021
+S01797,Tariq Ito,tariq.ito1797@example.com,English,Domestic,Fall 2024
+S01798,Zoe Singh,zoe.singh1798@example.com,Computer Science,Domestic,Fall 2024
+S01799,Noor Roy,noor.roy1799@example.com,Comp Sci,International,Winter 2024
+S01800,Sam Khan,sam.khan1800@example.com,MATHEMATICS,Domestic,Fall 2022
+S01801,Omar Ito,omar.ito1801@example.com,Statistics,Domestic,Winter 2026
+S01802,Ivan Chen,ivan.chen1802@example.com,English,Domestic,Fall 2021
+S01803,Liam Brown,liam.brown1803@example.com,Biology,Domestic,Fall 2020
+S01804,Tariq Garcia,tariq.garcia1804@example.com,Mathematics,International,Fall 2021
+S01805,Liam Brown,liam.brown1805@example.com,Mathematics,Domestic,Fall 2020
+S01806,Noor Roy,noor.roy1806@example.com,Statistics,Domestic,Fall 2022
+S01807,Ivan Martin,ivan.martin1807@example.com,Psychology,Domestic,Fall 2020
+S01808,Mei Martin,mei.martin1808@example.com,Mathematics,Domestic,Fall 2020
+S01809,Grace Chen,grace.chen1809@example.com,PSYCHOLOGY,Domestic,Winter 2026
+S01810,Ivan Wood,ivan.wood1810@example.com,Statistics,Domestic,Fall 2020
+S01811,Priya Brown,priya.brown1811@example.com,Psychology,Domestic,Fall 2025
+S01812,Ivan Novak,ivan.novak1812@example.com,Psychology,Domestic,Fall 2024
+S01813,Eva Garcia,eva.garcia1813@example.com,English,Domestic,Fall 2020
+S01814,Zoe Khan,zoe.khan1814@example.com,Biology,Domestic,Fall 2024
+S01815,Mei Roy,mei.roy1815@example.com,English,Domestic,Winter 2024
+S01816,Alex Chen,alex.chen1816@example.com,Economics,Domestic,Fall 2024
+S01817,Omar Ito,omar.ito1817@example.com,  COMPUTER SCIENCE ,Domestic,Fall 2022
+S01818,Eva Wood,eva.wood1818@example.com,Economics,International,Fall 2025
+S01819,Alex Ali,alex.ali1819@example.com,Statistics,International,Fall 2021
+S01820,Alex Roy,alex.roy1820@example.com,Psychology,International,Winter 2023
+S01821,Tariq Khan,tariq.khan1821@example.com,MATHEMATICS,International,Fall 2022
+S01822,Ivan Wood,ivan.wood1822@example.com,Mathematics,Domestic,Fall 2024
+S01823,Liam Chen,liam.chen1823@example.com,STATISTICS,Domestic,Winter 2024
+S01824,Sam Roy,sam.roy1824@example.com,English,Domestic,Fall 2020
+S01825,Priya Smith,priya.smith1825@example.com,History,Domestic,Winter 2026
+S01826,Omar Roy,omar.roy1826@example.com,Psychology,Domestic,Fall 2023
+S01827,Priya Wood,priya.wood1827@example.com,Biology,Domestic,Winter 2023
+S01828,Mei Singh,mei.singh1828@example.com,Economics,Domestic,Winter 2023
+S01829,Eva Smith,eva.smith1829@example.com,Mathematics,International,Fall 2025
+S01830,Eva Novak,eva.novak1830@example.com,Statistics,Domestic,Fall 2022
+S01831,Priya Novak,priya.novak1831@example.com,BIOLOGY,Domestic,Winter 2024
+S01832,Mei Martin,mei.martin1832@example.com,English,Domestic,Fall 2022
+S01833,Noor Novak,noor.novak1833@example.com,Mathematics,Domestic,Fall 2023
+S01834,Eva Smith,eva.smith1834@example.com,Economics,Domestic,Fall 2022
+S01835,Omar Khan,omar.khan1835@example.com,Mathematics,Domestic,Fall 2024
+S01836,Eva Garcia,eva.garcia1836@example.com,PSYCHOLOGY,International,Fall 2023
+S01837,Liam Garcia,liam.garcia1837@example.com,History,Domestic,Fall 2025
+S01838,Noor Khan,noor.khan1838@example.com,ECONOMICS,International,Fall 2024
+S01839,Priya Roy,priya.roy1839@example.com,English,Domestic,Fall 2020
+S01840,Zoe Brown,zoe.brown1840@example.com,Psychology,Domestic,Fall 2025
+S01841,Zoe Khan,zoe.khan1841@example.com,Psychology,Domestic,Fall 2023
+S01842,Omar Novak,omar.novak1842@example.com,Psychology,Domestic,Fall 2025
+S01843,Ivan Khan,ivan.khan1843@example.com,Economics,Domestic,Fall 2025
+S01844,Eva Ito,eva.ito1844@example.com,Mathematics,Domestic,Fall 2024
+S01845,Ivan Chen,ivan.chen1845@example.com,Economics,Domestic,Fall 2021
+S01846,Noor Garcia,noor.garcia1846@example.com,Economics,Domestic,Fall 2024
+S01847,Omar Garcia,omar.garcia1847@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S01848,Tariq Ali,tariq.ali1848@example.com,Psychology,Domestic,Winter 2023
+S01849,Noor Wood,noor.wood1849@example.com,Statistics,International,Fall 2022
+S01850,Liam Chen,liam.chen1850@example.com,Economics,Domestic,Fall 2020
+S01851,Zoe Singh,zoe.singh1851@example.com,Psychology,Domestic,Fall 2021
+S01852,Sam Smith,sam.smith1852@example.com,Biology,Domestic,Fall 2021
+S01853,Mei Wood,mei.wood1853@example.com,Biology,Domestic,Winter 2023
+S01854,Priya Roy,priya.roy1854@example.com,  Mathematics ,Domestic,Fall 2021
+S01855,Grace Roy,grace.roy1855@example.com,COMPUTER SCIENCE,Domestic,Fall 2023
+S01856,Omar Singh,omar.singh1856@example.com,Mathematics,International,Fall 2020
+S01857,Grace Smith,grace.smith1857@example.com,Biology,International,Fall 2025
+S01858,Noor Smith,noor.smith1858@example.com,Mathematics,Domestic,Fall 2021
+S01859,Eva Novak,eva.novak1859@example.com,Economics,Domestic,Fall 2022
+S01860,Alex Ito,alex.ito1860@example.com,Computer Science,Domestic,Fall 2020
+S01861,Tariq Khan,tariq.khan1861@example.com,Computer Science,Domestic,Winter 2026
+S01862,Mei Novak,mei.novak1862@example.com,HISTORY,Domestic,Fall 2023
+S01863,Liam Ito,liam.ito1863@example.com,Biology,International,Fall 2022
+S01864,Liam Ito,liam.ito1864@example.com,Psychology,Domestic,Winter 2026
+S01865,Liam Smith,liam.smith1865@example.com,History,Domestic,Winter 2024
+S01866,Priya Khan,priya.khan1866@example.com,Statistics,Domestic,Fall 2025
+S01867,Zoe Roy,zoe.roy1867@example.com,Mathematics,Domestic,Fall 2025
+S01868,Eva Ali,eva.ali1868@example.com,Economics,Domestic,Fall 2024
+S01869,Liam Khan,liam.khan1869@example.com,History,Domestic,Fall 2021
+S01870,Zoe Brown,zoe.brown1870@example.com,History,Domestic,Fall 2025
+S01871,Zoe Martin,zoe.martin1871@example.com,Biology,International,Fall 2021
+S01872,Eva Ito,eva.ito1872@example.com,History,International,Fall 2022
+S01873,Mei Martin,mei.martin1873@example.com,Psychology,Domestic,Fall 2025
+S01874,Grace Wood,grace.wood1874@example.com,Biology,Domestic,Fall 2021
+S01875,Mei Ito,mei.ito1875@example.com,Psychology,International,Fall 2020
+S01876,Eva Smith,eva.smith1876@example.com,Biology,Domestic,Winter 2026
+S01877,Priya Ito,priya.ito1877@example.com,Mathematics,Domestic,Fall 2023
+S01878,Alex Chen,alex.chen1878@example.com,History,International,Fall 2020
+S01879,Mei Roy,mei.roy1879@example.com,Statistics,Domestic,Fall 2022
+S01880,Ivan Smith,ivan.smith1880@example.com,HISTORY,Domestic,Fall 2024
+S01881,Eva Smith,eva.smith1881@example.com,Economics,International,Fall 2025
+S01882,Grace Martin,grace.martin1882@example.com,Mathematics,,Fall 2022
+S01883,Zoe Wood,zoe.wood1883@example.com,English,Domestic,Fall 2022
+S01884,Noor Roy,noor.roy1884@example.com,Psychology,,Fall 2024
+S01885,Sam Brown,sam.brown1885@example.com,Computer Science,Domestic,Fall 2020
+S01886,Sam Martin,sam.martin1886@example.com,Psychology,Domestic,Fall 2025
+S01887,Grace Wood,grace.wood1887@example.com,History,Domestic,Fall 2025
+S01888,Noor Garcia,noor.garcia1888@example.com,Biology,Domestic,Fall 2020
+S01889,Priya Ali,priya.ali1889@example.com,Economics,Domestic,Fall 2022
+S01890,Alex Ali,alex.ali1890@example.com,Computer Science,International,Fall 2023
+S01891,Mei Roy,mei.roy1891@example.com,Psychology,Domestic,Fall 2022
+S01892,Priya Wood,priya.wood1892@example.com,Economics,Domestic,Fall 2023
+S01893,Grace Brown,grace.brown1893@example.com,Psychology,Domestic,Winter 2025
+S01894,Zoe Martin,zoe.martin1894@example.com,Comp Sci,Domestic,Winter 2026
+S01895,Zoe Garcia,zoe.garcia1895@example.com,Biology,Domestic,Fall 2025
+S01896,Zoe Roy,zoe.roy1896@example.com,Computer Science,International,Fall 2025
+S01897,Zoe Khan,zoe.khan1897@example.com,Mathematics,International,Fall 2025
+S01898,Zoe Garcia,zoe.garcia1898@example.com,English,Domestic,Fall 2024
+S01899,Priya Khan,priya.khan1899@example.com,English,Domestic,Fall 2025
+S01900,Liam Garcia,liam.garcia1900@example.com,Economics,Domestic,Fall 2022
+S01901,Zoe Roy,zoe.roy1901@example.com,Mathematics,Domestic,Fall 2023
+S01902,Liam Martin,liam.martin1902@example.com,Computer Science,International,Fall 2023
+S01903,Mei Novak,mei.novak1903@example.com,History,Domestic,Fall 2020
+S01904,Eva Singh,eva.singh1904@example.com,Biology,,Fall 2023
+S01905,Omar Wood,omar.wood1905@example.com,Psychology,Domestic,Fall 2021
+S01906,Sam Ito,sam.ito1906@example.com,English,International,Fall 2022
+S01907,Noor Ito,noor.ito1907@example.com,Statistics,International,Fall 2025
+S01908,Eva Chen,eva.chen1908@example.com,Computer Science,International,Fall 2025
+S01909,Liam Martin,liam.martin1909@example.com,Biology,Domestic,Fall 2020
+S01910,Omar Khan,omar.khan1910@example.com,Psychology,,Fall 2021
+S01911,Grace Chen,grace.chen1911@example.com,Mathematics,Domestic,Fall 2022
+S01912,Ivan Ito,ivan.ito1912@example.com,Psychology,Domestic,Fall 2022
+S01913,Noor Singh,noor.singh1913@example.com,Psychology,Domestic,Fall 2023
+S01914,Sam Smith,sam.smith1914@example.com,Comp Sci,Domestic,Fall 2023
+S01915,Omar Khan,omar.khan1915@example.com,English,Domestic,Fall 2024
+S01916,Zoe Wood,zoe.wood1916@example.com,Biology,Domestic,Winter 2026
+S01917,Ivan Wood,ivan.wood1917@example.com,Statistics,Domestic,Fall 2023
+S01918,Sam Wood,sam.wood1918@example.com,Computer Science,International,Fall 2023
+S01919,Zoe Khan,zoe.khan1919@example.com,Mathematics,Domestic,Winter 2025
+S01920,Tariq Novak,tariq.novak1920@example.com,Psychology,Domestic,Fall 2025
+S01921,Ivan Smith,ivan.smith1921@example.com,Biology,Domestic,Fall 2025
+S01922,Sam Chen,sam.chen1922@example.com,ECONOMICS,International,Fall 2021
+S01923,Eva Brown,eva.brown1923@example.com,Computer Science,Domestic,Fall 2024
+S01924,Priya Smith,priya.smith1924@example.com,MATHEMATICS,Domestic,Fall 2020
+S01925,Sam Ali,sam.ali1925@example.com,Computer Science,Domestic,Fall 2025
+S01926,Ivan Khan,ivan.khan1926@example.com,Mathematics,Domestic,Fall 2025
+S01927,Mei Ito,mei.ito1927@example.com,History,Domestic,Fall 2020
+S01928,Liam Ali,liam.ali1928@example.com,Biology,International,Fall 2021
+S01929,Tariq Roy,tariq.roy1929@example.com,Economics,Domestic,Winter 2026
+S01930,Alex Roy,alex.roy1930@example.com,Computer Science,Domestic,Fall 2024
+S01931,Priya Martin,priya.martin1931@example.com,Mathematics,Domestic,Fall 2025
+S01932,Zoe Martin,zoe.martin1932@example.com,Mathematics,Domestic,Fall 2023
+S01933,Ivan Chen,ivan.chen1933@example.com,Mathematics,Domestic,Fall 2023
+S01934,Noor Wood,noor.wood1934@example.com,MATHEMATICS,Domestic,Fall 2020
+S01935,Mei Ito,mei.ito1935@example.com,Economics,,Fall 2021
+S01936,Ivan Ito,ivan.ito1936@example.com,  Statistics ,International,Fall 2021
+S01937,Priya Brown,priya.brown1937@example.com,Biology,International,Winter 2024
+S01938,Grace Roy,grace.roy1938@example.com,  Computer Science ,Domestic,Winter 2023
+S01939,Tariq Garcia,tariq.garcia1939@example.com,Computer Science,,Fall 2020
+S01940,Liam Singh,liam.singh1940@example.com,Statistics,Domestic,Fall 2024
+S01941,Sam Garcia,sam.garcia1941@example.com,Mathematics,International,Winter 2025
+S01942,Sam Chen,sam.chen1942@example.com,History,Domestic,Fall 2021
+S01943,Eva Smith,eva.smith1943@example.com,ECONOMICS,Domestic,Fall 2025
+S01944,Tariq Singh,tariq.singh1944@example.com,  English ,Domestic,Fall 2024
+S01945,Noor Chen,noor.chen1945@example.com,MATHEMATICS,Domestic,Fall 2025
+S01946,Tariq Ali,tariq.ali1946@example.com,History,Domestic,Fall 2024
+S01947,Priya Singh,priya.singh1947@example.com,Biology,Domestic,Fall 2025
+S01948,Priya Chen,priya.chen1948@example.com,Computer Science,Domestic,Fall 2023
+S01949,Zoe Ito,zoe.ito1949@example.com,Computer Science,International,Fall 2024
+S01950,Grace Garcia,grace.garcia1950@example.com,Mathematics,Domestic,Fall 2024
+S01951,Eva Ali,eva.ali1951@example.com,History,Domestic,Fall 2021
+S01952,Zoe Roy,zoe.roy1952@example.com,Biology,Domestic,Fall 2025
+S01953,Noor Brown,noor.brown1953@example.com,History,International,Fall 2025
+S01954,Omar Smith,omar.smith1954@example.com,Comp Sci,Domestic,Fall 2024
+S01955,Tariq Novak,tariq.novak1955@example.com,Psychology,International,Fall 2020
+S01956,Ivan Ali,ivan.ali1956@example.com,History,International,Fall 2020
+S01957,Ivan Ito,ivan.ito1957@example.com,Biology,International,Fall 2021
+S01958,Grace Roy,grace.roy1958@example.com,Statistics,International,Fall 2024
+S01959,Zoe Ali,zoe.ali1959@example.com,Psychology,Domestic,Fall 2024
+S01960,Tariq Ito,tariq.ito1960@example.com,Psychology,Domestic,Fall 2021
+S01961,Ivan Ali,ivan.ali1961@example.com,History,International,Winter 2024
+S01962,Priya Ali,priya.ali1962@example.com,Statistics,Domestic,Fall 2021
+S01963,Priya Brown,priya.brown1963@example.com,Biology,International,Fall 2020
+S01964,Tariq Smith,tariq.smith1964@example.com,Economics,Domestic,Fall 2022
+S01965,Alex Wood,alex.wood1965@example.com,Mathematics,Domestic,Fall 2023
+S01966,Ivan Ali,ivan.ali1966@example.com,English,International,Fall 2022
+S01967,Grace Novak,grace.novak1967@example.com,  BIOLOGY ,Domestic,Fall 2020
+S01968,Mei Brown,mei.brown1968@example.com,Biology,Domestic,Fall 2020
+S01969,Noor Brown,noor.brown1969@example.com,Psychology,Domestic,Fall 2022
+S01970,Tariq Ali,tariq.ali1970@example.com,Mathematics,International,Winter 2023
+S01971,Alex Chen,alex.chen1971@example.com,English,Domestic,Fall 2022
+S01972,Liam Singh,liam.singh1972@example.com,Biology,,Fall 2021
+S01973,Mei Smith,mei.smith1973@example.com,Biology,International,Fall 2025
+S01974,Priya Brown,priya.brown1974@example.com,Biology,Domestic,Fall 2024
+S01975,Zoe Roy,zoe.roy1975@example.com,English,Domestic,Fall 2020
+S01976,Noor Wood,noor.wood1976@example.com,Computer Science,Domestic,Fall 2022
+S01977,Eva Ito,eva.ito1977@example.com,Economics,International,Fall 2020
+S01978,Eva Ito,eva.ito1978@example.com,  Biology ,Domestic,Fall 2020
+S01979,Noor Ali,noor.ali1979@example.com,  Psychology ,Domestic,Fall 2022
+S01980,Priya Smith,priya.smith1980@example.com,Psychology,International,Fall 2024
+S01981,Liam Ali,liam.ali1981@example.com,Computer Science,Domestic,Winter 2025
+S01982,Liam Garcia,liam.garcia1982@example.com,Computer Science,,Fall 2024
+S01983,Mei Singh,mei.singh1983@example.com,Biology,Domestic,Fall 2024
+S01984,Priya Wood,priya.wood1984@example.com,Mathematics,Domestic,Fall 2024
+S01985,Mei Wood,mei.wood1985@example.com,Psychology,Domestic,Fall 2021
+S01986,Zoe Smith,zoe.smith1986@example.com,Mathematics,Domestic,Fall 2025
+S01987,Grace Ito,grace.ito1987@example.com,Mathematics,Domestic,Fall 2023
+S01988,Alex Singh,alex.singh1988@example.com,Computer Science,International,Fall 2021
+S01989,Grace Roy,grace.roy1989@example.com,Biology,Domestic,Fall 2025
+S01990,Mei Wood,mei.wood1990@example.com,Statistics,Domestic,Fall 2020
+S01991,Eva Khan,eva.khan1991@example.com,  Statistics ,Domestic,Fall 2021
+S01992,Mei Brown,mei.brown1992@example.com,Statistics,,Fall 2024
+S01993,Liam Khan,liam.khan1993@example.com,Biology,Domestic,Fall 2022
+S01994,Liam Roy,liam.roy1994@example.com,Economics,Domestic,Fall 2020
+S01995,Noor Chen,noor.chen1995@example.com,Economics,Domestic,Fall 2022
+S01996,Sam Smith,sam.smith1996@example.com,Statistics,Domestic,Fall 2023
+S01997,Priya Brown,priya.brown1997@example.com,Psychology,Domestic,Fall 2024
+S01998,Grace Ali,grace.ali1998@example.com,Psychology,Domestic,Fall 2025
+S01999,Grace Garcia,grace.garcia1999@example.com,Mathematics,Domestic,Fall 2021
+S02000,Grace Smith,grace.smith2000@example.com,Economics,Domestic,Fall 2020
+S02001,Omar Roy,omar.roy2001@example.com,English,Domestic,Fall 2025
+S02002,Tariq Martin,tariq.martin2002@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S02003,Omar Ali,omar.ali2003@example.com,History,Domestic,Fall 2024
+S02004,Tariq Wood,tariq.wood2004@example.com,Mathematics,Domestic,Fall 2020
+S02005,Tariq Brown,tariq.brown2005@example.com,English,International,Fall 2025
+S02006,Noor Smith,noor.smith2006@example.com,Psychology,Domestic,Fall 2023
+S02007,Alex Chen,alex.chen2007@example.com,History,Domestic,Fall 2023
+S02008,Alex Martin,alex.martin2008@example.com,Computer Science,Domestic,Fall 2024
+S02009,Noor Novak,noor.novak2009@example.com,Mathematics,Domestic,Fall 2025
+S02010,Priya Novak,priya.novak2010@example.com,HISTORY,Domestic,Fall 2025
+S02011,Noor Martin,noor.martin2011@example.com,Psychology,Domestic,Fall 2022
+S02012,Omar Martin,omar.martin2012@example.com,Comp Sci,Domestic,Fall 2021
+S02013,Eva Ali,eva.ali2013@example.com,Psychology,Domestic,Fall 2025
+S02014,Omar Singh,omar.singh2014@example.com,STATISTICS,Domestic,Fall 2023
+S02015,Alex Ali,alex.ali2015@example.com,  Mathematics ,Domestic,Fall 2023
+S02016,Mei Chen,mei.chen2016@example.com,Computer Science,,Fall 2020
+S02017,Omar Roy,omar.roy2017@example.com,Economics,Domestic,Winter 2025
+S02018,Grace Brown,grace.brown2018@example.com,Statistics,Domestic,Fall 2020
+S02019,Mei Wood,mei.wood2019@example.com,English,Domestic,Fall 2025
+S02020,Alex Ito,alex.ito2020@example.com,Mathematics,International,Fall 2025
+S02021,Mei Chen,mei.chen2021@example.com,MATHEMATICS,Domestic,Fall 2025
+S02022,Grace Smith,grace.smith2022@example.com,Economics,Domestic,Fall 2020
+S02023,Mei Ito,mei.ito2023@example.com,HISTORY,Domestic,Fall 2024
+S02024,Omar Brown,omar.brown2024@example.com,Psychology,Domestic,Fall 2023
+S02025,Noor Chen,noor.chen2025@example.com,Psychology,Domestic,Fall 2023
+S02026,Priya Novak,priya.novak2026@example.com,Biology,,Fall 2024
+S02027,Priya Roy,priya.roy2027@example.com,Mathematics,Domestic,Fall 2021
+S02028,Mei Khan,mei.khan2028@example.com,Mathematics,Domestic,Fall 2025
+S02029,Ivan Martin,ivan.martin2029@example.com,Psychology,Domestic,Fall 2025
+S02030,Eva Ito,eva.ito2030@example.com,Biology,International,Fall 2021
+S02031,Zoe Khan,zoe.khan2031@example.com,Biology,Domestic,Fall 2020
+S02032,Alex Ito,alex.ito2032@example.com,Computer Science,International,Fall 2022
+S02033,Mei Chen,mei.chen2033@example.com,Psychology,International,Fall 2021
+S02034,Alex Smith,alex.smith2034@example.com,  Psychology ,Domestic,Winter 2024
+S02035,Sam Roy,sam.roy2035@example.com,English,Domestic,Fall 2025
+S02036,Priya Singh,priya.singh2036@example.com,English,Domestic,Fall 2024
+S02037,Zoe Singh,zoe.singh2037@example.com,Computer Science,Domestic,Fall 2021
+S02038,Sam Ali,sam.ali2038@example.com,  Psychology ,Domestic,Fall 2020
+S02039,Priya Khan,priya.khan2039@example.com,English,International,Fall 2023
+S02040,Priya Brown,priya.brown2040@example.com,  Biology ,Domestic,Fall 2020
+S02041,Noor Ito,noor.ito2041@example.com,English,International,Fall 2021
+S02042,Priya Smith,priya.smith2042@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S02043,Sam Martin,sam.martin2043@example.com,Mathematics,Domestic,Fall 2025
+S02044,Sam Khan,sam.khan2044@example.com,English,Domestic,Fall 2022
+S02045,Grace Chen,grace.chen2045@example.com,Biology,Domestic,Fall 2021
+S02046,Mei Martin,mei.martin2046@example.com,Economics,International,Fall 2021
+S02047,Eva Ito,eva.ito2047@example.com,Computer Science,Domestic,Fall 2022
+S02048,Sam Khan,sam.khan2048@example.com,  English ,International,Fall 2021
+S02049,Priya Brown,priya.brown2049@example.com,Psychology,Domestic,Winter 2026
+S02050,Eva Smith,eva.smith2050@example.com,PSYCHOLOGY,Domestic,Fall 2023
+S02051,Priya Smith,priya.smith2051@example.com,  Psychology ,Domestic,Winter 2023
+S02052,Liam Brown,liam.brown2052@example.com,Psychology,Domestic,Fall 2020
+S02053,Grace Ito,grace.ito2053@example.com,History,Domestic,Fall 2023
+S02054,Omar Garcia,omar.garcia2054@example.com,Economics,Domestic,Winter 2025
+S02055,Tariq Ali,tariq.ali2055@example.com,Biology,International,Fall 2023
+S02056,Noor Ali,noor.ali2056@example.com,Economics,Domestic,Fall 2022
+S02057,Zoe Smith,zoe.smith2057@example.com,Psychology,Domestic,Fall 2024
+S02058,Alex Brown,alex.brown2058@example.com,History,Domestic,Fall 2020
+S02059,Alex Brown,alex.brown2059@example.com,English,Domestic,Fall 2025
+S02060,Priya Singh,priya.singh2060@example.com,Psychology,Domestic,Fall 2025
+S02061,Noor Roy,noor.roy2061@example.com,Biology,Domestic,Fall 2025
+S02062,Sam Wood,sam.wood2062@example.com,Psychology,Domestic,Fall 2021
+S02063,Noor Brown,noor.brown2063@example.com,Computer Science,Domestic,Fall 2022
+S02064,Eva Martin,eva.martin2064@example.com,Economics,International,Fall 2020
+S02065,Sam Roy,sam.roy2065@example.com,Statistics,Domestic,Fall 2020
+S02066,Priya Chen,priya.chen2066@example.com,  Psychology ,Domestic,Fall 2023
+S02067,Mei Novak,mei.novak2067@example.com,Biology,,Fall 2021
+S02068,Zoe Khan,zoe.khan2068@example.com,  Psychology ,Domestic,Fall 2022
+S02069,Alex Martin,alex.martin2069@example.com,English,,Fall 2021
+S02070,Noor Ito,noor.ito2070@example.com,COMPUTER SCIENCE,International,Fall 2023
+S02071,Mei Martin,mei.martin2071@example.com,Psychology,Domestic,Fall 2023
+S02072,Priya Singh,priya.singh2072@example.com,Biology,International,Fall 2024
+S02073,Priya Wood,priya.wood2073@example.com,History,Domestic,Fall 2023
+S02074,Priya Wood,priya.wood2074@example.com,Mathematics,International,Fall 2024
+S02075,Zoe Novak,zoe.novak2075@example.com,  COMPUTER SCIENCE ,Domestic,Winter 2024
+S02076,Noor Chen,noor.chen2076@example.com,Statistics,Domestic,Fall 2024
+S02077,Mei Smith,mei.smith2077@example.com,Biology,Domestic,Fall 2022
+S02078,Liam Khan,liam.khan2078@example.com,PSYCHOLOGY,Domestic,Fall 2022
+S02079,Omar Martin,omar.martin2079@example.com,Computer Science,Domestic,Fall 2021
+S02080,Omar Ito,omar.ito2080@example.com,MATHEMATICS,International,Fall 2025
+S02081,Grace Martin,grace.martin2081@example.com,Computer Science,Domestic,Fall 2021
+S02082,Alex Brown,alex.brown2082@example.com,Biology,Domestic,Winter 2026
+S02083,Mei Garcia,mei.garcia2083@example.com,History,Domestic,Fall 2022
+S02084,Liam Chen,liam.chen2084@example.com,Statistics,Domestic,Fall 2022
+S02085,Zoe Ali,zoe.ali2085@example.com,Statistics,Domestic,Fall 2020
+S02086,Grace Garcia,grace.garcia2086@example.com,Computer Science,Domestic,Fall 2025
+S02087,Priya Chen,priya.chen2087@example.com,Computer Science,Domestic,Fall 2025
+S02088,Zoe Roy,zoe.roy2088@example.com,Economics,International,Fall 2020
+S02089,Zoe Chen,zoe.chen2089@example.com,Economics,International,Fall 2025
+S02090,Grace Ito,grace.ito2090@example.com,History,Domestic,Fall 2023
+S02091,Priya Brown,priya.brown2091@example.com,Biology,Domestic,Fall 2024
+S02092,Alex Wood,alex.wood2092@example.com,HISTORY,Domestic,Fall 2024
+S02093,Grace Martin,grace.martin2093@example.com,Mathematics,Domestic,Fall 2022
+S02094,Eva Smith,eva.smith2094@example.com,ECONOMICS,International,Fall 2021
+S02095,Tariq Smith,tariq.smith2095@example.com,English,Domestic,Fall 2021
+S02096,Mei Chen,mei.chen2096@example.com,Mathematics,Domestic,Fall 2023
+S02097,Sam Chen,sam.chen2097@example.com,Statistics,Domestic,Fall 2023
+S02098,Mei Novak,mei.novak2098@example.com,HISTORY,Domestic,Fall 2023
+S02099,Grace Novak,grace.novak2099@example.com,Computer Science,Domestic,Fall 2021
+S02100,Grace Ito,grace.ito2100@example.com,STATISTICS,Domestic,Fall 2025
+S02101,Liam Brown,liam.brown2101@example.com,English,Domestic,Fall 2022
+S02102,Ivan Khan,ivan.khan2102@example.com,Biology,Domestic,Fall 2022
+S02103,Omar Wood,omar.wood2103@example.com,PSYCHOLOGY,International,Fall 2024
+S02104,Mei Garcia,mei.garcia2104@example.com,English,Domestic,Fall 2020
+S02105,Noor Novak,noor.novak2105@example.com,Computer Science,Domestic,Fall 2022
+S02106,Tariq Novak,tariq.novak2106@example.com,Biology,Domestic,Fall 2022
+S02107,Noor Garcia,noor.garcia2107@example.com,Computer Science,Domestic,Fall 2021
+S02108,Grace Novak,grace.novak2108@example.com,Statistics,,Fall 2022
+S02109,Eva Khan,eva.khan2109@example.com,  Computer Science ,Domestic,Fall 2024
+S02110,Omar Brown,omar.brown2110@example.com,Comp Sci,Domestic,Fall 2025
+S02111,Alex Brown,alex.brown2111@example.com,Psychology,International,Winter 2026
+S02112,Omar Khan,omar.khan2112@example.com,Mathematics,International,Winter 2026
+S02113,Ivan Chen,ivan.chen2113@example.com,Mathematics,Domestic,Fall 2024
+S02114,Mei Wood,mei.wood2114@example.com,Statistics,Domestic,Fall 2020
+S02115,Mei Chen,mei.chen2115@example.com,Mathematics,International,Winter 2023
+S02116,Liam Singh,liam.singh2116@example.com,English,Domestic,Fall 2020
+S02117,Eva Ali,eva.ali2117@example.com,Biology,Domestic,Fall 2022
+S02118,Liam Wood,liam.wood2118@example.com,Psychology,Domestic,Fall 2021
+S02119,Grace Roy,grace.roy2119@example.com,  Biology ,Domestic,Fall 2025
+S02120,Liam Ito,liam.ito2120@example.com,Economics,International,Fall 2024
+S02121,Zoe Wood,zoe.wood2121@example.com,Psychology,Domestic,Fall 2025
+S02122,Priya Novak,priya.novak2122@example.com,Biology,,Fall 2021
+S02123,Noor Singh,noor.singh2123@example.com,History,Domestic,Fall 2020
+S02124,Priya Ito,priya.ito2124@example.com,Biology,Domestic,Fall 2020
+S02125,Omar Wood,omar.wood2125@example.com,COMPUTER SCIENCE,International,Fall 2025
+S02126,Priya Martin,priya.martin2126@example.com,Biology,Domestic,Winter 2023
+S02127,Ivan Martin,ivan.martin2127@example.com,History,International,Fall 2022
+S02128,Mei Singh,mei.singh2128@example.com,Statistics,Domestic,Fall 2022
+S02129,Ivan Novak,ivan.novak2129@example.com,PSYCHOLOGY,Domestic,Fall 2025
+S02130,Noor Ali,noor.ali2130@example.com,PSYCHOLOGY,International,Fall 2022
+S02131,Eva Garcia,eva.garcia2131@example.com,English,Domestic,Fall 2022
+S02132,Noor Garcia,noor.garcia2132@example.com,Computer Science,Domestic,Fall 2023
+S02133,Ivan Singh,ivan.singh2133@example.com,Economics,Domestic,Fall 2024
+S02134,Sam Smith,sam.smith2134@example.com,English,International,Fall 2025
+S02135,Grace Garcia,grace.garcia2135@example.com,  Economics ,Domestic,Fall 2020
+S02136,Tariq Smith,tariq.smith2136@example.com,Economics,Domestic,Fall 2024
+S02137,Ivan Singh,ivan.singh2137@example.com,Psychology,International,Fall 2023
+S02138,Tariq Garcia,tariq.garcia2138@example.com,Psychology,Domestic,Fall 2021
+S02139,Liam Novak,liam.novak2139@example.com,History,Domestic,Fall 2025
+S02140,Zoe Garcia,zoe.garcia2140@example.com,Psychology,Domestic,Fall 2025
+S02141,Mei Singh,mei.singh2141@example.com,Mathematics,International,Fall 2022
+S02142,Noor Ito,noor.ito2142@example.com,English,Domestic,Fall 2021
+S02143,Alex Khan,alex.khan2143@example.com,Statistics,Domestic,Fall 2025
+S02144,Zoe Martin,zoe.martin2144@example.com,Psychology,Domestic,Fall 2022
+S02145,Noor Roy,noor.roy2145@example.com,Economics,Domestic,Fall 2021
+S02146,Noor Khan,noor.khan2146@example.com,Economics,International,Fall 2022
+S02147,Ivan Garcia,ivan.garcia2147@example.com,Computer Science,International,Fall 2023
+S02148,Tariq Chen,tariq.chen2148@example.com,English,Domestic,Fall 2021
+S02149,Tariq Smith,tariq.smith2149@example.com,Psychology,Domestic,Fall 2020
+S02150,Ivan Singh,ivan.singh2150@example.com,English,International,Winter 2025
+S02151,Sam Smith,sam.smith2151@example.com,Statistics,Domestic,Fall 2021
+S02152,Priya Khan,priya.khan2152@example.com,Psychology,Domestic,Fall 2020
+S02153,Grace Garcia,grace.garcia2153@example.com,HISTORY,Domestic,Fall 2023
+S02154,Ivan Ito,ivan.ito2154@example.com,HISTORY,Domestic,Fall 2024
+S02155,Omar Singh,omar.singh2155@example.com,Economics,Domestic,Fall 2021
+S02156,Noor Singh,noor.singh2156@example.com,Psychology,Domestic,Fall 2025
+S02157,Ivan Khan,ivan.khan2157@example.com,History,Domestic,Fall 2022
+S02158,Eva Martin,eva.martin2158@example.com,Computer Science,,Fall 2023
+S02159,Priya Smith,priya.smith2159@example.com,MATHEMATICS,Domestic,Fall 2021
+S02160,Omar Garcia,omar.garcia2160@example.com,English,Domestic,Fall 2025
+S02161,Eva Ito,eva.ito2161@example.com,Statistics,Domestic,Winter 2025
+S02162,Liam Ito,liam.ito2162@example.com,Statistics,International,Fall 2024
+S02163,Alex Chen,alex.chen2163@example.com,MATHEMATICS,Domestic,Fall 2025
+S02164,Sam Brown,sam.brown2164@example.com,English,International,Fall 2024
+S02165,Tariq Khan,tariq.khan2165@example.com,  Economics ,Domestic,Fall 2023
+S02166,Omar Martin,omar.martin2166@example.com,English,Domestic,Fall 2024
+S02167,Priya Roy,priya.roy2167@example.com,Biology,International,Fall 2020
+S02168,Liam Chen,liam.chen2168@example.com,Mathematics,Domestic,Fall 2020
+S02169,Mei Singh,mei.singh2169@example.com,History,Domestic,Fall 2024
+S02170,Tariq Ito,tariq.ito2170@example.com,Statistics,Domestic,Fall 2025
+S02171,Tariq Garcia,tariq.garcia2171@example.com,Biology,International,Fall 2024
+S02172,Zoe Singh,zoe.singh2172@example.com,Mathematics,International,Fall 2021
+S02173,Grace Singh,grace.singh2173@example.com,Psychology,Domestic,Fall 2020
+S02174,Noor Novak,noor.novak2174@example.com,Psychology,Domestic,Fall 2021
+S02175,Grace Smith,grace.smith2175@example.com,Psychology,Domestic,Fall 2024
+S02176,Liam Ito,liam.ito2176@example.com,ECONOMICS,International,Winter 2023
+S02177,Tariq Singh,tariq.singh2177@example.com,English,Domestic,Fall 2023
+S02178,Ivan Ali,ivan.ali2178@example.com,Psychology,Domestic,Fall 2022
+S02179,Liam Garcia,liam.garcia2179@example.com,Mathematics,International,Fall 2020
+S02180,Ivan Brown,ivan.brown2180@example.com,Computer Science,Domestic,Fall 2022
+S02181,Liam Wood,liam.wood2181@example.com,Computer Science,Domestic,Fall 2024
+S02182,Liam Roy,liam.roy2182@example.com,Biology,Domestic,Fall 2022
+S02183,Tariq Roy,tariq.roy2183@example.com,Economics,Domestic,Fall 2022
+S02184,Ivan Smith,ivan.smith2184@example.com,ECONOMICS,Domestic,Fall 2022
+S02185,Noor Brown,noor.brown2185@example.com,Economics,International,Fall 2024
+S02186,Eva Novak,eva.novak2186@example.com,Computer Science,Domestic,Fall 2021
+S02187,Eva Chen,eva.chen2187@example.com,Computer Science,,Fall 2022
+S02188,Alex Singh,alex.singh2188@example.com,MATHEMATICS,Domestic,Fall 2023
+S02189,Alex Novak,alex.novak2189@example.com,Economics,Domestic,Winter 2025
+S02190,Tariq Ali,tariq.ali2190@example.com,Statistics,,Fall 2025
+S02191,Sam Garcia,sam.garcia2191@example.com,Computer Science,Domestic,Fall 2024
+S02192,Noor Smith,noor.smith2192@example.com,Psychology,Domestic,Fall 2022
+S02193,Noor Singh,noor.singh2193@example.com,Economics,Domestic,Fall 2022
+S02194,Sam Brown,sam.brown2194@example.com,English,International,Fall 2023
+S02195,Alex Chen,alex.chen2195@example.com,Mathematics,Domestic,Fall 2020
+S02196,Noor Roy,noor.roy2196@example.com,Psychology,Domestic,Fall 2022
+S02197,Liam Ali,liam.ali2197@example.com,English,International,Fall 2021
+S02198,Mei Khan,mei.khan2198@example.com,English,Domestic,Fall 2025
+S02199,Liam Wood,liam.wood2199@example.com,COMPUTER SCIENCE,Domestic,Fall 2025
+S02200,Priya Chen,priya.chen2200@example.com,Mathematics,Domestic,Fall 2025
+S02201,Priya Martin,priya.martin2201@example.com,Statistics,International,Fall 2020
+S02202,Eva Ito,eva.ito2202@example.com,Statistics,Domestic,Fall 2025
+S02203,Ivan Novak,ivan.novak2203@example.com,Economics,,Fall 2023
+S02204,Omar Smith,omar.smith2204@example.com,  Psychology ,Domestic,Fall 2022
+S02205,Tariq Roy,tariq.roy2205@example.com,Comp Sci,Domestic,Fall 2022
+S02206,Sam Smith,sam.smith2206@example.com,Mathematics,International,Fall 2024
+S02207,Omar Novak,omar.novak2207@example.com,Computer Science,International,Fall 2020
+S02208,Omar Martin,omar.martin2208@example.com,COMPUTER SCIENCE,Domestic,Fall 2021
+S02209,Mei Wood,mei.wood2209@example.com,Statistics,Domestic,Fall 2023
+S02210,Priya Roy,priya.roy2210@example.com,Biology,International,Fall 2021
+S02211,Grace Ali,grace.ali2211@example.com,Biology,Domestic,Fall 2022
+S02212,Noor Chen,noor.chen2212@example.com,Computer Science,Domestic,Fall 2022
+S02213,Sam Chen,sam.chen2213@example.com,Economics,Domestic,Fall 2025
+S02214,Alex Novak,alex.novak2214@example.com,Comp Sci,Domestic,Fall 2020
+S02215,Eva Brown,eva.brown2215@example.com,Economics,Domestic,Fall 2020
+S02216,Noor Roy,noor.roy2216@example.com,Computer Science,Domestic,Fall 2025
+S02217,Alex Novak,alex.novak2217@example.com,Biology,Domestic,Fall 2023
+S02218,Zoe Garcia,zoe.garcia2218@example.com,Economics,Domestic,Fall 2020
+S02219,Mei Ali,mei.ali2219@example.com,Mathematics,Domestic,Fall 2021
+S02220,Alex Ito,alex.ito2220@example.com,Computer Science,Domestic,Fall 2023
+S02221,Alex Martin,alex.martin2221@example.com,Computer Science,Domestic,Fall 2020
+S02222,Omar Martin,omar.martin2222@example.com,Computer Science,Domestic,Fall 2020
+S02223,Omar Wood,omar.wood2223@example.com,Statistics,International,Fall 2022
+S02224,Priya Roy,priya.roy2224@example.com,  Biology ,Domestic,Fall 2024
+S02225,Zoe Khan,zoe.khan2225@example.com,Economics,Domestic,Fall 2022
+S02226,Eva Wood,eva.wood2226@example.com,Psychology,Domestic,Fall 2023
+S02227,Liam Ito,liam.ito2227@example.com,Mathematics,Domestic,Fall 2025
+S02228,Priya Khan,priya.khan2228@example.com,English,Domestic,Fall 2021
+S02229,Mei Smith,mei.smith2229@example.com,Computer Science,Domestic,Winter 2023
+S02230,Liam Novak,liam.novak2230@example.com,  Computer Science ,Domestic,Fall 2024
+S02231,Sam Khan,sam.khan2231@example.com,Mathematics,International,Fall 2023
+S02232,Omar Ali,omar.ali2232@example.com,History,Domestic,Fall 2023
+S02233,Sam Singh,sam.singh2233@example.com,Psychology,International,Fall 2024
+S02234,Liam Ali,liam.ali2234@example.com,Biology,Domestic,Fall 2022
+S02235,Alex Brown,alex.brown2235@example.com,Statistics,Domestic,Fall 2023
+S02236,Ivan Martin,ivan.martin2236@example.com,Biology,,Fall 2022
+S02237,Ivan Khan,ivan.khan2237@example.com,Biology,Domestic,Fall 2022
+S02238,Priya Brown,priya.brown2238@example.com,Mathematics,Domestic,Fall 2022
+S02239,Noor Brown,noor.brown2239@example.com,Psychology,Domestic,Fall 2021
+S02240,Noor Ito,noor.ito2240@example.com,English,Domestic,Fall 2020
+S02241,Tariq Novak,tariq.novak2241@example.com,Economics,International,Fall 2022
+S02242,Ivan Brown,ivan.brown2242@example.com,Mathematics,International,Fall 2025
+S02243,Mei Singh,mei.singh2243@example.com,Biology,,Fall 2022
+S02244,Grace Smith,grace.smith2244@example.com,Psychology,Domestic,Fall 2023
+S02245,Liam Singh,liam.singh2245@example.com,History,Domestic,Fall 2023
+S02246,Priya Novak,priya.novak2246@example.com,English,Domestic,Fall 2020
+S02247,Tariq Ito,tariq.ito2247@example.com,Mathematics,Domestic,Fall 2023
+S02248,Mei Khan,mei.khan2248@example.com,Computer Science,Domestic,Fall 2023
+S02249,Sam Khan,sam.khan2249@example.com,Psychology,Domestic,Fall 2021
+S02250,Alex Khan,alex.khan2250@example.com,  Statistics ,Domestic,Fall 2020
+S02251,Tariq Ito,tariq.ito2251@example.com,Mathematics,International,Fall 2022
+S02252,Zoe Singh,zoe.singh2252@example.com,History,Domestic,Fall 2023
+S02253,Sam Singh,sam.singh2253@example.com,Biology,,Fall 2024
+S02254,Ivan Ito,ivan.ito2254@example.com,Statistics,Domestic,Fall 2023
+S02255,Mei Singh,mei.singh2255@example.com,English,Domestic,Fall 2022
+S02256,Liam Martin,liam.martin2256@example.com,BIOLOGY,Domestic,Fall 2021
+S02257,Noor Ali,noor.ali2257@example.com,MATHEMATICS,Domestic,Fall 2024
+S02258,Ivan Novak,ivan.novak2258@example.com,Mathematics,Domestic,Fall 2022
+S02259,Noor Smith,noor.smith2259@example.com,English,Domestic,Fall 2022
+S02260,Ivan Wood,ivan.wood2260@example.com,Statistics,Domestic,Fall 2023
+S02261,Noor Novak,noor.novak2261@example.com,Biology,Domestic,Fall 2022
+S02262,Noor Smith,noor.smith2262@example.com,History,Domestic,Fall 2023
+S02263,Omar Martin,omar.martin2263@example.com,Mathematics,Domestic,Winter 2024
+S02264,Grace Singh,grace.singh2264@example.com,Biology,Domestic,Fall 2020
+S02265,Ivan Khan,ivan.khan2265@example.com,Computer Science,Domestic,Fall 2025
+S02266,Alex Smith,alex.smith2266@example.com,Biology,Domestic,Fall 2024
+S02267,Liam Martin,liam.martin2267@example.com,Economics,Domestic,Fall 2025
+S02268,Liam Khan,liam.khan2268@example.com,Biology,Domestic,Fall 2022
+S02269,Zoe Khan,zoe.khan2269@example.com,  BIOLOGY ,Domestic,Fall 2023
+S02270,Eva Chen,eva.chen2270@example.com,Economics,Domestic,Fall 2023
+S02271,Mei Ito,mei.ito2271@example.com,English,Domestic,Fall 2024
+S02272,Eva Martin,eva.martin2272@example.com,Computer Science,Domestic,Winter 2026
+S02273,Grace Smith,grace.smith2273@example.com,COMPUTER SCIENCE,Domestic,Fall 2020
+S02274,Alex Ali,alex.ali2274@example.com,Comp Sci,Domestic,Fall 2021
+S02275,Noor Novak,noor.novak2275@example.com,Computer Science,International,Fall 2020
+S02276,Tariq Singh,tariq.singh2276@example.com,ENGLISH,International,Fall 2025
+S02277,Grace Smith,grace.smith2277@example.com,English,Domestic,Fall 2024
+S02278,Zoe Ito,zoe.ito2278@example.com,Mathematics,Domestic,Fall 2024
+S02279,Omar Novak,omar.novak2279@example.com,Psychology,Domestic,Fall 2023
+S02280,Grace Novak,grace.novak2280@example.com,COMPUTER SCIENCE,Domestic,Fall 2022
+S02281,Sam Novak,sam.novak2281@example.com,STATISTICS,Domestic,Fall 2022
+S02282,Eva Smith,eva.smith2282@example.com,Computer Science,,Winter 2023
+S02283,Ivan Ito,ivan.ito2283@example.com,Mathematics,International,Fall 2020
+S02284,Liam Chen,liam.chen2284@example.com,Computer Science,Domestic,Fall 2024
+S02285,Priya Brown,priya.brown2285@example.com,Mathematics,Domestic,Fall 2024
+S02286,Zoe Ali,zoe.ali2286@example.com,Mathematics,Domestic,Fall 2025
+S02287,Liam Ito,liam.ito2287@example.com,Economics,Domestic,Fall 2020
+S02288,Priya Singh,priya.singh2288@example.com,Psychology,International,Fall 2022
+S02289,Sam Ito,sam.ito2289@example.com,English,Domestic,Fall 2024
+S02290,Priya Martin,priya.martin2290@example.com,Economics,Domestic,Fall 2025
+S02291,Mei Chen,mei.chen2291@example.com,Economics,Domestic,Fall 2023
+S02292,Grace Martin,grace.martin2292@example.com,  Economics ,International,Fall 2023
+S02293,Zoe Chen,zoe.chen2293@example.com,Comp Sci,,Fall 2020
+S02294,Ivan Novak,ivan.novak2294@example.com,Biology,Domestic,Fall 2024
+S02295,Zoe Roy,zoe.roy2295@example.com,  Psychology ,Domestic,Fall 2021
+S02296,Noor Garcia,noor.garcia2296@example.com,Psychology,International,Fall 2025
+S02297,Alex Wood,alex.wood2297@example.com,Mathematics,Domestic,Fall 2020
+S02298,Alex Chen,alex.chen2298@example.com,ECONOMICS,Domestic,Fall 2024
+S02299,Ivan Martin,ivan.martin2299@example.com,Statistics,Domestic,Fall 2024
+S02300,Ivan Singh,ivan.singh2300@example.com,Biology,Domestic,Fall 2021
+S02301,Tariq Roy,tariq.roy2301@example.com,Biology,Domestic,Fall 2024
+S02302,Sam Roy,sam.roy2302@example.com,History,Domestic,Fall 2020
+S02303,Noor Martin,noor.martin2303@example.com,Computer Science,Domestic,Fall 2021
+S02304,Zoe Wood,zoe.wood2304@example.com,Mathematics,Domestic,Fall 2020
+S02305,Grace Novak,grace.novak2305@example.com,English,Domestic,Fall 2023
+S02306,Priya Smith,priya.smith2306@example.com,English,Domestic,Fall 2022
+S02307,Grace Smith,grace.smith2307@example.com,English,Domestic,Fall 2024
+S02308,Eva Roy,eva.roy2308@example.com,Computer Science,Domestic,Fall 2023
+S02309,Mei Singh,mei.singh2309@example.com,Computer Science,Domestic,Fall 2023
+S02310,Priya Singh,priya.singh2310@example.com,English,Domestic,Fall 2022
+S02311,Grace Ali,grace.ali2311@example.com,  English ,Domestic,Fall 2023
+S02312,Sam Martin,sam.martin2312@example.com,  Biology ,Domestic,Fall 2024
+S02313,Alex Khan,alex.khan2313@example.com,  Mathematics ,Domestic,Fall 2025
+S02314,Alex Chen,alex.chen2314@example.com,STATISTICS,Domestic,Fall 2021
+S02315,Ivan Khan,ivan.khan2315@example.com,Statistics,Domestic,Fall 2025
+S02316,Grace Wood,grace.wood2316@example.com,History,International,Fall 2020
+S02317,Sam Garcia,sam.garcia2317@example.com,  Statistics ,Domestic,Fall 2025
+S02318,Tariq Novak,tariq.novak2318@example.com,Computer Science,International,Winter 2024
+S02319,Alex Novak,alex.novak2319@example.com,Computer Science,Domestic,Fall 2022
+S02320,Mei Roy,mei.roy2320@example.com,BIOLOGY,Domestic,Fall 2024
+S02321,Omar Ali,omar.ali2321@example.com,Psychology,Domestic,Fall 2020
+S02322,Alex Ali,alex.ali2322@example.com,Economics,Domestic,Fall 2022
+S02323,Priya Garcia,priya.garcia2323@example.com,Statistics,Domestic,Fall 2022
+S02324,Sam Martin,sam.martin2324@example.com,Computer Science,International,Fall 2023
+S02325,Noor Khan,noor.khan2325@example.com,MATHEMATICS,Domestic,Fall 2022
+S02326,Noor Wood,noor.wood2326@example.com,COMPUTER SCIENCE,Domestic,Fall 2020
+S02327,Alex Khan,alex.khan2327@example.com,Biology,International,Fall 2025
+S02328,Alex Chen,alex.chen2328@example.com,Computer Science,Domestic,Fall 2021
+S02329,Grace Ito,grace.ito2329@example.com,Statistics,International,Fall 2022
+S02330,Noor Novak,noor.novak2330@example.com,Comp Sci,Domestic,Winter 2026
+S02331,Tariq Roy,tariq.roy2331@example.com,Computer Science,Domestic,Fall 2024
+S02332,Omar Novak,omar.novak2332@example.com,Statistics,Domestic,Fall 2024
+S02333,Mei Ito,mei.ito2333@example.com,Psychology,Domestic,Fall 2025
+S02334,Tariq Ali,tariq.ali2334@example.com,Statistics,Domestic,Fall 2025
+S02335,Grace Novak,grace.novak2335@example.com,Statistics,Domestic,Fall 2022
+S02336,Tariq Roy,tariq.roy2336@example.com,COMPUTER SCIENCE,Domestic,Fall 2021
+S02337,Zoe Chen,zoe.chen2337@example.com,Computer Science,,Fall 2023
+S02338,Eva Smith,eva.smith2338@example.com,Biology,Domestic,Fall 2021
+S02339,Grace Garcia,grace.garcia2339@example.com,Mathematics,Domestic,Fall 2025
+S02340,Grace Garcia,grace.garcia2340@example.com,Comp Sci,Domestic,Fall 2025
+S02341,Alex Roy,alex.roy2341@example.com,Statistics,Domestic,Fall 2025
+S02342,Alex Ito,alex.ito2342@example.com,Biology,Domestic,Fall 2021
+S02343,Alex Martin,alex.martin2343@example.com,Statistics,Domestic,Fall 2023
+S02344,Mei Martin,mei.martin2344@example.com,PSYCHOLOGY,Domestic,Fall 2022
+S02345,Grace Garcia,grace.garcia2345@example.com,Psychology,International,Fall 2020
+S02346,Alex Smith,alex.smith2346@example.com,English,Domestic,Winter 2025
+S02347,Mei Ali,mei.ali2347@example.com,English,Domestic,Fall 2025
+S02348,Tariq Singh,tariq.singh2348@example.com,Economics,Domestic,Fall 2023
+S02349,Omar Chen,omar.chen2349@example.com,Psychology,International,Fall 2022
+S02350,Mei Smith,mei.smith2350@example.com,ECONOMICS,International,Fall 2022
+S02351,Grace Garcia,grace.garcia2351@example.com,Mathematics,Domestic,Fall 2024
+S02352,Mei Ito,mei.ito2352@example.com,Mathematics,International,Fall 2022
+S02353,Grace Ito,grace.ito2353@example.com,Computer Science,Domestic,Winter 2024
+S02354,Eva Khan,eva.khan2354@example.com,Mathematics,Domestic,Fall 2021
+S02355,Eva Ito,eva.ito2355@example.com,History,International,Fall 2023
+S02356,Sam Singh,sam.singh2356@example.com,Computer Science,International,Fall 2021
+S02357,Eva Chen,eva.chen2357@example.com,History,Domestic,Fall 2023
+S02358,Eva Chen,eva.chen2358@example.com,Mathematics,Domestic,Winter 2025
+S02359,Ivan Khan,ivan.khan2359@example.com,English,Domestic,Fall 2021
+S02360,Tariq Novak,tariq.novak2360@example.com,Mathematics,Domestic,Fall 2024
+S02361,Alex Wood,alex.wood2361@example.com,Psychology,International,Fall 2020
+S02362,Liam Ali,liam.ali2362@example.com,Computer Science,Domestic,Fall 2025
+S02363,Sam Ali,sam.ali2363@example.com,Statistics,,Winter 2024
+S02364,Liam Martin,liam.martin2364@example.com,Mathematics,Domestic,Fall 2023
+S02365,Ivan Garcia,ivan.garcia2365@example.com,Biology,International,Fall 2025
+S02366,Liam Brown,liam.brown2366@example.com,Statistics,International,Fall 2021
+S02367,Mei Martin,mei.martin2367@example.com,Statistics,Domestic,Fall 2025
+S02368,Priya Martin,priya.martin2368@example.com,Mathematics,Domestic,Fall 2022
+S02369,Tariq Wood,tariq.wood2369@example.com,Psychology,International,Winter 2024
+S02370,Liam Roy,liam.roy2370@example.com,Economics,Domestic,Fall 2023
+S02371,Priya Garcia,priya.garcia2371@example.com,  Economics ,,Fall 2023
+S02372,Omar Martin,omar.martin2372@example.com,History,Domestic,Fall 2024
+S02373,Noor Ali,noor.ali2373@example.com,Biology,Domestic,Fall 2023
+S02374,Alex Martin,alex.martin2374@example.com,Biology,Domestic,Fall 2025
+S02375,Mei Roy,mei.roy2375@example.com,Biology,International,Fall 2023
+S02376,Omar Brown,omar.brown2376@example.com,Mathematics,Domestic,Fall 2022
+S02377,Zoe Roy,zoe.roy2377@example.com,History,Domestic,Fall 2022
+S02378,Sam Brown,sam.brown2378@example.com,STATISTICS,Domestic,Fall 2025
+S02379,Eva Martin,eva.martin2379@example.com,Statistics,Domestic,Fall 2020
+S02380,Priya Ali,priya.ali2380@example.com,Mathematics,Domestic,Winter 2025
+S02381,Ivan Chen,ivan.chen2381@example.com,Economics,Domestic,Fall 2025
+S02382,Sam Smith,sam.smith2382@example.com,Statistics,Domestic,Winter 2025
+S02383,Eva Ito,eva.ito2383@example.com,Computer Science,International,Fall 2023
+S02384,Eva Khan,eva.khan2384@example.com,Mathematics,Domestic,Fall 2021
+S02385,Zoe Novak,zoe.novak2385@example.com,Psychology,Domestic,Winter 2023
+S02386,Noor Khan,noor.khan2386@example.com,Computer Science,Domestic,Fall 2020
+S02387,Tariq Garcia,tariq.garcia2387@example.com,Computer Science,International,Winter 2026
+S02388,Tariq Roy,tariq.roy2388@example.com,Statistics,Domestic,Fall 2022
+S02389,Liam Martin,liam.martin2389@example.com,ENGLISH,Domestic,Fall 2020
+S02390,Sam Wood,sam.wood2390@example.com,Psychology,International,Fall 2020
+S02391,Ivan Novak,ivan.novak2391@example.com,English,Domestic,Fall 2025
+S02392,Zoe Chen,zoe.chen2392@example.com,Psychology,Domestic,Winter 2023
+S02393,Tariq Smith,tariq.smith2393@example.com,ECONOMICS,Domestic,Fall 2024
+S02394,Ivan Ito,ivan.ito2394@example.com,Economics,Domestic,Fall 2020
+S02395,Zoe Martin,zoe.martin2395@example.com,Mathematics,Domestic,Fall 2022
+S02396,Eva Brown,eva.brown2396@example.com,Mathematics,Domestic,Fall 2024
+S02397,Tariq Garcia,tariq.garcia2397@example.com,Biology,Domestic,Fall 2023
+S02398,Priya Khan,priya.khan2398@example.com,Psychology,International,Fall 2022
+S02399,Omar Garcia,omar.garcia2399@example.com,  History ,Domestic,Fall 2024
+S02400,Sam Brown,sam.brown2400@example.com,Economics,Domestic,Fall 2023
+S02258,Ivan Novak,ivan.novak2258@example.com,Mathematics,Domestic,Fall 2022
+S01873,Mei Martin,mei.martin1873@example.com,Psychology,Domestic,Fall 2025
+S00405,Eva Wood,eva.wood405@example.com,Economics,,Fall 2023
+S00542,Liam Khan,liam.khan542@example.com,Biology,Domestic,Fall 2023
+S01347,Eva Martin,eva.martin1347@example.com,English,Domestic,Fall 2025
+S00986,Ivan Smith,ivan.smith986@example.com,BIOLOGY,Domestic,Fall 2025
+S00127,Ivan Roy,ivan.roy127@example.com,Economics,Domestic,Fall 2021
+S01287,Alex Khan,alex.khan1287@example.com,Biology,Domestic,Fall 2025
+S01027,Sam Ali,sam.ali1027@example.com,BIOLOGY,Domestic,Fall 2020
+S01250,Noor Novak,noor.novak1250@example.com,Computer Science,Domestic,Fall 2020
+S01750,Omar Smith,omar.smith1750@example.com,Mathematics,Domestic,Fall 2020
+S02214,Alex Novak,alex.novak2214@example.com,Comp Sci,Domestic,Fall 2020
+S01368,Eva Brown,eva.brown1368@example.com,Psychology,Domestic,Winter 2025
+S00843,Tariq Khan,tariq.khan843@example.com,Mathematics,Domestic,Fall 2024
+S00020,Priya Ali,priya.ali20@example.com,Statistics,Domestic,Fall 2023
+S01041,Mei Martin,mei.martin1041@example.com,Psychology,International,Fall 2022
+S02115,Mei Chen,mei.chen2115@example.com,Mathematics,International,Winter 2023
+S00860,Grace Ali,grace.ali860@example.com,MATHEMATICS,Domestic,Fall 2022
+S00966,Priya Wood,priya.wood966@example.com,Economics,Domestic,Fall 2021
+S02163,Alex Chen,alex.chen2163@example.com,MATHEMATICS,Domestic,Fall 2025
+S00780,Ivan Khan,ivan.khan780@example.com,Statistics,Domestic,Fall 2021
+S00604,Zoe Martin,zoe.martin604@example.com,Economics,Domestic,Fall 2021
+S01154,Liam Brown,liam.brown1154@example.com,Psychology,International,Fall 2020
+S00501,Zoe Martin,zoe.martin501@example.com,English,,Fall 2021
