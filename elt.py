@@ -1,3 +1,5 @@
+import os
+import sqlite3
 import pandas as pd
 # Show every column when printing
 pd.set_option("display.max_columns", None)
@@ -114,3 +116,32 @@ fact = enrollments[["enrollment_id", "student_id", "course_code", "term_key",
                     "registration_date", "is_late", "is_withdrawn", "grade"]]
 rejected = rejected[["enrollment_id", "student_id", "course_code", "reason"]]
 
+
+
+
+### Load everything into a SQLite database
+# Open the database and create empty tables
+conn = sqlite3.connect("campus.db")
+conn.execute("PRAGMA foreign_keys = ON;")
+with open("create_tables.sql") as file:
+    conn.executescript(file.read())
+
+# Match each database table to its pandas table
+tables = {
+    "dim_students": students,
+    "dim_courses": courses,
+    "dim_terms": terms,
+    "fact_enrollments": fact,
+    "rejected_enrollments": rejected
+}
+
+# fill each table and save a clean CSV for power BI
+os.makedirs("data/clean", exist_ok=True)
+for name, table in tables.items():
+    table.to_sqo(name, conn, if_exists="replace", index=False)
+    table.to_csv(f"data/clean/{name}.csv", index=False)
+    print(f"Loaded {name}: {len(table)} rows")
+
+# 4. Save the changes and close
+conn.commit()
+conn.close()
