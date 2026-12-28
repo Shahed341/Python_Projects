@@ -128,17 +128,17 @@ with open("create_tables.sql") as file:
 
 # Match each database table to its pandas table
 tables = {
-    "dim_students": students,
-    "dim_courses": courses,
-    "dim_terms": terms,
-    "fact_enrollments": fact,
-    "rejected_enrollments": rejected
+    "dim_student": students,
+    "dim_course": courses,
+    "dim_term": terms,
+    "fact_enrollment": fact,
+    "rejected_enrollment": rejected
 }
 
 # fill each table and save a clean CSV for power BI
 os.makedirs("data/clean", exist_ok=True)
 for name, table in tables.items():
-    table.to_sqo(name, conn, if_exists="replace", index=False)
+    table.to_sql(name, conn, if_exists="append", index=False)
     table.to_csv(f"data/clean/{name}.csv", index=False)
     print(f"Loaded {name}: {len(table)} rows")
 

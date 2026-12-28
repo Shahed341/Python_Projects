@@ -5,7 +5,7 @@ DROP TABLE IF EXISTS dim_student;
 DROP TABLE IF EXISTS dim_course;
 DROP TABLE IF EXISTS dim_term;
 
-# One row per student
+-- One row per student
 CREATE TABLE dim_student (
     student_id   TEXT PRIMARY KEY,
     program      TEXT NOT NULL,
@@ -13,23 +13,23 @@ CREATE TABLE dim_student (
     start_term   TEXT NOT NULL
 );
 
-# One row per course
+-- One row per course
 CREATE TABLE dim_course (
     course_code TEXT PRIMARY KEY,
     title       TEXT NOT NULL,
     department  TEXT NOT NULL,
-    credits     INTEGER NOT NULL
-    capacity    INTEGER NOT NULL
+    credits     INTEGER NOT NULL,     -- this comma is probably missing
+    capacity    INTEGER NOT NULL      -- last column, so no comma
 );
 
-# One row per term
+-- One row per term
 CREATE TABLE dim_term (
     term_key   INTEGER PRIMARY KEY,
     term_name  TEXT NOT NULL,
     first_day  DATE NOT NULL
 );
 
-# one row per student-course-term combination
+-- one row per student-course-term combination
 CREATE TABLE fact_enrollment (
     enrollment_id     TEXT PRIMARY KEY,
     student_id        TEXT NOT NULL REFERENCES dim_student(student_id),
@@ -41,7 +41,7 @@ CREATE TABLE fact_enrollment (
     grade             INTEGER CHECK (grade BETWEEN 0 AND 100)
 );
 
-# Rows that could not be loaded 
+-- Rows that could not be loaded 
 CREATE TABLE rejected_enrollment (
     enrollment_id INTEGER,
     student_id    TEXT ,
