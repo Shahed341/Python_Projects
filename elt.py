@@ -88,6 +88,29 @@ rejected.loc[~good_students, "reason"] = "Unknown student"
 enrollments = enrollments[good_students & good_courses].copy()
 
 # Check the results
-print(rejected["reason"].value_counts())
-print("Rejected rows:", len(rejected))
-print("Rows left:", len(enrollments))
+# print(rejected["reason"].value_counts())
+# print("Rejected rows:", len(rejected))
+# print("Rows left:", len(enrollments))
+
+## Make the term table
+terms = pd.DataFrame({
+    "term_key": [1, 2, 3, 4, 5, 6],
+    "term_name": ["Fall 2023", "Winter 2024", "Fall 2024", "Winter 2025", "Fall 2025", "Winter 2026"],
+    "first_day": ["2023-09-06", "2024-01-04", "2024-09-04", "2025-01-06", "2025-09-03", "2026-01-05"]
+})
+
+# join the term details to each enrollment
+enrollments = enrollments.merge(terms, left_on="term", right_on="term_name", how="left")
+
+# Add the yes no columns
+enrollments["is_late"] = (enrollments["registration_date"] > pd.to_datetime(enrollments["first_day"])).astype(int)
+enrollments["is_withdrawn"] = (enrollments["status"] == "Withdrawn").astype(int)
+
+# turn dates back into text for database
+enrollments["registration_date"] = enrollments["registration_date"].dt.strftime("%Y-%m-%d")
+
+# keep only the columns needed
+fact = enrollments[["enrollment_id", "student_id", "course_code", "term_key",
+                    "registration_date", "is_late", "is_withdrawn", "grade"]]
+rejected = rejected[["enrollment_id", "student_id", "course_code", "reason"]]
+
