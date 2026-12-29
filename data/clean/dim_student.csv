@@ -1,0 +1,2401 @@
+student_id,program,student_type,start_term
+S00001,Computer Science,Domestic,Fall 2024
+S00002,Economics,Domestic,Fall 2024
+S00003,Computer Science,Domestic,Fall 2020
+S00004,Psychology,Domestic,Fall 2023
+S00005,Mathematics,Domestic,Fall 2023
+S00006,Computer Science,Domestic,Fall 2022
+S00007,English,International,Fall 2020
+S00008,Biology,Domestic,Fall 2024
+S00009,Economics,Domestic,Fall 2025
+S00010,Economics,International,Fall 2020
+S00011,Statistics,International,Fall 2025
+S00012,Statistics,Unknown,Fall 2021
+S00013,Computer Science,Domestic,Fall 2024
+S00014,Biology,Domestic,Fall 2021
+S00015,Statistics,International,Fall 2021
+S00016,Statistics,International,Fall 2025
+S00017,Psychology,Domestic,Fall 2023
+S00018,Economics,Domestic,Fall 2025
+S00019,Biology,Domestic,Fall 2024
+S00020,Statistics,Domestic,Fall 2023
+S00021,English,Domestic,Fall 2024
+S00022,Economics,Domestic,Fall 2024
+S00023,Mathematics,Domestic,Fall 2023
+S00024,English,Domestic,Fall 2020
+S00025,Computer Science,International,Fall 2022
+S00026,Biology,Unknown,Fall 2021
+S00027,Mathematics,Domestic,Fall 2025
+S00028,Psychology,International,Fall 2021
+S00029,Biology,International,Winter 2024
+S00030,Statistics,Unknown,Fall 2025
+S00031,Computer Science,International,Fall 2025
+S00032,Computer Science,International,Fall 2023
+S00033,Biology,International,Fall 2021
+S00034,Psychology,Domestic,Fall 2025
+S00035,Economics,International,Fall 2022
+S00036,Mathematics,Domestic,Fall 2023
+S00037,Economics,Domestic,Fall 2023
+S00038,Computer Science,Domestic,Fall 2020
+S00039,Economics,Domestic,Fall 2021
+S00040,Economics,International,Fall 2025
+S00041,Mathematics,Domestic,Fall 2025
+S00042,Biology,Domestic,Winter 2023
+S00043,Computer Science,Domestic,Winter 2026
+S00044,Mathematics,Domestic,Fall 2025
+S00045,Mathematics,Domestic,Winter 2023
+S00046,Biology,International,Fall 2025
+S00047,History,Domestic,Fall 2025
+S00048,English,Domestic,Fall 2023
+S00049,Mathematics,Domestic,Winter 2026
+S00050,History,Domestic,Fall 2025
+S00051,Mathematics,Unknown,Fall 2021
+S00052,Statistics,Domestic,Fall 2020
+S00053,Biology,Domestic,Fall 2025
+S00054,Economics,Domestic,Fall 2021
+S00055,Economics,Domestic,Fall 2025
+S00056,Economics,Domestic,Fall 2020
+S00057,Economics,Domestic,Fall 2021
+S00058,Economics,International,Fall 2021
+S00059,Computer Science,International,Fall 2025
+S00060,Mathematics,International,Fall 2020
+S00061,English,Domestic,Fall 2025
+S00062,Psychology,Domestic,Fall 2025
+S00063,Biology,International,Fall 2024
+S00064,Computer Science,Domestic,Fall 2021
+S00065,Economics,Domestic,Fall 2022
+S00066,Mathematics,International,Fall 2024
+S00067,Computer Science,Domestic,Fall 2025
+S00068,Computer Science,Domestic,Fall 2022
+S00069,Biology,Domestic,Fall 2023
+S00070,English,International,Fall 2025
+S00071,Computer Science,Domestic,Fall 2023
+S00072,Psychology,Domestic,Fall 2025
+S00073,Computer Science,International,Fall 2021
+S00074,English,International,Fall 2024
+S00075,English,Domestic,Fall 2025
+S00076,English,International,Fall 2022
+S00077,Psychology,International,Fall 2021
+S00078,Mathematics,Domestic,Fall 2025
+S00079,Mathematics,Domestic,Winter 2025
+S00080,English,Domestic,Fall 2022
+S00081,History,International,Fall 2022
+S00082,History,International,Fall 2020
+S00083,Computer Science,Unknown,Fall 2021
+S00084,Economics,Domestic,Fall 2022
+S00085,Mathematics,Domestic,Fall 2023
+S00086,Biology,Domestic,Fall 2025
+S00087,Biology,Domestic,Fall 2021
+S00088,Computer Science,Domestic,Fall 2024
+S00089,Statistics,Domestic,Fall 2022
+S00090,History,International,Winter 2023
+S00091,Mathematics,Domestic,Winter 2024
+S00092,Psychology,Domestic,Fall 2021
+S00093,Economics,International,Fall 2023
+S00094,Psychology,Domestic,Fall 2025
+S00095,Economics,Domestic,Fall 2024
+S00096,Mathematics,Unknown,Fall 2021
+S00097,English,Domestic,Fall 2023
+S00098,Mathematics,Domestic,Fall 2024
+S00099,Economics,Domestic,Fall 2021
+S00100,Psychology,Domestic,Fall 2021
+S00101,English,Domestic,Fall 2023
+S00102,Biology,Domestic,Fall 2023
+S00103,Biology,Domestic,Fall 2024
+S00104,Biology,International,Fall 2025
+S00105,Psychology,Domestic,Fall 2023
+S00106,Economics,Domestic,Fall 2023
+S00107,Mathematics,Domestic,Fall 2022
+S00108,Statistics,Domestic,Fall 2021
+S00109,Statistics,Domestic,Winter 2023
+S00110,Statistics,Domestic,Fall 2025
+S00111,Economics,International,Fall 2025
+S00112,Statistics,Domestic,Fall 2022
+S00113,Economics,Domestic,Fall 2023
+S00114,Computer Science,Domestic,Winter 2023
+S00115,Computer Science,International,Fall 2022
+S00116,English,Domestic,Fall 2023
+S00117,Biology,Domestic,Fall 2020
+S00118,Mathematics,Domestic,Fall 2022
+S00119,Psychology,International,Fall 2022
+S00120,Psychology,Domestic,Fall 2023
+S00121,History,International,Fall 2020
+S00122,Computer Science,Domestic,Fall 2021
+S00123,Economics,Domestic,Fall 2024
+S00124,Computer Science,Domestic,Fall 2024
+S00125,Computer Science,Domestic,Fall 2024
+S00126,Economics,International,Fall 2025
+S00127,Economics,Domestic,Fall 2021
+S00128,English,Unknown,Fall 2024
+S00129,Computer Science,Domestic,Fall 2023
+S00130,Economics,International,Fall 2020
+S00131,History,Domestic,Fall 2020
+S00132,Psychology,Domestic,Winter 2023
+S00133,Psychology,International,Fall 2025
+S00134,Statistics,Domestic,Fall 2023
+S00135,Psychology,Domestic,Fall 2023
+S00136,Biology,Domestic,Fall 2022
+S00137,Mathematics,Domestic,Fall 2022
+S00138,Computer Science,Domestic,Fall 2022
+S00139,Biology,Domestic,Fall 2022
+S00140,Biology,Domestic,Fall 2024
+S00141,Mathematics,Domestic,Fall 2022
+S00142,Statistics,Domestic,Fall 2023
+S00143,Mathematics,Domestic,Fall 2024
+S00144,Computer Science,Domestic,Fall 2021
+S00145,Biology,Unknown,Fall 2021
+S00146,Mathematics,Domestic,Fall 2023
+S00147,Mathematics,Domestic,Fall 2022
+S00148,Computer Science,International,Fall 2020
+S00149,Psychology,Domestic,Fall 2024
+S00150,Biology,Domestic,Fall 2023
+S00151,Computer Science,Domestic,Fall 2025
+S00152,Psychology,International,Fall 2023
+S00153,Computer Science,Domestic,Fall 2025
+S00154,Economics,Domestic,Winter 2023
+S00155,English,International,Fall 2022
+S00156,Economics,Domestic,Fall 2022
+S00157,Economics,Domestic,Fall 2024
+S00158,Biology,Domestic,Fall 2021
+S00159,Biology,Domestic,Fall 2024
+S00160,English,Domestic,Fall 2022
+S00161,Psychology,International,Fall 2021
+S00162,Computer Science,Domestic,Fall 2021
+S00163,Computer Science,International,Fall 2021
+S00164,Psychology,Domestic,Winter 2024
+S00165,Psychology,Domestic,Fall 2024
+S00166,Economics,Domestic,Winter 2023
+S00167,Computer Science,Domestic,Fall 2021
+S00168,Psychology,Domestic,Fall 2020
+S00169,Biology,International,Fall 2024
+S00170,Economics,International,Fall 2021
+S00171,Statistics,Domestic,Fall 2023
+S00172,Statistics,Domestic,Fall 2021
+S00173,Psychology,Domestic,Fall 2022
+S00174,Computer Science,Unknown,Fall 2021
+S00175,English,Domestic,Fall 2020
+S00176,Economics,Domestic,Fall 2023
+S00177,Mathematics,Domestic,Fall 2020
+S00178,Computer Science,International,Fall 2024
+S00179,Statistics,Domestic,Fall 2024
+S00180,English,International,Fall 2021
+S00181,Computer Science,Domestic,Fall 2024
+S00182,English,Domestic,Fall 2022
+S00183,Mathematics,Domestic,Fall 2021
+S00184,Computer Science,International,Fall 2021
+S00185,Psychology,Domestic,Fall 2023
+S00186,History,Domestic,Fall 2023
+S00187,Statistics,Domestic,Fall 2023
+S00188,Mathematics,Domestic,Fall 2022
+S00189,Psychology,Domestic,Fall 2021
+S00190,Psychology,International,Fall 2024
+S00191,Computer Science,Domestic,Fall 2024
+S00192,English,Domestic,Fall 2023
+S00193,Psychology,International,Fall 2023
+S00194,Psychology,Domestic,Fall 2020
+S00195,Computer Science,International,Fall 2022
+S00196,Statistics,International,Fall 2022
+S00197,Computer Science,International,Fall 2020
+S00198,Psychology,Domestic,Winter 2026
+S00199,Computer Science,Domestic,Fall 2024
+S00200,Statistics,Domestic,Fall 2020
+S00201,Mathematics,Domestic,Winter 2023
+S00202,Mathematics,Domestic,Fall 2021
+S00203,English,Domestic,Fall 2021
+S00204,Mathematics,International,Fall 2021
+S00205,Computer Science,International,Fall 2024
+S00206,History,Domestic,Fall 2022
+S00207,History,Domestic,Fall 2022
+S00208,Economics,Domestic,Fall 2023
+S00209,Statistics,International,Fall 2025
+S00210,History,Domestic,Fall 2024
+S00211,Mathematics,International,Fall 2025
+S00212,Mathematics,Domestic,Fall 2021
+S00213,Economics,Domestic,Fall 2024
+S00214,Computer Science,Domestic,Fall 2024
+S00215,Computer Science,Domestic,Fall 2024
+S00216,Computer Science,Domestic,Fall 2021
+S00217,Psychology,International,Fall 2025
+S00218,English,International,Fall 2022
+S00219,History,Unknown,Fall 2021
+S00220,English,Domestic,Fall 2022
+S00221,Mathematics,Domestic,Fall 2022
+S00222,Mathematics,International,Fall 2024
+S00223,Mathematics,International,Fall 2020
+S00224,English,Unknown,Fall 2023
+S00225,English,Domestic,Fall 2025
+S00226,History,Domestic,Fall 2021
+S00227,Biology,Domestic,Fall 2021
+S00228,Psychology,Domestic,Fall 2025
+S00229,English,International,Fall 2024
+S00230,History,Domestic,Winter 2024
+S00231,Biology,Domestic,Fall 2021
+S00232,Biology,Domestic,Fall 2024
+S00233,History,Domestic,Fall 2022
+S00234,Economics,Unknown,Fall 2024
+S00235,Computer Science,Domestic,Fall 2021
+S00236,Mathematics,Domestic,Fall 2024
+S00237,English,International,Fall 2021
+S00238,Computer Science,Domestic,Fall 2021
+S00239,Computer Science,Domestic,Fall 2025
+S00240,Mathematics,Domestic,Fall 2020
+S00241,Computer Science,Domestic,Fall 2020
+S00242,Biology,Domestic,Fall 2020
+S00243,Economics,Domestic,Fall 2025
+S00244,History,Domestic,Fall 2020
+S00245,English,Domestic,Fall 2023
+S00246,Computer Science,Domestic,Fall 2021
+S00247,Statistics,Domestic,Fall 2024
+S00248,Biology,International,Fall 2023
+S00249,Psychology,Domestic,Fall 2024
+S00250,Statistics,Unknown,Fall 2025
+S00251,Biology,Domestic,Fall 2020
+S00252,English,International,Fall 2021
+S00253,Computer Science,International,Fall 2020
+S00254,Economics,Domestic,Fall 2023
+S00255,Statistics,International,Fall 2020
+S00256,History,Domestic,Fall 2024
+S00257,Mathematics,Domestic,Fall 2023
+S00258,English,Domestic,Fall 2020
+S00259,Psychology,Domestic,Fall 2023
+S00260,Computer Science,Domestic,Fall 2024
+S00261,Psychology,Domestic,Fall 2021
+S00262,Computer Science,Domestic,Fall 2021
+S00263,History,Domestic,Fall 2024
+S00264,Biology,Domestic,Fall 2022
+S00265,History,International,Fall 2022
+S00266,Psychology,Domestic,Fall 2021
+S00267,Biology,Domestic,Fall 2023
+S00268,Biology,Domestic,Fall 2021
+S00269,Economics,Domestic,Fall 2024
+S00270,History,Domestic,Fall 2021
+S00271,Psychology,Domestic,Fall 2025
+S00272,Psychology,Domestic,Fall 2020
+S00273,Biology,Domestic,Fall 2024
+S00274,Computer Science,International,Fall 2025
+S00275,Economics,Domestic,Fall 2025
+S00276,Computer Science,Domestic,Winter 2023
+S00277,Biology,Unknown,Fall 2025
+S00278,Mathematics,Domestic,Fall 2025
+S00279,Statistics,Domestic,Fall 2022
+S00280,Biology,Domestic,Fall 2021
+S00281,Statistics,International,Fall 2025
+S00282,Computer Science,Domestic,Fall 2021
+S00283,Economics,Domestic,Fall 2024
+S00284,Psychology,International,Fall 2024
+S00285,Economics,International,Fall 2023
+S00286,Computer Science,Domestic,Fall 2024
+S00287,Mathematics,Domestic,Fall 2022
+S00288,Biology,International,Fall 2022
+S00289,English,Domestic,Fall 2020
+S00290,Economics,Domestic,Fall 2022
+S00291,Economics,Domestic,Fall 2025
+S00292,Computer Science,International,Fall 2021
+S00293,Economics,Domestic,Fall 2020
+S00294,Biology,Domestic,Winter 2026
+S00295,Statistics,Domestic,Fall 2025
+S00296,Economics,Domestic,Winter 2025
+S00297,Mathematics,International,Fall 2024
+S00298,Computer Science,Domestic,Winter 2024
+S00299,Statistics,Domestic,Fall 2025
+S00300,Psychology,Domestic,Fall 2020
+S00301,Statistics,Domestic,Fall 2024
+S00302,History,Domestic,Fall 2025
+S00303,Statistics,Domestic,Winter 2023
+S00304,History,Domestic,Fall 2021
+S00305,Computer Science,Domestic,Fall 2021
+S00306,English,Domestic,Fall 2025
+S00307,Computer Science,Domestic,Fall 2024
+S00308,Psychology,Domestic,Fall 2025
+S00309,Economics,Domestic,Fall 2022
+S00310,Psychology,Domestic,Fall 2024
+S00311,Psychology,Unknown,Fall 2025
+S00312,Biology,Domestic,Fall 2023
+S00313,Computer Science,Domestic,Winter 2023
+S00314,Economics,International,Fall 2021
+S00315,Biology,Domestic,Fall 2024
+S00316,Biology,International,Fall 2021
+S00317,English,International,Fall 2020
+S00318,Statistics,Domestic,Winter 2023
+S00319,Mathematics,International,Fall 2020
+S00320,Psychology,Domestic,Fall 2024
+S00321,Psychology,Domestic,Fall 2025
+S00322,English,Domestic,Winter 2024
+S00323,History,Domestic,Fall 2021
+S00324,Mathematics,Domestic,Fall 2024
+S00325,Economics,International,Fall 2024
+S00326,Biology,Domestic,Fall 2023
+S00327,Mathematics,Domestic,Fall 2024
+S00328,Mathematics,Domestic,Fall 2023
+S00329,History,International,Fall 2022
+S00330,Computer Science,Domestic,Fall 2023
+S00331,Mathematics,International,Winter 2026
+S00332,Psychology,Domestic,Fall 2022
+S00333,Statistics,Domestic,Fall 2024
+S00334,Mathematics,International,Fall 2025
+S00335,Mathematics,Domestic,Fall 2023
+S00336,Computer Science,International,Fall 2025
+S00337,Statistics,Domestic,Fall 2025
+S00338,Biology,Domestic,Fall 2025
+S00339,Psychology,Domestic,Fall 2022
+S00340,Biology,Domestic,Winter 2025
+S00341,Statistics,Domestic,Fall 2025
+S00342,Psychology,Domestic,Fall 2022
+S00343,Economics,Domestic,Fall 2020
+S00344,Statistics,Domestic,Fall 2020
+S00345,Computer Science,Domestic,Fall 2024
+S00346,English,Domestic,Fall 2024
+S00347,History,Domestic,Winter 2026
+S00348,Psychology,International,Fall 2022
+S00349,Economics,Domestic,Fall 2021
+S00350,Economics,International,Fall 2021
+S00351,Computer Science,Domestic,Fall 2020
+S00352,Economics,Domestic,Fall 2024
+S00353,Mathematics,Domestic,Fall 2024
+S00354,Statistics,Domestic,Fall 2023
+S00355,Biology,Domestic,Fall 2021
+S00356,Mathematics,Domestic,Winter 2026
+S00357,Biology,International,Fall 2025
+S00358,Economics,Domestic,Winter 2026
+S00359,Mathematics,Domestic,Fall 2022
+S00360,Mathematics,Domestic,Fall 2024
+S00361,Psychology,Domestic,Winter 2026
+S00362,Statistics,Domestic,Fall 2023
+S00363,Statistics,Domestic,Fall 2020
+S00364,Statistics,Domestic,Fall 2022
+S00365,Computer Science,Domestic,Fall 2022
+S00366,Psychology,Domestic,Fall 2020
+S00367,Computer Science,International,Fall 2024
+S00368,Statistics,International,Fall 2023
+S00369,History,International,Fall 2021
+S00370,Economics,Domestic,Fall 2021
+S00371,Biology,Domestic,Fall 2022
+S00372,Computer Science,Domestic,Fall 2025
+S00373,English,International,Winter 2024
+S00374,Computer Science,Domestic,Fall 2020
+S00375,Economics,Domestic,Fall 2021
+S00376,Biology,Domestic,Fall 2025
+S00377,Economics,Domestic,Winter 2025
+S00378,Biology,Domestic,Fall 2020
+S00379,Statistics,Domestic,Winter 2024
+S00380,History,Domestic,Fall 2025
+S00381,Mathematics,Domestic,Fall 2020
+S00382,Computer Science,Domestic,Fall 2021
+S00383,English,Domestic,Fall 2025
+S00384,Computer Science,Domestic,Fall 2021
+S00385,Computer Science,Domestic,Fall 2022
+S00386,Economics,Domestic,Fall 2021
+S00387,English,Domestic,Winter 2024
+S00388,Computer Science,Domestic,Fall 2020
+S00389,Statistics,Domestic,Fall 2024
+S00390,Biology,Domestic,Fall 2021
+S00391,Mathematics,Domestic,Fall 2024
+S00392,Computer Science,Domestic,Fall 2020
+S00393,Computer Science,Domestic,Fall 2022
+S00394,Computer Science,International,Fall 2020
+S00395,Computer Science,Unknown,Fall 2023
+S00396,Computer Science,International,Winter 2024
+S00397,Biology,Domestic,Winter 2024
+S00398,Biology,Domestic,Fall 2023
+S00399,Biology,International,Fall 2020
+S00400,Economics,International,Fall 2024
+S00401,Economics,Domestic,Fall 2024
+S00402,Economics,Domestic,Fall 2021
+S00403,Computer Science,Domestic,Fall 2024
+S00404,Biology,Domestic,Fall 2023
+S00405,Economics,Unknown,Fall 2023
+S00406,Biology,International,Fall 2024
+S00407,Statistics,International,Fall 2023
+S00408,Statistics,Domestic,Fall 2022
+S00409,Economics,Domestic,Fall 2024
+S00410,History,Domestic,Fall 2022
+S00411,Biology,Domestic,Fall 2024
+S00412,Psychology,Domestic,Fall 2025
+S00413,English,International,Fall 2023
+S00414,Mathematics,Domestic,Winter 2025
+S00415,Economics,Domestic,Fall 2025
+S00416,Mathematics,Domestic,Fall 2025
+S00417,Psychology,Unknown,Fall 2020
+S00418,Mathematics,Domestic,Fall 2025
+S00419,Biology,Domestic,Fall 2022
+S00420,English,International,Fall 2023
+S00421,Biology,Domestic,Fall 2025
+S00422,English,Domestic,Fall 2024
+S00423,Psychology,Domestic,Fall 2023
+S00424,History,International,Fall 2025
+S00425,Psychology,Domestic,Fall 2021
+S00426,Computer Science,Domestic,Fall 2023
+S00427,Biology,Domestic,Fall 2024
+S00428,Computer Science,Domestic,Fall 2021
+S00429,Mathematics,International,Fall 2021
+S00430,Psychology,International,Fall 2023
+S00431,Psychology,Domestic,Fall 2025
+S00432,Mathematics,Domestic,Fall 2024
+S00433,Mathematics,Domestic,Fall 2021
+S00434,Mathematics,Domestic,Fall 2025
+S00435,Psychology,Domestic,Fall 2024
+S00436,Statistics,Domestic,Fall 2022
+S00437,Economics,Domestic,Fall 2024
+S00438,Computer Science,Domestic,Fall 2021
+S00439,Biology,Domestic,Winter 2024
+S00440,Psychology,Domestic,Winter 2025
+S00441,Computer Science,Domestic,Fall 2025
+S00442,Economics,International,Fall 2020
+S00443,Biology,International,Fall 2021
+S00444,Economics,Domestic,Fall 2023
+S00445,Biology,Domestic,Fall 2025
+S00446,Economics,Domestic,Winter 2023
+S00447,Computer Science,Domestic,Fall 2022
+S00448,Computer Science,Domestic,Fall 2023
+S00449,History,Domestic,Winter 2026
+S00450,Psychology,Domestic,Fall 2022
+S00451,History,International,Winter 2023
+S00452,Statistics,International,Fall 2025
+S00453,English,International,Fall 2021
+S00454,Computer Science,Domestic,Fall 2022
+S00455,Biology,Domestic,Winter 2026
+S00456,Mathematics,Domestic,Fall 2022
+S00457,English,International,Fall 2021
+S00458,Psychology,Domestic,Winter 2023
+S00459,Computer Science,Domestic,Fall 2020
+S00460,Psychology,Domestic,Fall 2020
+S00461,English,Domestic,Fall 2021
+S00462,Psychology,Domestic,Fall 2022
+S00463,Economics,Domestic,Winter 2024
+S00464,Economics,Domestic,Fall 2021
+S00465,History,Domestic,Fall 2020
+S00466,Biology,Unknown,Winter 2023
+S00467,Statistics,Domestic,Winter 2025
+S00468,Psychology,International,Fall 2022
+S00469,Psychology,Domestic,Fall 2022
+S00470,Biology,Domestic,Fall 2025
+S00471,Economics,Domestic,Fall 2021
+S00472,Mathematics,Unknown,Fall 2024
+S00473,English,Domestic,Winter 2024
+S00474,Biology,International,Fall 2023
+S00475,History,Domestic,Fall 2020
+S00476,English,Domestic,Fall 2024
+S00477,Mathematics,Domestic,Fall 2022
+S00478,Statistics,Domestic,Fall 2023
+S00479,Computer Science,Domestic,Fall 2023
+S00480,Mathematics,Domestic,Fall 2022
+S00481,Psychology,Domestic,Fall 2025
+S00482,Psychology,Domestic,Fall 2023
+S00483,Economics,Domestic,Fall 2021
+S00484,Statistics,Domestic,Fall 2025
+S00485,Computer Science,Domestic,Fall 2023
+S00486,Mathematics,International,Fall 2023
+S00487,English,Domestic,Fall 2023
+S00488,Computer Science,Domestic,Fall 2020
+S00489,Mathematics,Domestic,Fall 2021
+S00490,History,Domestic,Fall 2024
+S00491,Biology,Domestic,Fall 2020
+S00492,History,International,Fall 2022
+S00493,Psychology,International,Fall 2024
+S00494,Mathematics,Unknown,Fall 2023
+S00495,Psychology,International,Fall 2022
+S00496,Mathematics,Domestic,Fall 2023
+S00497,Computer Science,Domestic,Fall 2025
+S00498,Biology,Domestic,Fall 2022
+S00499,Biology,International,Fall 2021
+S00500,English,International,Fall 2023
+S00501,English,Unknown,Fall 2021
+S00502,Computer Science,Domestic,Fall 2020
+S00503,English,International,Fall 2020
+S00504,Psychology,International,Fall 2023
+S00505,Economics,Domestic,Fall 2022
+S00506,Statistics,International,Fall 2023
+S00507,Computer Science,Domestic,Fall 2024
+S00508,English,Domestic,Winter 2023
+S00509,Statistics,Domestic,Fall 2025
+S00510,Biology,Domestic,Winter 2025
+S00511,Mathematics,Domestic,Fall 2022
+S00512,Mathematics,Domestic,Fall 2024
+S00513,Statistics,Domestic,Fall 2021
+S00514,Computer Science,Domestic,Fall 2022
+S00515,Computer Science,Domestic,Fall 2024
+S00516,Biology,Domestic,Fall 2023
+S00517,Economics,Domestic,Fall 2023
+S00518,Psychology,International,Fall 2022
+S00519,Economics,Domestic,Winter 2026
+S00520,Mathematics,Domestic,Fall 2021
+S00521,Biology,Domestic,Winter 2023
+S00522,Psychology,Unknown,Fall 2025
+S00523,Computer Science,Domestic,Fall 2023
+S00524,Psychology,Domestic,Fall 2024
+S00525,English,Domestic,Fall 2025
+S00526,Psychology,Domestic,Winter 2024
+S00527,Statistics,Domestic,Fall 2022
+S00528,Psychology,Domestic,Fall 2025
+S00529,Statistics,Domestic,Winter 2025
+S00530,Economics,International,Fall 2023
+S00531,Psychology,International,Fall 2023
+S00532,English,Domestic,Fall 2020
+S00533,Mathematics,Domestic,Fall 2024
+S00534,Computer Science,Domestic,Winter 2025
+S00535,English,Domestic,Fall 2023
+S00536,Statistics,Domestic,Winter 2025
+S00537,Psychology,Domestic,Fall 2020
+S00538,Computer Science,Domestic,Fall 2024
+S00539,Statistics,Domestic,Fall 2025
+S00540,Biology,Domestic,Fall 2021
+S00541,Biology,Domestic,Fall 2023
+S00542,Biology,Domestic,Fall 2023
+S00543,English,International,Fall 2022
+S00544,Statistics,International,Fall 2024
+S00545,Statistics,Domestic,Fall 2023
+S00546,Computer Science,Domestic,Fall 2023
+S00547,Economics,Unknown,Fall 2025
+S00548,Biology,Domestic,Fall 2024
+S00549,Biology,Domestic,Winter 2023
+S00550,Biology,Domestic,Fall 2024
+S00551,Economics,Domestic,Fall 2021
+S00552,Psychology,Domestic,Fall 2021
+S00553,Mathematics,Domestic,Fall 2025
+S00554,English,Domestic,Fall 2021
+S00555,Statistics,Domestic,Fall 2022
+S00556,Mathematics,International,Fall 2023
+S00557,Economics,Domestic,Fall 2025
+S00558,Computer Science,Domestic,Fall 2021
+S00559,Economics,Domestic,Fall 2022
+S00560,Biology,Domestic,Fall 2023
+S00561,Computer Science,Domestic,Fall 2023
+S00562,History,Domestic,Fall 2025
+S00563,Biology,Domestic,Fall 2022
+S00564,Psychology,Domestic,Fall 2023
+S00565,Psychology,Domestic,Fall 2023
+S00566,Mathematics,Domestic,Fall 2021
+S00567,Biology,Domestic,Fall 2024
+S00568,Psychology,International,Fall 2024
+S00569,Psychology,International,Fall 2020
+S00570,Psychology,International,Fall 2020
+S00571,Mathematics,International,Fall 2020
+S00572,Psychology,Domestic,Fall 2020
+S00573,Psychology,Domestic,Fall 2022
+S00574,Mathematics,Domestic,Fall 2021
+S00575,Economics,International,Fall 2023
+S00576,Economics,International,Fall 2022
+S00577,Psychology,International,Fall 2021
+S00578,Computer Science,Domestic,Fall 2025
+S00579,Mathematics,Domestic,Fall 2022
+S00580,Mathematics,Domestic,Fall 2023
+S00581,English,Domestic,Fall 2024
+S00582,History,International,Fall 2022
+S00583,Computer Science,Domestic,Fall 2022
+S00584,Economics,International,Fall 2023
+S00585,History,Domestic,Fall 2022
+S00586,Statistics,Domestic,Fall 2025
+S00587,Statistics,Domestic,Fall 2023
+S00588,English,International,Fall 2024
+S00589,Biology,International,Fall 2021
+S00590,English,International,Fall 2025
+S00591,Computer Science,Domestic,Fall 2025
+S00592,Economics,Domestic,Fall 2024
+S00593,Psychology,Domestic,Fall 2024
+S00594,Mathematics,Domestic,Fall 2020
+S00595,Biology,Domestic,Fall 2023
+S00596,English,Domestic,Fall 2020
+S00597,Computer Science,Domestic,Fall 2021
+S00598,Computer Science,International,Fall 2025
+S00599,Biology,Domestic,Fall 2021
+S00600,Psychology,Domestic,Fall 2023
+S00601,Psychology,International,Fall 2022
+S00602,Computer Science,Domestic,Fall 2021
+S00603,Psychology,Domestic,Winter 2023
+S00604,Economics,Domestic,Fall 2021
+S00605,Computer Science,Domestic,Fall 2025
+S00606,Mathematics,Domestic,Winter 2024
+S00607,Psychology,Domestic,Winter 2025
+S00608,Economics,International,Fall 2021
+S00609,Statistics,Domestic,Fall 2020
+S00610,Biology,Unknown,Fall 2025
+S00611,History,Domestic,Fall 2023
+S00612,Mathematics,Domestic,Fall 2020
+S00613,Biology,Domestic,Fall 2024
+S00614,Biology,Domestic,Fall 2020
+S00615,Biology,Domestic,Fall 2022
+S00616,Economics,Domestic,Fall 2022
+S00617,Biology,Domestic,Fall 2022
+S00618,Computer Science,Domestic,Fall 2025
+S00619,Economics,Domestic,Fall 2024
+S00620,Computer Science,Domestic,Fall 2021
+S00621,Psychology,Domestic,Winter 2025
+S00622,Mathematics,Domestic,Winter 2025
+S00623,Biology,International,Winter 2023
+S00624,Biology,Domestic,Fall 2024
+S00625,Computer Science,Domestic,Fall 2025
+S00626,Economics,Domestic,Fall 2025
+S00627,English,Domestic,Fall 2020
+S00628,English,Domestic,Fall 2022
+S00629,Psychology,Domestic,Fall 2025
+S00630,Psychology,Domestic,Winter 2023
+S00631,Economics,Domestic,Fall 2020
+S00632,Computer Science,International,Fall 2023
+S00633,Psychology,Domestic,Fall 2025
+S00634,Statistics,International,Fall 2023
+S00635,Mathematics,International,Fall 2024
+S00636,Psychology,Domestic,Winter 2026
+S00637,Computer Science,Domestic,Fall 2021
+S00638,English,Domestic,Fall 2022
+S00639,English,Domestic,Fall 2024
+S00640,Mathematics,International,Fall 2023
+S00641,Mathematics,International,Fall 2021
+S00642,Psychology,International,Fall 2023
+S00643,Computer Science,International,Fall 2020
+S00644,Economics,International,Fall 2020
+S00645,Mathematics,Domestic,Fall 2021
+S00646,Statistics,Domestic,Fall 2024
+S00647,Psychology,Domestic,Fall 2021
+S00648,Biology,Domestic,Fall 2021
+S00649,Mathematics,Domestic,Fall 2025
+S00650,Computer Science,International,Fall 2020
+S00651,Computer Science,Domestic,Fall 2024
+S00652,Statistics,Domestic,Fall 2021
+S00653,History,International,Fall 2021
+S00654,Biology,Domestic,Fall 2023
+S00655,Computer Science,Domestic,Winter 2025
+S00656,Statistics,Domestic,Fall 2025
+S00657,English,International,Fall 2023
+S00658,Economics,International,Fall 2021
+S00659,Statistics,Domestic,Fall 2025
+S00660,Biology,Domestic,Fall 2025
+S00661,Biology,International,Fall 2022
+S00662,Biology,Domestic,Fall 2022
+S00663,Economics,International,Winter 2024
+S00664,Computer Science,Domestic,Fall 2023
+S00665,Psychology,International,Fall 2024
+S00666,Computer Science,Domestic,Fall 2023
+S00667,Biology,Domestic,Fall 2023
+S00668,Computer Science,Domestic,Fall 2022
+S00669,Mathematics,Domestic,Fall 2025
+S00670,Mathematics,Domestic,Fall 2023
+S00671,Biology,Domestic,Fall 2021
+S00672,Economics,International,Fall 2025
+S00673,Mathematics,Domestic,Winter 2026
+S00674,Statistics,Domestic,Fall 2024
+S00675,Economics,International,Fall 2022
+S00676,Psychology,Domestic,Fall 2025
+S00677,Computer Science,Domestic,Fall 2023
+S00678,Computer Science,Unknown,Fall 2023
+S00679,Mathematics,Domestic,Fall 2022
+S00680,English,International,Fall 2023
+S00681,Statistics,Domestic,Fall 2025
+S00682,Statistics,International,Fall 2022
+S00683,History,Domestic,Winter 2025
+S00684,Psychology,Domestic,Fall 2025
+S00685,Mathematics,Domestic,Fall 2023
+S00686,Psychology,Domestic,Fall 2020
+S00687,History,Domestic,Winter 2026
+S00688,History,Domestic,Fall 2025
+S00689,Computer Science,Domestic,Fall 2025
+S00690,Computer Science,Domestic,Winter 2026
+S00691,Statistics,Domestic,Fall 2024
+S00692,Statistics,Unknown,Fall 2024
+S00693,Psychology,Domestic,Fall 2022
+S00694,Biology,International,Fall 2022
+S00695,Psychology,Domestic,Fall 2023
+S00696,Computer Science,Domestic,Winter 2025
+S00697,Statistics,Domestic,Fall 2020
+S00698,English,Domestic,Fall 2023
+S00699,Biology,International,Winter 2024
+S00700,English,Domestic,Fall 2021
+S00701,Mathematics,Domestic,Fall 2021
+S00702,Mathematics,Domestic,Fall 2024
+S00703,Economics,Domestic,Fall 2020
+S00704,Computer Science,Domestic,Fall 2020
+S00705,Computer Science,Domestic,Fall 2021
+S00706,English,Domestic,Fall 2020
+S00707,Mathematics,Domestic,Fall 2025
+S00708,Statistics,Domestic,Fall 2022
+S00709,Mathematics,Domestic,Fall 2023
+S00710,Economics,Domestic,Fall 2024
+S00711,History,Domestic,Fall 2023
+S00712,Psychology,Domestic,Fall 2025
+S00713,Economics,Domestic,Fall 2025
+S00714,English,Domestic,Fall 2022
+S00715,Economics,Unknown,Fall 2023
+S00716,Mathematics,International,Fall 2024
+S00717,Biology,Domestic,Fall 2020
+S00718,Computer Science,Domestic,Fall 2025
+S00719,Psychology,Domestic,Fall 2024
+S00720,English,International,Fall 2023
+S00721,Psychology,International,Fall 2020
+S00722,Computer Science,Domestic,Fall 2020
+S00723,Computer Science,Domestic,Fall 2025
+S00724,English,Domestic,Winter 2025
+S00725,Economics,Domestic,Fall 2024
+S00726,Economics,Domestic,Fall 2022
+S00727,English,Domestic,Fall 2022
+S00728,Mathematics,Domestic,Fall 2023
+S00729,Statistics,Domestic,Winter 2025
+S00730,Mathematics,Domestic,Fall 2025
+S00731,Mathematics,Domestic,Fall 2025
+S00732,Mathematics,Domestic,Fall 2021
+S00733,Statistics,International,Fall 2023
+S00734,Psychology,International,Fall 2020
+S00735,Economics,International,Fall 2023
+S00736,Computer Science,Domestic,Fall 2021
+S00737,Mathematics,Domestic,Fall 2022
+S00738,Computer Science,Domestic,Fall 2024
+S00739,Mathematics,Domestic,Winter 2024
+S00740,English,International,Fall 2022
+S00741,Computer Science,International,Fall 2020
+S00742,Mathematics,Domestic,Fall 2024
+S00743,Economics,International,Fall 2021
+S00744,Economics,Domestic,Fall 2025
+S00745,Computer Science,International,Winter 2024
+S00746,History,Domestic,Fall 2022
+S00747,Statistics,Domestic,Fall 2022
+S00748,Psychology,Domestic,Fall 2024
+S00749,Economics,Domestic,Fall 2023
+S00750,Mathematics,Domestic,Winter 2024
+S00751,Economics,Domestic,Winter 2026
+S00752,Economics,Domestic,Fall 2025
+S00753,Computer Science,Domestic,Fall 2021
+S00754,Psychology,International,Fall 2024
+S00755,Biology,Domestic,Fall 2021
+S00756,Economics,Domestic,Fall 2024
+S00757,Biology,Domestic,Fall 2021
+S00758,Mathematics,Domestic,Fall 2022
+S00759,Computer Science,International,Fall 2020
+S00760,Mathematics,Domestic,Fall 2024
+S00761,Mathematics,International,Fall 2021
+S00762,Mathematics,International,Fall 2022
+S00763,English,International,Fall 2023
+S00764,English,International,Fall 2020
+S00765,Mathematics,Domestic,Fall 2022
+S00766,Statistics,Unknown,Fall 2021
+S00767,Mathematics,Domestic,Fall 2025
+S00768,Statistics,Domestic,Winter 2026
+S00769,Psychology,Domestic,Fall 2021
+S00770,Computer Science,Domestic,Fall 2024
+S00771,History,Domestic,Fall 2022
+S00772,Statistics,Domestic,Fall 2021
+S00773,Computer Science,Domestic,Fall 2023
+S00774,English,Domestic,Fall 2021
+S00775,Statistics,Domestic,Fall 2023
+S00776,Psychology,Domestic,Fall 2022
+S00777,History,Domestic,Fall 2025
+S00778,History,Domestic,Fall 2021
+S00779,Computer Science,Domestic,Fall 2024
+S00780,Statistics,Domestic,Fall 2021
+S00781,Psychology,Domestic,Fall 2024
+S00782,Computer Science,Domestic,Fall 2020
+S00783,Statistics,Domestic,Winter 2023
+S00784,Psychology,Domestic,Fall 2021
+S00785,Economics,Domestic,Fall 2024
+S00786,Psychology,Domestic,Fall 2021
+S00787,Computer Science,Domestic,Fall 2020
+S00788,Mathematics,Domestic,Fall 2021
+S00789,Computer Science,International,Fall 2022
+S00790,Biology,Domestic,Fall 2024
+S00791,Computer Science,Domestic,Fall 2020
+S00792,Psychology,Domestic,Fall 2025
+S00793,Economics,Domestic,Fall 2025
+S00794,Psychology,Domestic,Fall 2020
+S00795,Biology,International,Fall 2024
+S00796,Computer Science,Domestic,Fall 2025
+S00797,English,International,Fall 2022
+S00798,Psychology,Domestic,Fall 2020
+S00799,Mathematics,International,Fall 2025
+S00800,Economics,Domestic,Winter 2025
+S00801,History,Domestic,Fall 2024
+S00802,Psychology,Domestic,Fall 2023
+S00803,Statistics,Unknown,Fall 2022
+S00804,English,Domestic,Fall 2024
+S00805,Computer Science,Domestic,Fall 2022
+S00806,Economics,Domestic,Fall 2024
+S00807,History,Domestic,Fall 2021
+S00808,Computer Science,Domestic,Fall 2024
+S00809,Economics,International,Fall 2022
+S00810,History,Domestic,Fall 2023
+S00811,English,Domestic,Fall 2021
+S00812,Mathematics,Domestic,Fall 2023
+S00813,Statistics,Domestic,Fall 2023
+S00814,Biology,Domestic,Winter 2025
+S00815,Psychology,Domestic,Winter 2026
+S00816,Biology,International,Fall 2020
+S00817,English,Domestic,Fall 2024
+S00818,Statistics,International,Fall 2023
+S00819,Psychology,Domestic,Fall 2022
+S00820,Biology,Domestic,Fall 2022
+S00821,Psychology,Domestic,Fall 2022
+S00822,Computer Science,Domestic,Fall 2024
+S00823,Psychology,Domestic,Fall 2024
+S00824,English,Domestic,Fall 2021
+S00825,Psychology,Domestic,Winter 2025
+S00826,Economics,Domestic,Fall 2024
+S00827,Biology,Domestic,Fall 2023
+S00828,History,International,Fall 2020
+S00829,English,Domestic,Winter 2025
+S00830,Computer Science,Domestic,Fall 2025
+S00831,English,International,Fall 2022
+S00832,Mathematics,Domestic,Fall 2024
+S00833,Statistics,Domestic,Fall 2021
+S00834,Biology,Domestic,Fall 2025
+S00835,Mathematics,Domestic,Fall 2023
+S00836,English,Domestic,Fall 2024
+S00837,Biology,Domestic,Fall 2025
+S00838,Statistics,Domestic,Fall 2020
+S00839,Biology,Domestic,Fall 2024
+S00840,Psychology,Unknown,Fall 2025
+S00841,Economics,Domestic,Fall 2021
+S00842,Mathematics,International,Fall 2021
+S00843,Mathematics,Domestic,Fall 2024
+S00844,Economics,Domestic,Fall 2023
+S00845,Economics,Domestic,Fall 2021
+S00846,Psychology,Domestic,Winter 2025
+S00847,Biology,International,Fall 2022
+S00848,Psychology,International,Fall 2020
+S00849,Biology,Domestic,Fall 2025
+S00850,Psychology,Domestic,Fall 2024
+S00851,History,Domestic,Fall 2024
+S00852,Mathematics,Domestic,Fall 2024
+S00853,Biology,Domestic,Fall 2022
+S00854,Mathematics,Domestic,Fall 2023
+S00855,Computer Science,Domestic,Fall 2021
+S00856,Economics,Domestic,Fall 2025
+S00857,Statistics,Unknown,Fall 2023
+S00858,Biology,Domestic,Fall 2025
+S00859,Computer Science,Domestic,Fall 2023
+S00860,Mathematics,Domestic,Fall 2022
+S00861,Psychology,Domestic,Fall 2023
+S00862,Mathematics,International,Fall 2022
+S00863,Computer Science,International,Fall 2021
+S00864,Statistics,Domestic,Fall 2025
+S00865,Psychology,International,Fall 2025
+S00866,Computer Science,Domestic,Fall 2023
+S00867,Computer Science,Domestic,Fall 2020
+S00868,Economics,Domestic,Fall 2020
+S00869,Biology,Domestic,Fall 2020
+S00870,History,Domestic,Fall 2024
+S00871,Statistics,Domestic,Fall 2023
+S00872,Biology,International,Winter 2025
+S00873,Biology,Unknown,Fall 2022
+S00874,Computer Science,Domestic,Fall 2022
+S00875,Psychology,International,Fall 2020
+S00876,Biology,Domestic,Fall 2022
+S00877,Psychology,Domestic,Fall 2020
+S00878,Biology,Unknown,Fall 2024
+S00879,Psychology,International,Fall 2022
+S00880,Economics,Domestic,Fall 2021
+S00881,Biology,Unknown,Fall 2025
+S00882,Economics,International,Fall 2020
+S00883,Psychology,Domestic,Fall 2022
+S00884,English,Domestic,Fall 2025
+S00885,Mathematics,Domestic,Winter 2024
+S00886,Computer Science,Unknown,Fall 2023
+S00887,Economics,Domestic,Fall 2020
+S00888,History,Domestic,Fall 2023
+S00889,Mathematics,Domestic,Fall 2021
+S00890,Economics,Domestic,Fall 2023
+S00891,Statistics,Domestic,Fall 2023
+S00892,Psychology,Domestic,Fall 2022
+S00893,Statistics,Domestic,Fall 2022
+S00894,Biology,Domestic,Fall 2023
+S00895,Economics,International,Fall 2021
+S00896,Psychology,Domestic,Fall 2021
+S00897,English,International,Fall 2025
+S00898,Psychology,Domestic,Fall 2023
+S00899,History,Domestic,Fall 2023
+S00900,Mathematics,International,Fall 2022
+S00901,Biology,Domestic,Fall 2021
+S00902,Mathematics,Unknown,Fall 2020
+S00903,Biology,International,Fall 2023
+S00904,History,Domestic,Fall 2024
+S00905,Mathematics,Domestic,Fall 2022
+S00906,Computer Science,International,Fall 2022
+S00907,Biology,Domestic,Fall 2022
+S00908,Computer Science,International,Fall 2024
+S00909,Mathematics,Domestic,Fall 2025
+S00910,Statistics,Domestic,Fall 2024
+S00911,English,Domestic,Fall 2022
+S00912,Biology,Domestic,Fall 2025
+S00913,Biology,Domestic,Fall 2025
+S00914,Computer Science,Domestic,Fall 2022
+S00915,Economics,Domestic,Fall 2025
+S00916,Biology,Domestic,Fall 2023
+S00917,Computer Science,Domestic,Fall 2025
+S00918,Economics,Domestic,Fall 2021
+S00919,English,Domestic,Fall 2021
+S00920,Computer Science,Domestic,Fall 2023
+S00921,Computer Science,International,Fall 2022
+S00922,Mathematics,Domestic,Fall 2025
+S00923,Psychology,Domestic,Fall 2023
+S00924,Psychology,Domestic,Fall 2021
+S00925,Statistics,Domestic,Fall 2021
+S00926,Biology,Domestic,Fall 2025
+S00927,English,International,Fall 2021
+S00928,Psychology,Domestic,Fall 2023
+S00929,Biology,Domestic,Fall 2025
+S00930,Statistics,Domestic,Fall 2023
+S00931,Psychology,Domestic,Fall 2021
+S00932,Psychology,Unknown,Fall 2024
+S00933,Biology,Domestic,Fall 2021
+S00934,Statistics,Domestic,Fall 2025
+S00935,Economics,Domestic,Winter 2025
+S00936,Psychology,Domestic,Fall 2024
+S00937,Economics,International,Fall 2021
+S00938,Statistics,Domestic,Winter 2023
+S00939,Biology,Domestic,Fall 2021
+S00940,Biology,Domestic,Fall 2023
+S00941,Psychology,Domestic,Fall 2024
+S00942,Psychology,Domestic,Fall 2023
+S00943,Statistics,Domestic,Fall 2022
+S00944,Computer Science,International,Fall 2024
+S00945,Biology,Domestic,Fall 2025
+S00946,Statistics,Unknown,Fall 2021
+S00947,Statistics,Domestic,Fall 2025
+S00948,Computer Science,Domestic,Fall 2025
+S00949,English,Domestic,Fall 2020
+S00950,Biology,Domestic,Winter 2025
+S00951,Statistics,International,Fall 2024
+S00952,Mathematics,Domestic,Fall 2020
+S00953,Mathematics,Domestic,Fall 2022
+S00954,Biology,International,Fall 2025
+S00955,History,Domestic,Fall 2022
+S00956,English,Unknown,Fall 2021
+S00957,Computer Science,Domestic,Fall 2022
+S00958,Psychology,International,Fall 2025
+S00959,Psychology,Domestic,Fall 2023
+S00960,Statistics,Domestic,Fall 2021
+S00961,Computer Science,Domestic,Fall 2023
+S00962,History,Domestic,Fall 2024
+S00963,History,Domestic,Fall 2022
+S00964,Mathematics,Domestic,Fall 2025
+S00965,Computer Science,Domestic,Fall 2025
+S00966,Economics,Domestic,Fall 2021
+S00967,Biology,Unknown,Fall 2025
+S00968,Mathematics,International,Fall 2025
+S00969,Psychology,Unknown,Fall 2022
+S00970,Economics,International,Fall 2024
+S00971,Statistics,Domestic,Fall 2022
+S00972,English,Domestic,Winter 2026
+S00973,Computer Science,International,Fall 2023
+S00974,Statistics,Unknown,Fall 2020
+S00975,Biology,Domestic,Fall 2020
+S00976,Statistics,Domestic,Fall 2024
+S00977,Mathematics,Domestic,Fall 2025
+S00978,Statistics,Domestic,Fall 2025
+S00979,Psychology,Domestic,Winter 2023
+S00980,Computer Science,Domestic,Fall 2021
+S00981,Mathematics,Domestic,Fall 2020
+S00982,Computer Science,Domestic,Fall 2022
+S00983,Biology,Domestic,Fall 2020
+S00984,Psychology,Domestic,Fall 2024
+S00985,Statistics,Domestic,Fall 2023
+S00986,Biology,Domestic,Fall 2025
+S00987,Statistics,International,Fall 2022
+S00988,Computer Science,International,Fall 2021
+S00989,Mathematics,Domestic,Fall 2025
+S00990,Psychology,Unknown,Fall 2021
+S00991,Psychology,Domestic,Fall 2023
+S00992,History,International,Fall 2023
+S00993,Economics,International,Fall 2022
+S00994,Computer Science,Domestic,Fall 2020
+S00995,Mathematics,Domestic,Fall 2022
+S00996,English,Unknown,Fall 2023
+S00997,Statistics,Domestic,Fall 2025
+S00998,Mathematics,Domestic,Fall 2021
+S00999,Statistics,International,Fall 2021
+S01000,Computer Science,Domestic,Fall 2023
+S01001,Mathematics,Domestic,Fall 2020
+S01002,Statistics,Domestic,Fall 2025
+S01003,Computer Science,Domestic,Fall 2024
+S01004,English,Unknown,Fall 2022
+S01005,Mathematics,International,Fall 2023
+S01006,Mathematics,Domestic,Fall 2024
+S01007,Economics,Domestic,Fall 2024
+S01008,Statistics,International,Fall 2022
+S01009,Statistics,Domestic,Fall 2023
+S01010,Psychology,Domestic,Fall 2020
+S01011,Psychology,Domestic,Fall 2023
+S01012,Psychology,International,Fall 2024
+S01013,Mathematics,Domestic,Fall 2023
+S01014,Psychology,Domestic,Fall 2021
+S01015,Economics,International,Fall 2020
+S01016,Mathematics,International,Fall 2024
+S01017,English,Domestic,Fall 2022
+S01018,Economics,Domestic,Fall 2024
+S01019,Computer Science,Domestic,Fall 2021
+S01020,Mathematics,Domestic,Fall 2025
+S01021,Computer Science,Domestic,Fall 2020
+S01022,Psychology,Domestic,Winter 2023
+S01023,Statistics,Domestic,Winter 2025
+S01024,Biology,International,Fall 2022
+S01025,Statistics,International,Fall 2021
+S01026,Statistics,Domestic,Fall 2024
+S01027,Biology,Domestic,Fall 2020
+S01028,Statistics,Domestic,Fall 2021
+S01029,Psychology,Domestic,Fall 2024
+S01030,Mathematics,International,Fall 2023
+S01031,Computer Science,Domestic,Fall 2021
+S01032,Mathematics,International,Fall 2021
+S01033,Computer Science,Domestic,Fall 2020
+S01034,Psychology,Domestic,Fall 2021
+S01035,Statistics,Domestic,Fall 2024
+S01036,Psychology,Domestic,Fall 2024
+S01037,Biology,Unknown,Fall 2022
+S01038,Mathematics,Domestic,Winter 2023
+S01039,English,Unknown,Fall 2021
+S01040,Psychology,Domestic,Fall 2022
+S01041,Psychology,International,Fall 2022
+S01042,Computer Science,Domestic,Fall 2023
+S01043,Statistics,Domestic,Fall 2021
+S01044,English,Unknown,Fall 2024
+S01045,Psychology,International,Fall 2021
+S01046,Economics,Domestic,Fall 2021
+S01047,Economics,Domestic,Fall 2022
+S01048,English,International,Fall 2020
+S01049,Biology,Domestic,Fall 2021
+S01050,Economics,Unknown,Fall 2025
+S01051,Statistics,Domestic,Fall 2021
+S01052,Mathematics,Domestic,Fall 2025
+S01053,Statistics,International,Fall 2024
+S01054,Computer Science,Domestic,Winter 2025
+S01055,English,International,Fall 2024
+S01056,Psychology,Domestic,Fall 2020
+S01057,Mathematics,Domestic,Fall 2023
+S01058,Psychology,Domestic,Fall 2023
+S01059,Economics,International,Fall 2023
+S01060,Biology,Domestic,Fall 2023
+S01061,History,International,Winter 2024
+S01062,Statistics,International,Fall 2022
+S01063,Mathematics,Domestic,Fall 2022
+S01064,Psychology,Domestic,Fall 2023
+S01065,Psychology,Domestic,Fall 2022
+S01066,English,Unknown,Fall 2021
+S01067,Statistics,International,Fall 2021
+S01068,Economics,Domestic,Fall 2023
+S01069,Computer Science,International,Fall 2023
+S01070,Mathematics,Domestic,Fall 2021
+S01071,Mathematics,Domestic,Fall 2023
+S01072,Biology,Domestic,Fall 2023
+S01073,Economics,Unknown,Fall 2025
+S01074,Computer Science,Domestic,Fall 2023
+S01075,Biology,Domestic,Fall 2025
+S01076,English,Domestic,Fall 2025
+S01077,Computer Science,Domestic,Fall 2022
+S01078,Mathematics,Domestic,Fall 2023
+S01079,Biology,Unknown,Fall 2022
+S01080,Mathematics,Domestic,Fall 2021
+S01081,Economics,Domestic,Fall 2020
+S01082,Biology,Unknown,Fall 2020
+S01083,Mathematics,Domestic,Fall 2023
+S01084,History,Domestic,Fall 2023
+S01085,Biology,Domestic,Fall 2021
+S01086,Biology,Domestic,Fall 2024
+S01087,Computer Science,International,Winter 2024
+S01088,History,Domestic,Winter 2024
+S01089,Psychology,Domestic,Fall 2020
+S01090,English,Domestic,Fall 2024
+S01091,English,Domestic,Fall 2025
+S01092,Statistics,Domestic,Winter 2025
+S01093,Mathematics,Domestic,Fall 2024
+S01094,Economics,Domestic,Fall 2023
+S01095,Economics,Domestic,Fall 2020
+S01096,Mathematics,Domestic,Fall 2021
+S01097,History,Domestic,Fall 2023
+S01098,English,Domestic,Fall 2024
+S01099,Economics,Domestic,Fall 2025
+S01100,English,Domestic,Fall 2024
+S01101,Biology,International,Fall 2021
+S01102,Mathematics,Domestic,Fall 2020
+S01103,Computer Science,Domestic,Fall 2022
+S01104,Mathematics,International,Fall 2024
+S01105,English,International,Fall 2024
+S01106,Statistics,Domestic,Fall 2021
+S01107,Biology,International,Fall 2024
+S01108,Biology,Domestic,Fall 2024
+S01109,Economics,Domestic,Fall 2022
+S01110,Economics,International,Fall 2024
+S01111,Psychology,Domestic,Fall 2022
+S01112,Psychology,International,Fall 2025
+S01113,Biology,Domestic,Fall 2022
+S01114,Computer Science,International,Fall 2025
+S01115,Statistics,International,Fall 2022
+S01116,History,Domestic,Fall 2025
+S01117,Mathematics,Domestic,Fall 2020
+S01118,Mathematics,Domestic,Fall 2023
+S01119,Psychology,Unknown,Fall 2022
+S01120,Psychology,International,Winter 2024
+S01121,Computer Science,Domestic,Fall 2023
+S01122,Computer Science,Domestic,Fall 2024
+S01123,Mathematics,Domestic,Fall 2024
+S01124,Biology,Domestic,Fall 2025
+S01125,English,Domestic,Fall 2025
+S01126,Psychology,Domestic,Winter 2024
+S01127,Economics,Domestic,Fall 2025
+S01128,Computer Science,Domestic,Fall 2024
+S01129,English,Domestic,Fall 2025
+S01130,Computer Science,Domestic,Winter 2026
+S01131,Mathematics,International,Fall 2025
+S01132,Mathematics,Domestic,Fall 2024
+S01133,Psychology,International,Fall 2025
+S01134,Psychology,Domestic,Fall 2023
+S01135,Psychology,Domestic,Fall 2025
+S01136,Mathematics,International,Fall 2023
+S01137,Computer Science,Domestic,Fall 2025
+S01138,Computer Science,Domestic,Fall 2024
+S01139,Economics,Unknown,Fall 2024
+S01140,History,Domestic,Fall 2024
+S01141,Psychology,International,Fall 2022
+S01142,Computer Science,Domestic,Fall 2025
+S01143,Statistics,Domestic,Fall 2020
+S01144,English,Domestic,Fall 2021
+S01145,Biology,International,Fall 2021
+S01146,Biology,Domestic,Winter 2024
+S01147,Biology,Domestic,Fall 2023
+S01148,Mathematics,International,Fall 2025
+S01149,Mathematics,Domestic,Fall 2021
+S01150,Computer Science,Domestic,Fall 2021
+S01151,Computer Science,Domestic,Fall 2025
+S01152,Economics,Domestic,Fall 2022
+S01153,History,Domestic,Fall 2023
+S01154,Psychology,International,Fall 2020
+S01155,Psychology,Domestic,Fall 2025
+S01156,Psychology,Domestic,Fall 2021
+S01157,Psychology,Domestic,Fall 2023
+S01158,Economics,Domestic,Fall 2024
+S01159,Psychology,Domestic,Winter 2024
+S01160,Mathematics,Domestic,Fall 2025
+S01161,Economics,Domestic,Fall 2020
+S01162,Mathematics,Domestic,Fall 2023
+S01163,Computer Science,Domestic,Winter 2026
+S01164,English,Domestic,Fall 2020
+S01165,Biology,Domestic,Fall 2022
+S01166,Mathematics,Unknown,Fall 2021
+S01167,Psychology,Domestic,Fall 2023
+S01168,Economics,Domestic,Fall 2022
+S01169,English,International,Fall 2025
+S01170,Biology,International,Fall 2024
+S01171,Statistics,Domestic,Fall 2023
+S01172,Economics,Domestic,Fall 2023
+S01173,Economics,Domestic,Fall 2020
+S01174,English,Unknown,Fall 2021
+S01175,Economics,Domestic,Fall 2025
+S01176,Psychology,Domestic,Fall 2025
+S01177,Computer Science,Domestic,Fall 2022
+S01178,Mathematics,Domestic,Fall 2025
+S01179,Psychology,Domestic,Winter 2025
+S01180,English,Domestic,Winter 2025
+S01181,English,Domestic,Fall 2023
+S01182,Psychology,International,Fall 2025
+S01183,Computer Science,International,Fall 2021
+S01184,Statistics,International,Fall 2020
+S01185,Statistics,Domestic,Fall 2025
+S01186,Statistics,Domestic,Fall 2024
+S01187,Mathematics,Domestic,Fall 2021
+S01188,Economics,Unknown,Fall 2024
+S01189,History,Domestic,Fall 2020
+S01190,Biology,International,Fall 2023
+S01191,Economics,Domestic,Winter 2025
+S01192,Biology,Domestic,Fall 2025
+S01193,Computer Science,Domestic,Fall 2025
+S01194,Psychology,Unknown,Fall 2022
+S01195,Economics,International,Fall 2024
+S01196,Economics,International,Fall 2024
+S01197,Biology,International,Fall 2024
+S01198,Biology,Domestic,Fall 2025
+S01199,Biology,Domestic,Fall 2024
+S01200,Mathematics,Unknown,Fall 2025
+S01201,Statistics,Domestic,Fall 2025
+S01202,Computer Science,International,Fall 2020
+S01203,Statistics,Domestic,Fall 2022
+S01204,Psychology,Domestic,Fall 2022
+S01205,Mathematics,Domestic,Fall 2020
+S01206,Mathematics,Domestic,Fall 2021
+S01207,Psychology,International,Fall 2022
+S01208,Psychology,Domestic,Winter 2023
+S01209,Computer Science,International,Fall 2024
+S01210,Economics,Domestic,Fall 2020
+S01211,Statistics,Domestic,Fall 2023
+S01212,Economics,Domestic,Fall 2024
+S01213,Computer Science,International,Fall 2024
+S01214,Computer Science,Domestic,Fall 2024
+S01215,Statistics,Domestic,Fall 2023
+S01216,Statistics,Domestic,Fall 2024
+S01217,Biology,Domestic,Fall 2025
+S01218,Biology,Domestic,Winter 2024
+S01219,History,Domestic,Fall 2025
+S01220,Computer Science,Domestic,Winter 2026
+S01221,Statistics,Domestic,Fall 2024
+S01222,Biology,Domestic,Fall 2022
+S01223,Statistics,Domestic,Fall 2021
+S01224,Economics,Domestic,Winter 2026
+S01225,Psychology,Domestic,Fall 2020
+S01226,Computer Science,International,Winter 2026
+S01227,Psychology,Domestic,Fall 2025
+S01228,Biology,Domestic,Fall 2023
+S01229,Economics,International,Fall 2021
+S01230,Biology,Domestic,Fall 2021
+S01231,Computer Science,Domestic,Fall 2020
+S01232,History,Domestic,Fall 2023
+S01233,English,Domestic,Fall 2023
+S01234,Economics,Domestic,Fall 2023
+S01235,Economics,Domestic,Fall 2024
+S01236,Economics,Domestic,Fall 2023
+S01237,Biology,Domestic,Fall 2023
+S01238,History,Domestic,Winter 2023
+S01239,Economics,International,Fall 2024
+S01240,Economics,Domestic,Fall 2021
+S01241,Mathematics,Domestic,Fall 2024
+S01242,Computer Science,Domestic,Fall 2023
+S01243,Mathematics,Domestic,Winter 2024
+S01244,English,Domestic,Winter 2024
+S01245,Mathematics,Domestic,Fall 2022
+S01246,English,International,Winter 2025
+S01247,Psychology,Domestic,Winter 2024
+S01248,Biology,Domestic,Fall 2021
+S01249,Statistics,Domestic,Fall 2024
+S01250,Computer Science,Domestic,Fall 2020
+S01251,Psychology,Domestic,Fall 2024
+S01252,Biology,International,Fall 2024
+S01253,English,Domestic,Fall 2020
+S01254,Economics,Unknown,Fall 2025
+S01255,History,International,Fall 2024
+S01256,Statistics,Domestic,Fall 2025
+S01257,Biology,Domestic,Fall 2023
+S01258,Psychology,Domestic,Fall 2024
+S01259,Statistics,Domestic,Winter 2026
+S01260,Statistics,Domestic,Fall 2020
+S01261,Psychology,Domestic,Fall 2022
+S01262,Computer Science,International,Fall 2024
+S01263,Economics,International,Fall 2021
+S01264,Economics,Domestic,Fall 2020
+S01265,Psychology,Domestic,Fall 2024
+S01266,Biology,Domestic,Fall 2021
+S01267,Psychology,Domestic,Winter 2026
+S01268,Computer Science,Domestic,Fall 2022
+S01269,Statistics,International,Fall 2022
+S01270,Biology,Domestic,Fall 2021
+S01271,Biology,Domestic,Fall 2021
+S01272,Economics,Domestic,Fall 2021
+S01273,Computer Science,Domestic,Fall 2020
+S01274,Biology,Domestic,Fall 2020
+S01275,Statistics,Domestic,Fall 2020
+S01276,Computer Science,Domestic,Fall 2022
+S01277,Psychology,Domestic,Fall 2022
+S01278,Psychology,Domestic,Fall 2022
+S01279,Statistics,Domestic,Fall 2025
+S01280,History,Domestic,Fall 2024
+S01281,Computer Science,Domestic,Fall 2025
+S01282,Computer Science,Domestic,Fall 2021
+S01283,English,Domestic,Fall 2024
+S01284,Economics,Domestic,Fall 2020
+S01285,Psychology,Unknown,Fall 2021
+S01286,Biology,Domestic,Fall 2020
+S01287,Biology,Domestic,Fall 2025
+S01288,Psychology,Domestic,Fall 2022
+S01289,Biology,Domestic,Fall 2024
+S01290,English,Domestic,Fall 2023
+S01291,Biology,Domestic,Fall 2024
+S01292,Computer Science,International,Fall 2024
+S01293,Computer Science,International,Fall 2025
+S01294,Psychology,Domestic,Fall 2020
+S01295,Computer Science,Domestic,Winter 2024
+S01296,Psychology,Domestic,Fall 2025
+S01297,Biology,Domestic,Fall 2024
+S01298,Statistics,Domestic,Fall 2023
+S01299,Psychology,Domestic,Winter 2023
+S01300,Computer Science,Domestic,Fall 2025
+S01301,Computer Science,Domestic,Fall 2024
+S01302,Computer Science,International,Fall 2021
+S01303,Psychology,Domestic,Winter 2023
+S01304,Mathematics,Domestic,Fall 2021
+S01305,Psychology,Domestic,Fall 2021
+S01306,Computer Science,Domestic,Winter 2024
+S01307,Mathematics,Domestic,Fall 2023
+S01308,History,Domestic,Fall 2025
+S01309,Mathematics,Domestic,Fall 2024
+S01310,English,Domestic,Fall 2021
+S01311,Computer Science,Domestic,Fall 2024
+S01312,Statistics,Domestic,Winter 2023
+S01313,Biology,Domestic,Fall 2020
+S01314,English,Domestic,Fall 2020
+S01315,Mathematics,Domestic,Fall 2022
+S01316,Mathematics,Domestic,Fall 2020
+S01317,English,Domestic,Fall 2021
+S01318,Biology,Domestic,Fall 2020
+S01319,Computer Science,Domestic,Fall 2022
+S01320,Mathematics,Domestic,Fall 2025
+S01321,Computer Science,Domestic,Fall 2020
+S01322,Mathematics,Domestic,Fall 2024
+S01323,History,International,Winter 2025
+S01324,Computer Science,International,Fall 2025
+S01325,Biology,Domestic,Fall 2021
+S01326,English,Domestic,Winter 2023
+S01327,English,International,Fall 2021
+S01328,Computer Science,Domestic,Winter 2023
+S01329,Biology,International,Fall 2020
+S01330,Mathematics,Domestic,Fall 2023
+S01331,Mathematics,Domestic,Fall 2022
+S01332,Computer Science,Domestic,Winter 2026
+S01333,Economics,International,Fall 2023
+S01334,Computer Science,Domestic,Fall 2023
+S01335,Economics,Domestic,Fall 2025
+S01336,Statistics,Domestic,Fall 2024
+S01337,Psychology,Domestic,Fall 2022
+S01338,Psychology,International,Winter 2025
+S01339,Computer Science,International,Fall 2024
+S01340,Statistics,Domestic,Fall 2020
+S01341,Biology,Domestic,Fall 2021
+S01342,History,Domestic,Fall 2021
+S01343,History,Domestic,Fall 2023
+S01344,Mathematics,Domestic,Fall 2024
+S01345,Computer Science,Domestic,Winter 2023
+S01346,Psychology,Domestic,Fall 2023
+S01347,English,Domestic,Fall 2025
+S01348,Psychology,International,Fall 2024
+S01349,Computer Science,International,Fall 2023
+S01350,Computer Science,Domestic,Fall 2020
+S01351,Mathematics,Domestic,Fall 2021
+S01352,Biology,Domestic,Fall 2025
+S01353,Economics,Domestic,Fall 2023
+S01354,Mathematics,Domestic,Fall 2025
+S01355,Economics,Domestic,Fall 2023
+S01356,English,Domestic,Fall 2024
+S01357,Psychology,Domestic,Fall 2021
+S01358,Mathematics,Domestic,Fall 2022
+S01359,Computer Science,Domestic,Fall 2023
+S01360,Mathematics,International,Fall 2021
+S01361,Computer Science,International,Winter 2025
+S01362,Biology,Domestic,Fall 2023
+S01363,Economics,Domestic,Fall 2024
+S01364,Computer Science,International,Fall 2023
+S01365,Biology,International,Fall 2022
+S01366,History,Domestic,Fall 2021
+S01367,Biology,Domestic,Fall 2024
+S01368,Psychology,Domestic,Winter 2025
+S01369,English,Domestic,Fall 2024
+S01370,Statistics,Domestic,Fall 2022
+S01371,Economics,Domestic,Fall 2022
+S01372,Psychology,Domestic,Winter 2025
+S01373,Economics,Domestic,Fall 2025
+S01374,Economics,Unknown,Fall 2023
+S01375,Computer Science,Domestic,Fall 2022
+S01376,Statistics,International,Fall 2020
+S01377,Psychology,International,Fall 2020
+S01378,Mathematics,Domestic,Winter 2025
+S01379,English,Domestic,Fall 2022
+S01380,History,Domestic,Fall 2022
+S01381,Psychology,Domestic,Fall 2025
+S01382,Statistics,Domestic,Fall 2025
+S01383,Computer Science,Domestic,Fall 2024
+S01384,Psychology,Domestic,Fall 2023
+S01385,Biology,Domestic,Fall 2023
+S01386,Economics,Domestic,Fall 2022
+S01387,Mathematics,International,Fall 2024
+S01388,Computer Science,International,Fall 2024
+S01389,Psychology,Domestic,Fall 2020
+S01390,Economics,International,Fall 2025
+S01391,Psychology,Domestic,Fall 2022
+S01392,Statistics,Domestic,Fall 2020
+S01393,Statistics,Domestic,Fall 2020
+S01394,Economics,Domestic,Fall 2022
+S01395,Psychology,Domestic,Fall 2024
+S01396,Psychology,Domestic,Fall 2025
+S01397,Statistics,Domestic,Fall 2024
+S01398,Computer Science,Domestic,Fall 2021
+S01399,English,Domestic,Fall 2022
+S01400,English,Domestic,Fall 2023
+S01401,English,Domestic,Fall 2025
+S01402,Biology,International,Winter 2025
+S01403,Biology,Domestic,Fall 2025
+S01404,English,Domestic,Fall 2025
+S01405,Psychology,International,Fall 2022
+S01406,English,Domestic,Fall 2021
+S01407,Computer Science,Domestic,Fall 2020
+S01408,Computer Science,Domestic,Winter 2025
+S01409,Psychology,Domestic,Fall 2020
+S01410,Mathematics,Domestic,Fall 2020
+S01411,Psychology,Domestic,Fall 2024
+S01412,Economics,Unknown,Fall 2021
+S01413,Mathematics,Domestic,Fall 2024
+S01414,Psychology,Domestic,Fall 2025
+S01415,Psychology,Domestic,Fall 2020
+S01416,Mathematics,International,Fall 2021
+S01417,Mathematics,Domestic,Fall 2020
+S01418,Mathematics,Unknown,Fall 2024
+S01419,Statistics,Domestic,Fall 2022
+S01420,History,Domestic,Fall 2020
+S01421,Psychology,Domestic,Fall 2021
+S01422,Statistics,Domestic,Fall 2020
+S01423,Statistics,Domestic,Winter 2024
+S01424,English,International,Fall 2022
+S01425,History,Unknown,Winter 2025
+S01426,Economics,Domestic,Fall 2024
+S01427,Computer Science,Domestic,Fall 2024
+S01428,Psychology,Domestic,Winter 2026
+S01429,Mathematics,Domestic,Fall 2021
+S01430,Biology,Domestic,Winter 2023
+S01431,Psychology,Domestic,Fall 2024
+S01432,Statistics,Domestic,Winter 2024
+S01433,Computer Science,Domestic,Fall 2024
+S01434,Computer Science,Domestic,Fall 2024
+S01435,Economics,Domestic,Fall 2020
+S01436,Mathematics,Domestic,Fall 2022
+S01437,Biology,Domestic,Fall 2024
+S01438,Biology,Domestic,Fall 2024
+S01439,Biology,International,Fall 2025
+S01440,Biology,Domestic,Fall 2020
+S01441,Biology,Unknown,Fall 2020
+S01442,Statistics,Domestic,Winter 2023
+S01443,Biology,Unknown,Fall 2023
+S01444,Economics,Domestic,Fall 2023
+S01445,Economics,Domestic,Fall 2021
+S01446,Mathematics,Domestic,Fall 2024
+S01447,Statistics,Domestic,Fall 2020
+S01448,Statistics,Domestic,Fall 2025
+S01449,Statistics,Domestic,Fall 2022
+S01450,Economics,Unknown,Fall 2024
+S01451,Mathematics,Domestic,Fall 2020
+S01452,Biology,Domestic,Fall 2024
+S01453,Economics,Domestic,Fall 2024
+S01454,Computer Science,Domestic,Fall 2022
+S01455,Biology,Domestic,Fall 2021
+S01456,History,Domestic,Fall 2022
+S01457,Computer Science,Domestic,Fall 2025
+S01458,History,Unknown,Fall 2020
+S01459,Psychology,Domestic,Fall 2025
+S01460,Economics,Domestic,Fall 2022
+S01461,Computer Science,International,Fall 2022
+S01462,Biology,Domestic,Winter 2023
+S01463,Biology,International,Fall 2024
+S01464,Biology,Domestic,Fall 2024
+S01465,Psychology,International,Fall 2024
+S01466,Economics,Domestic,Fall 2023
+S01467,Mathematics,Domestic,Fall 2020
+S01468,Psychology,Domestic,Fall 2024
+S01469,Computer Science,Domestic,Fall 2025
+S01470,Computer Science,Domestic,Fall 2022
+S01471,Computer Science,International,Fall 2021
+S01472,Biology,Domestic,Fall 2022
+S01473,Computer Science,Domestic,Fall 2020
+S01474,Economics,International,Winter 2025
+S01475,Biology,International,Fall 2025
+S01476,Economics,International,Fall 2020
+S01477,English,International,Fall 2024
+S01478,Economics,Domestic,Fall 2021
+S01479,History,Domestic,Fall 2025
+S01480,Economics,International,Fall 2020
+S01481,Psychology,International,Fall 2024
+S01482,Computer Science,Domestic,Fall 2021
+S01483,Economics,Domestic,Fall 2021
+S01484,Statistics,Domestic,Fall 2025
+S01485,English,Domestic,Fall 2025
+S01486,Statistics,Unknown,Fall 2022
+S01487,Psychology,International,Fall 2024
+S01488,Mathematics,Domestic,Fall 2024
+S01489,English,Domestic,Fall 2024
+S01490,Biology,Unknown,Fall 2021
+S01491,Mathematics,Domestic,Fall 2025
+S01492,English,International,Fall 2025
+S01493,Statistics,International,Fall 2024
+S01494,History,Domestic,Fall 2025
+S01495,Psychology,Domestic,Fall 2025
+S01496,Statistics,International,Fall 2023
+S01497,Biology,Domestic,Fall 2024
+S01498,Biology,Domestic,Fall 2021
+S01499,Statistics,Domestic,Fall 2021
+S01500,Psychology,International,Fall 2021
+S01501,Psychology,Domestic,Fall 2024
+S01502,Mathematics,International,Fall 2024
+S01503,Mathematics,Domestic,Winter 2025
+S01504,History,Domestic,Fall 2025
+S01505,Biology,Domestic,Fall 2020
+S01506,Biology,International,Fall 2020
+S01507,Economics,Domestic,Fall 2020
+S01508,Mathematics,Domestic,Fall 2025
+S01509,Psychology,Domestic,Fall 2023
+S01510,Mathematics,Domestic,Fall 2021
+S01511,Biology,Domestic,Fall 2022
+S01512,Psychology,Domestic,Fall 2025
+S01513,Computer Science,Domestic,Winter 2025
+S01514,Statistics,Domestic,Fall 2025
+S01515,Computer Science,Domestic,Fall 2020
+S01516,Statistics,Domestic,Fall 2021
+S01517,Biology,International,Fall 2020
+S01518,Statistics,International,Fall 2023
+S01519,Psychology,Domestic,Winter 2024
+S01520,Mathematics,Domestic,Fall 2024
+S01521,Biology,Unknown,Fall 2025
+S01522,English,Domestic,Fall 2023
+S01523,Biology,Domestic,Fall 2024
+S01524,Biology,Domestic,Winter 2026
+S01525,English,International,Winter 2023
+S01526,Biology,Domestic,Fall 2025
+S01527,Psychology,International,Winter 2026
+S01528,Psychology,Domestic,Fall 2024
+S01529,Computer Science,Domestic,Fall 2021
+S01530,History,Domestic,Winter 2023
+S01531,Biology,Domestic,Winter 2026
+S01532,Computer Science,Domestic,Fall 2024
+S01533,English,International,Fall 2022
+S01534,Economics,International,Fall 2023
+S01535,Psychology,International,Fall 2020
+S01536,Biology,Domestic,Fall 2021
+S01537,Economics,Domestic,Fall 2024
+S01538,English,Domestic,Fall 2025
+S01539,Economics,International,Fall 2025
+S01540,Computer Science,Domestic,Winter 2024
+S01541,History,Domestic,Fall 2023
+S01542,Psychology,International,Fall 2025
+S01543,Biology,Domestic,Fall 2024
+S01544,Mathematics,Domestic,Fall 2021
+S01545,Statistics,Domestic,Fall 2021
+S01546,Computer Science,International,Fall 2025
+S01547,English,Domestic,Fall 2024
+S01548,English,Domestic,Fall 2024
+S01549,Biology,Domestic,Fall 2025
+S01550,Psychology,Domestic,Fall 2024
+S01551,Computer Science,Domestic,Winter 2023
+S01552,Psychology,Domestic,Fall 2024
+S01553,Mathematics,International,Fall 2023
+S01554,Computer Science,International,Fall 2023
+S01555,Biology,Domestic,Fall 2025
+S01556,Computer Science,Domestic,Fall 2020
+S01557,Economics,Domestic,Fall 2020
+S01558,Psychology,Domestic,Fall 2023
+S01559,Psychology,Domestic,Fall 2023
+S01560,Mathematics,Domestic,Fall 2025
+S01561,Economics,International,Fall 2024
+S01562,Mathematics,Domestic,Fall 2025
+S01563,English,Domestic,Winter 2024
+S01564,Computer Science,Domestic,Fall 2020
+S01565,English,Domestic,Fall 2024
+S01566,Psychology,Domestic,Fall 2022
+S01567,Economics,Domestic,Fall 2025
+S01568,Computer Science,International,Fall 2020
+S01569,Mathematics,Domestic,Fall 2025
+S01570,Economics,Domestic,Winter 2023
+S01571,Computer Science,Domestic,Fall 2024
+S01572,Psychology,Domestic,Fall 2025
+S01573,Economics,Domestic,Fall 2025
+S01574,Computer Science,Domestic,Fall 2025
+S01575,History,Domestic,Fall 2024
+S01576,History,Domestic,Fall 2024
+S01577,Psychology,Domestic,Fall 2023
+S01578,Computer Science,Domestic,Fall 2020
+S01579,Economics,Unknown,Fall 2021
+S01580,Statistics,Domestic,Fall 2025
+S01581,Mathematics,Domestic,Fall 2022
+S01582,English,International,Fall 2021
+S01583,Biology,Domestic,Fall 2024
+S01584,English,Domestic,Fall 2025
+S01585,Psychology,Domestic,Winter 2025
+S01586,Computer Science,Domestic,Fall 2024
+S01587,Biology,Domestic,Fall 2021
+S01588,Computer Science,International,Fall 2021
+S01589,Computer Science,International,Fall 2022
+S01590,Computer Science,Domestic,Fall 2022
+S01591,History,Domestic,Fall 2023
+S01592,English,Unknown,Fall 2023
+S01593,Computer Science,International,Fall 2020
+S01594,History,International,Fall 2024
+S01595,Psychology,Domestic,Fall 2025
+S01596,English,Domestic,Fall 2024
+S01597,Psychology,International,Fall 2024
+S01598,Statistics,International,Fall 2021
+S01599,Biology,International,Fall 2023
+S01600,Mathematics,Domestic,Fall 2023
+S01601,Statistics,Domestic,Fall 2024
+S01602,Biology,International,Fall 2024
+S01603,Statistics,International,Fall 2022
+S01604,Computer Science,Domestic,Fall 2022
+S01605,Computer Science,Domestic,Fall 2023
+S01606,Biology,Domestic,Fall 2024
+S01607,English,International,Fall 2024
+S01608,English,Domestic,Winter 2025
+S01609,Biology,Unknown,Fall 2024
+S01610,Computer Science,Unknown,Fall 2025
+S01611,Statistics,International,Fall 2021
+S01612,Economics,Domestic,Fall 2024
+S01613,Economics,Domestic,Fall 2025
+S01614,Statistics,International,Fall 2023
+S01615,Biology,Domestic,Fall 2023
+S01616,Statistics,Unknown,Fall 2022
+S01617,Biology,International,Fall 2025
+S01618,Biology,Domestic,Fall 2022
+S01619,Mathematics,Domestic,Fall 2025
+S01620,History,Domestic,Fall 2024
+S01621,Statistics,International,Fall 2020
+S01622,English,Domestic,Fall 2023
+S01623,Statistics,International,Winter 2024
+S01624,Economics,Domestic,Fall 2024
+S01625,Statistics,International,Fall 2021
+S01626,Computer Science,International,Fall 2022
+S01627,Computer Science,Domestic,Fall 2020
+S01628,Economics,Domestic,Fall 2020
+S01629,English,Domestic,Fall 2024
+S01630,Psychology,International,Winter 2026
+S01631,Computer Science,Domestic,Fall 2025
+S01632,Psychology,Domestic,Fall 2020
+S01633,Computer Science,Unknown,Fall 2023
+S01634,Economics,Domestic,Fall 2025
+S01635,Computer Science,Domestic,Fall 2023
+S01636,Mathematics,International,Winter 2026
+S01637,Economics,International,Fall 2021
+S01638,Psychology,Domestic,Fall 2021
+S01639,English,Domestic,Fall 2022
+S01640,English,International,Fall 2023
+S01641,Computer Science,Domestic,Fall 2025
+S01642,Economics,Domestic,Fall 2024
+S01643,Economics,Domestic,Winter 2025
+S01644,Biology,Domestic,Fall 2022
+S01645,English,Domestic,Fall 2024
+S01646,Psychology,Domestic,Winter 2025
+S01647,Mathematics,Domestic,Fall 2023
+S01648,Economics,Domestic,Fall 2020
+S01649,Economics,International,Fall 2020
+S01650,Mathematics,Domestic,Fall 2022
+S01651,Economics,Domestic,Fall 2025
+S01652,Computer Science,Domestic,Fall 2025
+S01653,Statistics,Domestic,Fall 2025
+S01654,Computer Science,Domestic,Fall 2020
+S01655,Statistics,Domestic,Fall 2020
+S01656,Statistics,Domestic,Winter 2024
+S01657,Statistics,Domestic,Fall 2022
+S01658,English,Domestic,Fall 2025
+S01659,Mathematics,Domestic,Winter 2024
+S01660,Computer Science,Domestic,Fall 2020
+S01661,Statistics,Domestic,Fall 2023
+S01662,Economics,Domestic,Fall 2025
+S01663,Economics,International,Fall 2020
+S01664,Psychology,Domestic,Fall 2023
+S01665,Mathematics,Domestic,Fall 2021
+S01666,Biology,Unknown,Fall 2020
+S01667,Computer Science,Unknown,Fall 2021
+S01668,Statistics,Domestic,Fall 2025
+S01669,Mathematics,Domestic,Fall 2025
+S01670,Computer Science,International,Fall 2020
+S01671,History,Domestic,Fall 2024
+S01672,Statistics,Domestic,Fall 2025
+S01673,Psychology,Domestic,Winter 2026
+S01674,Mathematics,Domestic,Fall 2022
+S01675,Economics,Domestic,Fall 2024
+S01676,Economics,International,Fall 2025
+S01677,Psychology,International,Fall 2024
+S01678,Computer Science,Domestic,Fall 2024
+S01679,History,Unknown,Fall 2020
+S01680,Psychology,Domestic,Fall 2021
+S01681,Mathematics,Domestic,Fall 2022
+S01682,Economics,Unknown,Fall 2024
+S01683,Economics,Domestic,Fall 2025
+S01684,Statistics,International,Fall 2023
+S01685,Mathematics,Domestic,Fall 2024
+S01686,Economics,Domestic,Fall 2025
+S01687,Economics,Domestic,Fall 2024
+S01688,Computer Science,Domestic,Fall 2020
+S01689,Mathematics,International,Fall 2023
+S01690,Economics,Domestic,Fall 2021
+S01691,Biology,International,Fall 2021
+S01692,History,Unknown,Fall 2024
+S01693,Mathematics,Domestic,Winter 2026
+S01694,Psychology,Domestic,Fall 2022
+S01695,Biology,Domestic,Fall 2025
+S01696,English,Domestic,Fall 2022
+S01697,History,Domestic,Fall 2024
+S01698,Economics,Domestic,Fall 2022
+S01699,Economics,International,Fall 2025
+S01700,Biology,International,Fall 2021
+S01701,Mathematics,Domestic,Fall 2023
+S01702,Economics,Domestic,Fall 2024
+S01703,Computer Science,Domestic,Fall 2020
+S01704,English,Domestic,Fall 2020
+S01705,Computer Science,Domestic,Fall 2024
+S01706,Statistics,Domestic,Fall 2022
+S01707,Economics,Domestic,Fall 2021
+S01708,Psychology,Domestic,Fall 2022
+S01709,Economics,Domestic,Fall 2024
+S01710,Computer Science,Domestic,Fall 2023
+S01711,English,Domestic,Fall 2023
+S01712,Biology,Domestic,Fall 2021
+S01713,Psychology,Domestic,Fall 2021
+S01714,History,Domestic,Winter 2023
+S01715,Computer Science,Domestic,Fall 2023
+S01716,History,Domestic,Fall 2022
+S01717,Mathematics,Unknown,Fall 2021
+S01718,Mathematics,Domestic,Fall 2021
+S01719,Psychology,Domestic,Fall 2024
+S01720,Economics,Domestic,Fall 2025
+S01721,Computer Science,Domestic,Fall 2022
+S01722,Mathematics,Domestic,Fall 2020
+S01723,Psychology,Domestic,Fall 2021
+S01724,Psychology,Domestic,Fall 2022
+S01725,Biology,Unknown,Fall 2022
+S01726,English,International,Fall 2024
+S01727,Mathematics,Domestic,Fall 2021
+S01728,Biology,Domestic,Fall 2022
+S01729,English,Domestic,Fall 2025
+S01730,English,Domestic,Fall 2024
+S01731,Psychology,International,Fall 2021
+S01732,History,Domestic,Winter 2026
+S01733,English,Domestic,Fall 2021
+S01734,Statistics,Domestic,Fall 2024
+S01735,Economics,Domestic,Fall 2020
+S01736,Mathematics,International,Fall 2021
+S01737,History,Domestic,Fall 2025
+S01738,Psychology,Domestic,Winter 2025
+S01739,English,Unknown,Fall 2022
+S01740,Statistics,Domestic,Fall 2023
+S01741,Biology,Domestic,Fall 2024
+S01742,Economics,Unknown,Fall 2025
+S01743,English,Domestic,Fall 2021
+S01744,Economics,Domestic,Fall 2025
+S01745,Computer Science,Domestic,Fall 2021
+S01746,Biology,Domestic,Fall 2023
+S01747,Statistics,Domestic,Fall 2023
+S01748,Biology,Domestic,Fall 2020
+S01749,Mathematics,Domestic,Fall 2025
+S01750,Mathematics,Domestic,Fall 2020
+S01751,Biology,Domestic,Fall 2022
+S01752,Psychology,Domestic,Fall 2021
+S01753,Computer Science,Domestic,Winter 2024
+S01754,Psychology,International,Fall 2021
+S01755,Statistics,Domestic,Fall 2022
+S01756,History,Domestic,Fall 2024
+S01757,Mathematics,Domestic,Fall 2024
+S01758,Biology,International,Fall 2023
+S01759,Mathematics,Domestic,Fall 2022
+S01760,Biology,Domestic,Fall 2023
+S01761,History,International,Fall 2020
+S01762,Statistics,Domestic,Fall 2025
+S01763,Psychology,Domestic,Fall 2022
+S01764,Psychology,International,Fall 2020
+S01765,Economics,Domestic,Winter 2026
+S01766,Statistics,Domestic,Fall 2022
+S01767,Computer Science,Unknown,Fall 2021
+S01768,Mathematics,Domestic,Fall 2022
+S01769,Economics,Domestic,Fall 2025
+S01770,Statistics,Domestic,Fall 2025
+S01771,Biology,Domestic,Fall 2023
+S01772,English,International,Fall 2022
+S01773,Biology,Domestic,Fall 2020
+S01774,Mathematics,Domestic,Fall 2025
+S01775,Biology,Unknown,Fall 2024
+S01776,Biology,Domestic,Fall 2023
+S01777,Computer Science,Unknown,Fall 2020
+S01778,Statistics,Domestic,Fall 2021
+S01779,Psychology,International,Fall 2023
+S01780,Psychology,Domestic,Fall 2023
+S01781,English,Domestic,Fall 2025
+S01782,Biology,Domestic,Winter 2024
+S01783,Statistics,International,Fall 2023
+S01784,English,Domestic,Fall 2021
+S01785,Psychology,Domestic,Fall 2020
+S01786,Computer Science,Unknown,Fall 2024
+S01787,Psychology,Domestic,Fall 2023
+S01788,Computer Science,Domestic,Fall 2021
+S01789,Biology,Domestic,Fall 2024
+S01790,Computer Science,Domestic,Fall 2021
+S01791,Economics,Domestic,Fall 2021
+S01792,Economics,Domestic,Fall 2020
+S01793,English,Domestic,Fall 2025
+S01794,Computer Science,Domestic,Fall 2021
+S01795,Computer Science,Domestic,Fall 2024
+S01796,Psychology,Domestic,Fall 2021
+S01797,English,Domestic,Fall 2024
+S01798,Computer Science,Domestic,Fall 2024
+S01799,Computer Science,International,Winter 2024
+S01800,Mathematics,Domestic,Fall 2022
+S01801,Statistics,Domestic,Winter 2026
+S01802,English,Domestic,Fall 2021
+S01803,Biology,Domestic,Fall 2020
+S01804,Mathematics,International,Fall 2021
+S01805,Mathematics,Domestic,Fall 2020
+S01806,Statistics,Domestic,Fall 2022
+S01807,Psychology,Domestic,Fall 2020
+S01808,Mathematics,Domestic,Fall 2020
+S01809,Psychology,Domestic,Winter 2026
+S01810,Statistics,Domestic,Fall 2020
+S01811,Psychology,Domestic,Fall 2025
+S01812,Psychology,Domestic,Fall 2024
+S01813,English,Domestic,Fall 2020
+S01814,Biology,Domestic,Fall 2024
+S01815,English,Domestic,Winter 2024
+S01816,Economics,Domestic,Fall 2024
+S01817,Computer Science,Domestic,Fall 2022
+S01818,Economics,International,Fall 2025
+S01819,Statistics,International,Fall 2021
+S01820,Psychology,International,Winter 2023
+S01821,Mathematics,International,Fall 2022
+S01822,Mathematics,Domestic,Fall 2024
+S01823,Statistics,Domestic,Winter 2024
+S01824,English,Domestic,Fall 2020
+S01825,History,Domestic,Winter 2026
+S01826,Psychology,Domestic,Fall 2023
+S01827,Biology,Domestic,Winter 2023
+S01828,Economics,Domestic,Winter 2023
+S01829,Mathematics,International,Fall 2025
+S01830,Statistics,Domestic,Fall 2022
+S01831,Biology,Domestic,Winter 2024
+S01832,English,Domestic,Fall 2022
+S01833,Mathematics,Domestic,Fall 2023
+S01834,Economics,Domestic,Fall 2022
+S01835,Mathematics,Domestic,Fall 2024
+S01836,Psychology,International,Fall 2023
+S01837,History,Domestic,Fall 2025
+S01838,Economics,International,Fall 2024
+S01839,English,Domestic,Fall 2020
+S01840,Psychology,Domestic,Fall 2025
+S01841,Psychology,Domestic,Fall 2023
+S01842,Psychology,Domestic,Fall 2025
+S01843,Economics,Domestic,Fall 2025
+S01844,Mathematics,Domestic,Fall 2024
+S01845,Economics,Domestic,Fall 2021
+S01846,Economics,Domestic,Fall 2024
+S01847,Computer Science,Domestic,Fall 2025
+S01848,Psychology,Domestic,Winter 2023
+S01849,Statistics,International,Fall 2022
+S01850,Economics,Domestic,Fall 2020
+S01851,Psychology,Domestic,Fall 2021
+S01852,Biology,Domestic,Fall 2021
+S01853,Biology,Domestic,Winter 2023
+S01854,Mathematics,Domestic,Fall 2021
+S01855,Computer Science,Domestic,Fall 2023
+S01856,Mathematics,International,Fall 2020
+S01857,Biology,International,Fall 2025
+S01858,Mathematics,Domestic,Fall 2021
+S01859,Economics,Domestic,Fall 2022
+S01860,Computer Science,Domestic,Fall 2020
+S01861,Computer Science,Domestic,Winter 2026
+S01862,History,Domestic,Fall 2023
+S01863,Biology,International,Fall 2022
+S01864,Psychology,Domestic,Winter 2026
+S01865,History,Domestic,Winter 2024
+S01866,Statistics,Domestic,Fall 2025
+S01867,Mathematics,Domestic,Fall 2025
+S01868,Economics,Domestic,Fall 2024
+S01869,History,Domestic,Fall 2021
+S01870,History,Domestic,Fall 2025
+S01871,Biology,International,Fall 2021
+S01872,History,International,Fall 2022
+S01873,Psychology,Domestic,Fall 2025
+S01874,Biology,Domestic,Fall 2021
+S01875,Psychology,International,Fall 2020
+S01876,Biology,Domestic,Winter 2026
+S01877,Mathematics,Domestic,Fall 2023
+S01878,History,International,Fall 2020
+S01879,Statistics,Domestic,Fall 2022
+S01880,History,Domestic,Fall 2024
+S01881,Economics,International,Fall 2025
+S01882,Mathematics,Unknown,Fall 2022
+S01883,English,Domestic,Fall 2022
+S01884,Psychology,Unknown,Fall 2024
+S01885,Computer Science,Domestic,Fall 2020
+S01886,Psychology,Domestic,Fall 2025
+S01887,History,Domestic,Fall 2025
+S01888,Biology,Domestic,Fall 2020
+S01889,Economics,Domestic,Fall 2022
+S01890,Computer Science,International,Fall 2023
+S01891,Psychology,Domestic,Fall 2022
+S01892,Economics,Domestic,Fall 2023
+S01893,Psychology,Domestic,Winter 2025
+S01894,Computer Science,Domestic,Winter 2026
+S01895,Biology,Domestic,Fall 2025
+S01896,Computer Science,International,Fall 2025
+S01897,Mathematics,International,Fall 2025
+S01898,English,Domestic,Fall 2024
+S01899,English,Domestic,Fall 2025
+S01900,Economics,Domestic,Fall 2022
+S01901,Mathematics,Domestic,Fall 2023
+S01902,Computer Science,International,Fall 2023
+S01903,History,Domestic,Fall 2020
+S01904,Biology,Unknown,Fall 2023
+S01905,Psychology,Domestic,Fall 2021
+S01906,English,International,Fall 2022
+S01907,Statistics,International,Fall 2025
+S01908,Computer Science,International,Fall 2025
+S01909,Biology,Domestic,Fall 2020
+S01910,Psychology,Unknown,Fall 2021
+S01911,Mathematics,Domestic,Fall 2022
+S01912,Psychology,Domestic,Fall 2022
+S01913,Psychology,Domestic,Fall 2023
+S01914,Computer Science,Domestic,Fall 2023
+S01915,English,Domestic,Fall 2024
+S01916,Biology,Domestic,Winter 2026
+S01917,Statistics,Domestic,Fall 2023
+S01918,Computer Science,International,Fall 2023
+S01919,Mathematics,Domestic,Winter 2025
+S01920,Psychology,Domestic,Fall 2025
+S01921,Biology,Domestic,Fall 2025
+S01922,Economics,International,Fall 2021
+S01923,Computer Science,Domestic,Fall 2024
+S01924,Mathematics,Domestic,Fall 2020
+S01925,Computer Science,Domestic,Fall 2025
+S01926,Mathematics,Domestic,Fall 2025
+S01927,History,Domestic,Fall 2020
+S01928,Biology,International,Fall 2021
+S01929,Economics,Domestic,Winter 2026
+S01930,Computer Science,Domestic,Fall 2024
+S01931,Mathematics,Domestic,Fall 2025
+S01932,Mathematics,Domestic,Fall 2023
+S01933,Mathematics,Domestic,Fall 2023
+S01934,Mathematics,Domestic,Fall 2020
+S01935,Economics,Unknown,Fall 2021
+S01936,Statistics,International,Fall 2021
+S01937,Biology,International,Winter 2024
+S01938,Computer Science,Domestic,Winter 2023
+S01939,Computer Science,Unknown,Fall 2020
+S01940,Statistics,Domestic,Fall 2024
+S01941,Mathematics,International,Winter 2025
+S01942,History,Domestic,Fall 2021
+S01943,Economics,Domestic,Fall 2025
+S01944,English,Domestic,Fall 2024
+S01945,Mathematics,Domestic,Fall 2025
+S01946,History,Domestic,Fall 2024
+S01947,Biology,Domestic,Fall 2025
+S01948,Computer Science,Domestic,Fall 2023
+S01949,Computer Science,International,Fall 2024
+S01950,Mathematics,Domestic,Fall 2024
+S01951,History,Domestic,Fall 2021
+S01952,Biology,Domestic,Fall 2025
+S01953,History,International,Fall 2025
+S01954,Computer Science,Domestic,Fall 2024
+S01955,Psychology,International,Fall 2020
+S01956,History,International,Fall 2020
+S01957,Biology,International,Fall 2021
+S01958,Statistics,International,Fall 2024
+S01959,Psychology,Domestic,Fall 2024
+S01960,Psychology,Domestic,Fall 2021
+S01961,History,International,Winter 2024
+S01962,Statistics,Domestic,Fall 2021
+S01963,Biology,International,Fall 2020
+S01964,Economics,Domestic,Fall 2022
+S01965,Mathematics,Domestic,Fall 2023
+S01966,English,International,Fall 2022
+S01967,Biology,Domestic,Fall 2020
+S01968,Biology,Domestic,Fall 2020
+S01969,Psychology,Domestic,Fall 2022
+S01970,Mathematics,International,Winter 2023
+S01971,English,Domestic,Fall 2022
+S01972,Biology,Unknown,Fall 2021
+S01973,Biology,International,Fall 2025
+S01974,Biology,Domestic,Fall 2024
+S01975,English,Domestic,Fall 2020
+S01976,Computer Science,Domestic,Fall 2022
+S01977,Economics,International,Fall 2020
+S01978,Biology,Domestic,Fall 2020
+S01979,Psychology,Domestic,Fall 2022
+S01980,Psychology,International,Fall 2024
+S01981,Computer Science,Domestic,Winter 2025
+S01982,Computer Science,Unknown,Fall 2024
+S01983,Biology,Domestic,Fall 2024
+S01984,Mathematics,Domestic,Fall 2024
+S01985,Psychology,Domestic,Fall 2021
+S01986,Mathematics,Domestic,Fall 2025
+S01987,Mathematics,Domestic,Fall 2023
+S01988,Computer Science,International,Fall 2021
+S01989,Biology,Domestic,Fall 2025
+S01990,Statistics,Domestic,Fall 2020
+S01991,Statistics,Domestic,Fall 2021
+S01992,Statistics,Unknown,Fall 2024
+S01993,Biology,Domestic,Fall 2022
+S01994,Economics,Domestic,Fall 2020
+S01995,Economics,Domestic,Fall 2022
+S01996,Statistics,Domestic,Fall 2023
+S01997,Psychology,Domestic,Fall 2024
+S01998,Psychology,Domestic,Fall 2025
+S01999,Mathematics,Domestic,Fall 2021
+S02000,Economics,Domestic,Fall 2020
+S02001,English,Domestic,Fall 2025
+S02002,Computer Science,Domestic,Fall 2025
+S02003,History,Domestic,Fall 2024
+S02004,Mathematics,Domestic,Fall 2020
+S02005,English,International,Fall 2025
+S02006,Psychology,Domestic,Fall 2023
+S02007,History,Domestic,Fall 2023
+S02008,Computer Science,Domestic,Fall 2024
+S02009,Mathematics,Domestic,Fall 2025
+S02010,History,Domestic,Fall 2025
+S02011,Psychology,Domestic,Fall 2022
+S02012,Computer Science,Domestic,Fall 2021
+S02013,Psychology,Domestic,Fall 2025
+S02014,Statistics,Domestic,Fall 2023
+S02015,Mathematics,Domestic,Fall 2023
+S02016,Computer Science,Unknown,Fall 2020
+S02017,Economics,Domestic,Winter 2025
+S02018,Statistics,Domestic,Fall 2020
+S02019,English,Domestic,Fall 2025
+S02020,Mathematics,International,Fall 2025
+S02021,Mathematics,Domestic,Fall 2025
+S02022,Economics,Domestic,Fall 2020
+S02023,History,Domestic,Fall 2024
+S02024,Psychology,Domestic,Fall 2023
+S02025,Psychology,Domestic,Fall 2023
+S02026,Biology,Unknown,Fall 2024
+S02027,Mathematics,Domestic,Fall 2021
+S02028,Mathematics,Domestic,Fall 2025
+S02029,Psychology,Domestic,Fall 2025
+S02030,Biology,International,Fall 2021
+S02031,Biology,Domestic,Fall 2020
+S02032,Computer Science,International,Fall 2022
+S02033,Psychology,International,Fall 2021
+S02034,Psychology,Domestic,Winter 2024
+S02035,English,Domestic,Fall 2025
+S02036,English,Domestic,Fall 2024
+S02037,Computer Science,Domestic,Fall 2021
+S02038,Psychology,Domestic,Fall 2020
+S02039,English,International,Fall 2023
+S02040,Biology,Domestic,Fall 2020
+S02041,English,International,Fall 2021
+S02042,Computer Science,Domestic,Fall 2025
+S02043,Mathematics,Domestic,Fall 2025
+S02044,English,Domestic,Fall 2022
+S02045,Biology,Domestic,Fall 2021
+S02046,Economics,International,Fall 2021
+S02047,Computer Science,Domestic,Fall 2022
+S02048,English,International,Fall 2021
+S02049,Psychology,Domestic,Winter 2026
+S02050,Psychology,Domestic,Fall 2023
+S02051,Psychology,Domestic,Winter 2023
+S02052,Psychology,Domestic,Fall 2020
+S02053,History,Domestic,Fall 2023
+S02054,Economics,Domestic,Winter 2025
+S02055,Biology,International,Fall 2023
+S02056,Economics,Domestic,Fall 2022
+S02057,Psychology,Domestic,Fall 2024
+S02058,History,Domestic,Fall 2020
+S02059,English,Domestic,Fall 2025
+S02060,Psychology,Domestic,Fall 2025
+S02061,Biology,Domestic,Fall 2025
+S02062,Psychology,Domestic,Fall 2021
+S02063,Computer Science,Domestic,Fall 2022
+S02064,Economics,International,Fall 2020
+S02065,Statistics,Domestic,Fall 2020
+S02066,Psychology,Domestic,Fall 2023
+S02067,Biology,Unknown,Fall 2021
+S02068,Psychology,Domestic,Fall 2022
+S02069,English,Unknown,Fall 2021
+S02070,Computer Science,International,Fall 2023
+S02071,Psychology,Domestic,Fall 2023
+S02072,Biology,International,Fall 2024
+S02073,History,Domestic,Fall 2023
+S02074,Mathematics,International,Fall 2024
+S02075,Computer Science,Domestic,Winter 2024
+S02076,Statistics,Domestic,Fall 2024
+S02077,Biology,Domestic,Fall 2022
+S02078,Psychology,Domestic,Fall 2022
+S02079,Computer Science,Domestic,Fall 2021
+S02080,Mathematics,International,Fall 2025
+S02081,Computer Science,Domestic,Fall 2021
+S02082,Biology,Domestic,Winter 2026
+S02083,History,Domestic,Fall 2022
+S02084,Statistics,Domestic,Fall 2022
+S02085,Statistics,Domestic,Fall 2020
+S02086,Computer Science,Domestic,Fall 2025
+S02087,Computer Science,Domestic,Fall 2025
+S02088,Economics,International,Fall 2020
+S02089,Economics,International,Fall 2025
+S02090,History,Domestic,Fall 2023
+S02091,Biology,Domestic,Fall 2024
+S02092,History,Domestic,Fall 2024
+S02093,Mathematics,Domestic,Fall 2022
+S02094,Economics,International,Fall 2021
+S02095,English,Domestic,Fall 2021
+S02096,Mathematics,Domestic,Fall 2023
+S02097,Statistics,Domestic,Fall 2023
+S02098,History,Domestic,Fall 2023
+S02099,Computer Science,Domestic,Fall 2021
+S02100,Statistics,Domestic,Fall 2025
+S02101,English,Domestic,Fall 2022
+S02102,Biology,Domestic,Fall 2022
+S02103,Psychology,International,Fall 2024
+S02104,English,Domestic,Fall 2020
+S02105,Computer Science,Domestic,Fall 2022
+S02106,Biology,Domestic,Fall 2022
+S02107,Computer Science,Domestic,Fall 2021
+S02108,Statistics,Unknown,Fall 2022
+S02109,Computer Science,Domestic,Fall 2024
+S02110,Computer Science,Domestic,Fall 2025
+S02111,Psychology,International,Winter 2026
+S02112,Mathematics,International,Winter 2026
+S02113,Mathematics,Domestic,Fall 2024
+S02114,Statistics,Domestic,Fall 2020
+S02115,Mathematics,International,Winter 2023
+S02116,English,Domestic,Fall 2020
+S02117,Biology,Domestic,Fall 2022
+S02118,Psychology,Domestic,Fall 2021
+S02119,Biology,Domestic,Fall 2025
+S02120,Economics,International,Fall 2024
+S02121,Psychology,Domestic,Fall 2025
+S02122,Biology,Unknown,Fall 2021
+S02123,History,Domestic,Fall 2020
+S02124,Biology,Domestic,Fall 2020
+S02125,Computer Science,International,Fall 2025
+S02126,Biology,Domestic,Winter 2023
+S02127,History,International,Fall 2022
+S02128,Statistics,Domestic,Fall 2022
+S02129,Psychology,Domestic,Fall 2025
+S02130,Psychology,International,Fall 2022
+S02131,English,Domestic,Fall 2022
+S02132,Computer Science,Domestic,Fall 2023
+S02133,Economics,Domestic,Fall 2024
+S02134,English,International,Fall 2025
+S02135,Economics,Domestic,Fall 2020
+S02136,Economics,Domestic,Fall 2024
+S02137,Psychology,International,Fall 2023
+S02138,Psychology,Domestic,Fall 2021
+S02139,History,Domestic,Fall 2025
+S02140,Psychology,Domestic,Fall 2025
+S02141,Mathematics,International,Fall 2022
+S02142,English,Domestic,Fall 2021
+S02143,Statistics,Domestic,Fall 2025
+S02144,Psychology,Domestic,Fall 2022
+S02145,Economics,Domestic,Fall 2021
+S02146,Economics,International,Fall 2022
+S02147,Computer Science,International,Fall 2023
+S02148,English,Domestic,Fall 2021
+S02149,Psychology,Domestic,Fall 2020
+S02150,English,International,Winter 2025
+S02151,Statistics,Domestic,Fall 2021
+S02152,Psychology,Domestic,Fall 2020
+S02153,History,Domestic,Fall 2023
+S02154,History,Domestic,Fall 2024
+S02155,Economics,Domestic,Fall 2021
+S02156,Psychology,Domestic,Fall 2025
+S02157,History,Domestic,Fall 2022
+S02158,Computer Science,Unknown,Fall 2023
+S02159,Mathematics,Domestic,Fall 2021
+S02160,English,Domestic,Fall 2025
+S02161,Statistics,Domestic,Winter 2025
+S02162,Statistics,International,Fall 2024
+S02163,Mathematics,Domestic,Fall 2025
+S02164,English,International,Fall 2024
+S02165,Economics,Domestic,Fall 2023
+S02166,English,Domestic,Fall 2024
+S02167,Biology,International,Fall 2020
+S02168,Mathematics,Domestic,Fall 2020
+S02169,History,Domestic,Fall 2024
+S02170,Statistics,Domestic,Fall 2025
+S02171,Biology,International,Fall 2024
+S02172,Mathematics,International,Fall 2021
+S02173,Psychology,Domestic,Fall 2020
+S02174,Psychology,Domestic,Fall 2021
+S02175,Psychology,Domestic,Fall 2024
+S02176,Economics,International,Winter 2023
+S02177,English,Domestic,Fall 2023
+S02178,Psychology,Domestic,Fall 2022
+S02179,Mathematics,International,Fall 2020
+S02180,Computer Science,Domestic,Fall 2022
+S02181,Computer Science,Domestic,Fall 2024
+S02182,Biology,Domestic,Fall 2022
+S02183,Economics,Domestic,Fall 2022
+S02184,Economics,Domestic,Fall 2022
+S02185,Economics,International,Fall 2024
+S02186,Computer Science,Domestic,Fall 2021
+S02187,Computer Science,Unknown,Fall 2022
+S02188,Mathematics,Domestic,Fall 2023
+S02189,Economics,Domestic,Winter 2025
+S02190,Statistics,Unknown,Fall 2025
+S02191,Computer Science,Domestic,Fall 2024
+S02192,Psychology,Domestic,Fall 2022
+S02193,Economics,Domestic,Fall 2022
+S02194,English,International,Fall 2023
+S02195,Mathematics,Domestic,Fall 2020
+S02196,Psychology,Domestic,Fall 2022
+S02197,English,International,Fall 2021
+S02198,English,Domestic,Fall 2025
+S02199,Computer Science,Domestic,Fall 2025
+S02200,Mathematics,Domestic,Fall 2025
+S02201,Statistics,International,Fall 2020
+S02202,Statistics,Domestic,Fall 2025
+S02203,Economics,Unknown,Fall 2023
+S02204,Psychology,Domestic,Fall 2022
+S02205,Computer Science,Domestic,Fall 2022
+S02206,Mathematics,International,Fall 2024
+S02207,Computer Science,International,Fall 2020
+S02208,Computer Science,Domestic,Fall 2021
+S02209,Statistics,Domestic,Fall 2023
+S02210,Biology,International,Fall 2021
+S02211,Biology,Domestic,Fall 2022
+S02212,Computer Science,Domestic,Fall 2022
+S02213,Economics,Domestic,Fall 2025
+S02214,Computer Science,Domestic,Fall 2020
+S02215,Economics,Domestic,Fall 2020
+S02216,Computer Science,Domestic,Fall 2025
+S02217,Biology,Domestic,Fall 2023
+S02218,Economics,Domestic,Fall 2020
+S02219,Mathematics,Domestic,Fall 2021
+S02220,Computer Science,Domestic,Fall 2023
+S02221,Computer Science,Domestic,Fall 2020
+S02222,Computer Science,Domestic,Fall 2020
+S02223,Statistics,International,Fall 2022
+S02224,Biology,Domestic,Fall 2024
+S02225,Economics,Domestic,Fall 2022
+S02226,Psychology,Domestic,Fall 2023
+S02227,Mathematics,Domestic,Fall 2025
+S02228,English,Domestic,Fall 2021
+S02229,Computer Science,Domestic,Winter 2023
+S02230,Computer Science,Domestic,Fall 2024
+S02231,Mathematics,International,Fall 2023
+S02232,History,Domestic,Fall 2023
+S02233,Psychology,International,Fall 2024
+S02234,Biology,Domestic,Fall 2022
+S02235,Statistics,Domestic,Fall 2023
+S02236,Biology,Unknown,Fall 2022
+S02237,Biology,Domestic,Fall 2022
+S02238,Mathematics,Domestic,Fall 2022
+S02239,Psychology,Domestic,Fall 2021
+S02240,English,Domestic,Fall 2020
+S02241,Economics,International,Fall 2022
+S02242,Mathematics,International,Fall 2025
+S02243,Biology,Unknown,Fall 2022
+S02244,Psychology,Domestic,Fall 2023
+S02245,History,Domestic,Fall 2023
+S02246,English,Domestic,Fall 2020
+S02247,Mathematics,Domestic,Fall 2023
+S02248,Computer Science,Domestic,Fall 2023
+S02249,Psychology,Domestic,Fall 2021
+S02250,Statistics,Domestic,Fall 2020
+S02251,Mathematics,International,Fall 2022
+S02252,History,Domestic,Fall 2023
+S02253,Biology,Unknown,Fall 2024
+S02254,Statistics,Domestic,Fall 2023
+S02255,English,Domestic,Fall 2022
+S02256,Biology,Domestic,Fall 2021
+S02257,Mathematics,Domestic,Fall 2024
+S02258,Mathematics,Domestic,Fall 2022
+S02259,English,Domestic,Fall 2022
+S02260,Statistics,Domestic,Fall 2023
+S02261,Biology,Domestic,Fall 2022
+S02262,History,Domestic,Fall 2023
+S02263,Mathematics,Domestic,Winter 2024
+S02264,Biology,Domestic,Fall 2020
+S02265,Computer Science,Domestic,Fall 2025
+S02266,Biology,Domestic,Fall 2024
+S02267,Economics,Domestic,Fall 2025
+S02268,Biology,Domestic,Fall 2022
+S02269,Biology,Domestic,Fall 2023
+S02270,Economics,Domestic,Fall 2023
+S02271,English,Domestic,Fall 2024
+S02272,Computer Science,Domestic,Winter 2026
+S02273,Computer Science,Domestic,Fall 2020
+S02274,Computer Science,Domestic,Fall 2021
+S02275,Computer Science,International,Fall 2020
+S02276,English,International,Fall 2025
+S02277,English,Domestic,Fall 2024
+S02278,Mathematics,Domestic,Fall 2024
+S02279,Psychology,Domestic,Fall 2023
+S02280,Computer Science,Domestic,Fall 2022
+S02281,Statistics,Domestic,Fall 2022
+S02282,Computer Science,Unknown,Winter 2023
+S02283,Mathematics,International,Fall 2020
+S02284,Computer Science,Domestic,Fall 2024
+S02285,Mathematics,Domestic,Fall 2024
+S02286,Mathematics,Domestic,Fall 2025
+S02287,Economics,Domestic,Fall 2020
+S02288,Psychology,International,Fall 2022
+S02289,English,Domestic,Fall 2024
+S02290,Economics,Domestic,Fall 2025
+S02291,Economics,Domestic,Fall 2023
+S02292,Economics,International,Fall 2023
+S02293,Computer Science,Unknown,Fall 2020
+S02294,Biology,Domestic,Fall 2024
+S02295,Psychology,Domestic,Fall 2021
+S02296,Psychology,International,Fall 2025
+S02297,Mathematics,Domestic,Fall 2020
+S02298,Economics,Domestic,Fall 2024
+S02299,Statistics,Domestic,Fall 2024
+S02300,Biology,Domestic,Fall 2021
+S02301,Biology,Domestic,Fall 2024
+S02302,History,Domestic,Fall 2020
+S02303,Computer Science,Domestic,Fall 2021
+S02304,Mathematics,Domestic,Fall 2020
+S02305,English,Domestic,Fall 2023
+S02306,English,Domestic,Fall 2022
+S02307,English,Domestic,Fall 2024
+S02308,Computer Science,Domestic,Fall 2023
+S02309,Computer Science,Domestic,Fall 2023
+S02310,English,Domestic,Fall 2022
+S02311,English,Domestic,Fall 2023
+S02312,Biology,Domestic,Fall 2024
+S02313,Mathematics,Domestic,Fall 2025
+S02314,Statistics,Domestic,Fall 2021
+S02315,Statistics,Domestic,Fall 2025
+S02316,History,International,Fall 2020
+S02317,Statistics,Domestic,Fall 2025
+S02318,Computer Science,International,Winter 2024
+S02319,Computer Science,Domestic,Fall 2022
+S02320,Biology,Domestic,Fall 2024
+S02321,Psychology,Domestic,Fall 2020
+S02322,Economics,Domestic,Fall 2022
+S02323,Statistics,Domestic,Fall 2022
+S02324,Computer Science,International,Fall 2023
+S02325,Mathematics,Domestic,Fall 2022
+S02326,Computer Science,Domestic,Fall 2020
+S02327,Biology,International,Fall 2025
+S02328,Computer Science,Domestic,Fall 2021
+S02329,Statistics,International,Fall 2022
+S02330,Computer Science,Domestic,Winter 2026
+S02331,Computer Science,Domestic,Fall 2024
+S02332,Statistics,Domestic,Fall 2024
+S02333,Psychology,Domestic,Fall 2025
+S02334,Statistics,Domestic,Fall 2025
+S02335,Statistics,Domestic,Fall 2022
+S02336,Computer Science,Domestic,Fall 2021
+S02337,Computer Science,Unknown,Fall 2023
+S02338,Biology,Domestic,Fall 2021
+S02339,Mathematics,Domestic,Fall 2025
+S02340,Computer Science,Domestic,Fall 2025
+S02341,Statistics,Domestic,Fall 2025
+S02342,Biology,Domestic,Fall 2021
+S02343,Statistics,Domestic,Fall 2023
+S02344,Psychology,Domestic,Fall 2022
+S02345,Psychology,International,Fall 2020
+S02346,English,Domestic,Winter 2025
+S02347,English,Domestic,Fall 2025
+S02348,Economics,Domestic,Fall 2023
+S02349,Psychology,International,Fall 2022
+S02350,Economics,International,Fall 2022
+S02351,Mathematics,Domestic,Fall 2024
+S02352,Mathematics,International,Fall 2022
+S02353,Computer Science,Domestic,Winter 2024
+S02354,Mathematics,Domestic,Fall 2021
+S02355,History,International,Fall 2023
+S02356,Computer Science,International,Fall 2021
+S02357,History,Domestic,Fall 2023
+S02358,Mathematics,Domestic,Winter 2025
+S02359,English,Domestic,Fall 2021
+S02360,Mathematics,Domestic,Fall 2024
+S02361,Psychology,International,Fall 2020
+S02362,Computer Science,Domestic,Fall 2025
+S02363,Statistics,Unknown,Winter 2024
+S02364,Mathematics,Domestic,Fall 2023
+S02365,Biology,International,Fall 2025
+S02366,Statistics,International,Fall 2021
+S02367,Statistics,Domestic,Fall 2025
+S02368,Mathematics,Domestic,Fall 2022
+S02369,Psychology,International,Winter 2024
+S02370,Economics,Domestic,Fall 2023
+S02371,Economics,Unknown,Fall 2023
+S02372,History,Domestic,Fall 2024
+S02373,Biology,Domestic,Fall 2023
+S02374,Biology,Domestic,Fall 2025
+S02375,Biology,International,Fall 2023
+S02376,Mathematics,Domestic,Fall 2022
+S02377,History,Domestic,Fall 2022
+S02378,Statistics,Domestic,Fall 2025
+S02379,Statistics,Domestic,Fall 2020
+S02380,Mathematics,Domestic,Winter 2025
+S02381,Economics,Domestic,Fall 2025
+S02382,Statistics,Domestic,Winter 2025
+S02383,Computer Science,International,Fall 2023
+S02384,Mathematics,Domestic,Fall 2021
+S02385,Psychology,Domestic,Winter 2023
+S02386,Computer Science,Domestic,Fall 2020
+S02387,Computer Science,International,Winter 2026
+S02388,Statistics,Domestic,Fall 2022
+S02389,English,Domestic,Fall 2020
+S02390,Psychology,International,Fall 2020
+S02391,English,Domestic,Fall 2025
+S02392,Psychology,Domestic,Winter 2023
+S02393,Economics,Domestic,Fall 2024
+S02394,Economics,Domestic,Fall 2020
+S02395,Mathematics,Domestic,Fall 2022
+S02396,Mathematics,Domestic,Fall 2024
+S02397,Biology,Domestic,Fall 2023
+S02398,Psychology,International,Fall 2022
+S02399,History,Domestic,Fall 2024
+S02400,Economics,Domestic,Fall 2023
